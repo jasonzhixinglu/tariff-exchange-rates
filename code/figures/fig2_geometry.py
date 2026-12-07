@@ -1,7 +1,9 @@
 """Figure 2: average protection and relative treatment, N = 3, unilateral
 tariff t = (1, 0); alpha_D = 0.7, alpha_T = 0.6, eta = 1.5.
 
-Vectors come from Theorem 3.2 and are cross-checked against the linear
+Each panel shows the common component (average protection), the
+zero-sum relative component (relative treatment) and their sum, the
+equilibrium response. Vectors come from Theorem 3.2 and are cross-checked against the linear
 solver; the coordinates stated in the draft are asserted."""
 import numpy as np
 
@@ -26,16 +28,16 @@ def vectors(rho):
     d = np.zeros((3, 3)); d[0, 1:] = t
     eq = lin.response(lin.symmetric_base(N, rho=rho, **CAL), d)
     assert np.allclose(common + rel, eq, atol=1e-12)
-    # F / j_S: the response if relative adjustment were no more effective than common
+    # model cross-check (not plotted): F / j_S = common + N * rel
     F = lin.disturbance(lin.symmetric_base(N, rho=rho, **CAL), d)
     jS = cf.m(CAL["aD"], CAL["aT"]) * cf.MN(N, rho=rho, aD=CAL["aD"], eta=CAL["eta"]) / (N - 1)
     assert np.allclose(F / jS, common + N * rel, atol=1e-12)
     return common, rel, eq, F
 
 
-def arrow(ax, start, end, color, ls="-", lw=1.4):
+def arrow(ax, start, end, color, lw=1.4):
     ax.annotate("", xy=end, xytext=start,
-                arrowprops=dict(arrowstyle="-|>", color=color, lw=lw, linestyle=ls,
+                arrowprops=dict(arrowstyle="-|>", color=color, lw=lw,
                                 shrinkA=0, shrinkB=0, mutation_scale=9))
 
 
@@ -57,8 +59,6 @@ for panel, rho in (("a", 2.2), ("b", 5.0)):
     ax.text(0.24, 0.40, r"$\mathbf{1}$ direction", color=MUTED, fontsize=8.5, rotation=45,
             ha="center", va="center")
     ax.text(0.37, -0.17, "zero-sum", color=MUTED, fontsize=8.5, rotation=-45, ha="center", va="center")
-    tip_ext = common + N * rel
-    arrow(ax, common, tip_ext, ORANGE, ls=(0, (3, 2)), lw=1.1)
     arrow(ax, (0, 0), common, BLUE, lw=1.8)
     arrow(ax, common, eq, ORANGE, lw=1.8)
     arrow(ax, (0, 0), eq, INK, lw=2.0)
@@ -68,8 +68,6 @@ for panel, rho in (("a", 2.2), ("b", 5.0)):
     mid = (common + eq) / 2
     ax.text(mid[0] - 0.06, mid[1] - 0.02, "relative", fontsize=9, color=ORANGE, ha="right", va="top")
     ax.text(eq[0] + 0.05, eq[1] + 0.05, r"$d\nu$", fontsize=10, color=INK, ha="left", va="bottom")
-    ax.text(tip_ext[0] + 0.06, tip_ext[1], "counterfactual", fontsize=8, color=ORANGE,
-            ha="left", va="center")
     ax.set_xlim(-0.95, 0.45); ax.set_ylim(-0.48, 0.74)
     ax.set_aspect("equal")
     ax.set_xlabel(r"$d\nu_B$"); ax.set_ylabel(r"$d\nu_c$")

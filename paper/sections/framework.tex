@@ -1,32 +1,31 @@
 \section{Tariffs and Exchange-Rate Adjustment}
 \label{sec:framework}
 
-We begin with the familiar two-country benchmark and then extend the adjustment problem to a general multilateral environment. The bilateral case separates the trade-balance disturbance created by a tariff at unchanged exchange rates from the exchange-rate adjustment required to restore external balance. This distinction becomes important with more than two countries, because a tariff on one partner can affect trade balances throughout the system, requiring a vector of exchange-rate adjustments to restore balance. We then impose conditions that ensure well-behaved multilateral adjustment and show how symmetry among trading partners gives the resulting exchange-rate responses a particularly transparent structure.
+We begin with the familiar two-country setting, where the bilateral exchange rate, the effective exchange rate, and the terms of trade coincide. This setting lets us decompose the response to tariffs into two parts: (i) the trade-balance disturbance caused by tariffs at unchanged exchange rates, and (ii) the exchange-rate adjustment required to restore external balance. We then extend this logic to a multilateral setting, where both the trade-balance disturbances and the exchange-rate adjustments are vectors. Finally, we impose conditions that ensure well-behaved multilateral adjustment and show how symmetry among trading partners gives the resulting exchange-rate responses a particularly transparent structure.
 
 \subsection{The bilateral benchmark}
 \label{sec:bilateral}
 
-Consider two countries, $A$ and $B$. Let $e_{AB}$ denote units of $A$'s currency per unit of $B$'s, so that a rise is a depreciation of $A$, and write $\nu\equiv\log e_{AB}$. Country $A$ levies an ad valorem tariff $\tau$ on imports from $B$.
+Consider two countries, $A$ and $B$. Let $e_{AB}$ denote units of $A$'s currency per unit of $B$'s currency, so that a rise in $e_{AB}$ corresponds to a depreciation of $A$'s currency, and write $\nu \equiv \log e_{AB}$. Country $A$ levies an ad valorem tariff $\tau$ on imports from $B$.
 
-Each country's trade balance $\TB_i$ is the value of its exports minus the value of its imports, both at border (pre-tariff) prices and both expressed in one fixed common unit of account. Tariff revenue is a domestic transfer, so it is counted neither as export revenue nor as an import payment, although its rebate or other use may affect income, quantities and therefore the trade balance. In the nested-CES model of \cref{sec:nestedces} it is rebated lump-sum. Let $v_l$ denote the common-unit value of one unit of currency $l$. We select $A$ as numeraire and normalize $v_A=1$, so these trade-balance values are numerically equal to values expressed in $A$'s currency. This convention is used throughout this section and in the proof of \cref{lem:gs}, and all derivatives in this section are evaluated at the balanced baseline unless otherwise indicated.
+Without loss of generality, we take country $A$'s currency as the numeraire. Let $v_l$ denote the value of one unit of currency $l$ in this numeraire, with $v_A = 1$. Each country's trade balance, $\mathrm{TB}_i$, is defined as the value of its exports less the value of its imports, both measured at border (pre-tariff) prices and expressed in the common numeraire. 
 
-Equilibrium with balanced trade is $\TB_A(\nu,\tau)=0$. Linearizing,
+Unless otherwise indicated, all derivatives are evaluated at the balanced-trade baseline. Linearizing the equilibrium condition $\TB_A(\nu,\tau)=0$ yields
 \begin{equation}
 d\,\TB_A=\TB_{A\nu}\,d\nu+\TB_{A\tau}\,d\tau=0
 \quad\Longrightarrow\quad
 d\nu^*=-\frac{\TB_{A\tau}}{\TB_{A\nu}}\,d\tau,
 \label{eq:bilat}
 \end{equation}
-where $\TB_{A\nu}\equiv\partial\TB_A/\partial\nu$ holds the tariff fixed and $\TB_{A\tau}\equiv\partial\TB_A/\partial\tau$ holds $\nu$ fixed. At a fixed exchange rate, the tariff produces a positive trade-balance disturbance, $\TB_{A\tau}>0$, when the induced decline in import payments exceeds any decline in export receipts. Conditional on this disturbance, \cref{eq:bilat} implies an appreciation if and only if a depreciation improves the trade balance, $\TB_{A\nu}>0$.
+where $\TB_{A\nu}\equiv\partial\TB_A/\partial\nu$ and $\TB_{A\tau}\equiv\partial\TB_A/\partial\tau$ denote the partial derivatives with respect to the log exchange rate and the tariff rate, respectively. At unchanged exchange rates, a tariff increase improves the trade balance ($\TB_{A\tau}>0$) if the induced reduction in import payments exceeds any reduction in export receipts. Conditional on this positive trade-balance disturbance, \cref{eq:bilat} implies that the currency appreciates if and only if a depreciation improves the trade balance ($\TB_{A\nu}>0$).
 
-To express $\TB_{A\nu}$ in elasticities, let $Q_X$ and $Q_M$ be $A$'s export and import quantities, and hold border prices fixed in the producer's currency, as in the nested-CES model, with units chosen so that each border price is one. $A$'s export receipts are then $Q_X$ and its import payments $e_{AB}Q_M$, both in $A$'s currency, so $\TB_A=Q_X-e^{\nu}Q_M$. Define
+The condition $\TB_{A\nu}>0$ corresponds to the familiar Marshall--Lerner condition. To see this, let $Q_X$ and $Q_M$ denote export and import quantities, and assume that border prices are fixed at one in the producer's currency. The trade balance is then $\TB_A=Q_X-e^\nu Q_M$. Differentiating at the balanced-trade baseline gives
 \begin{equation*}
-\varepsilon_X\equiv\frac{\partial\log Q_X}{\partial\nu},\qquad
-\varepsilon_M\equiv-\frac{\partial\log Q_M}{\partial\nu},
+\TB_{A\nu}=X(\varepsilon_X+\varepsilon_M-1),
 \end{equation*}
-at fixed $\tau$ and at the balanced baseline. Both are positive when a depreciation raises export volume and lowers import volume. Let $X\equiv Q_X=e_{AB}Q_M$ be the common baseline border value of exports and imports. Differentiating, $\TB_{A\nu}=Q_X\varepsilon_X-e_{AB}Q_M(1-\varepsilon_M)=X(\varepsilon_X+\varepsilon_M-1)$: the $-1$ is the valuation effect of a depreciation on the payment for each imported unit. The condition $\TB_{A\nu}>0$ is therefore the Marshall--Lerner condition $\varepsilon_X+\varepsilon_M>1$. \Cref{fig:bilateral} illustrates this mechanism, with the parallel shift representing a first-order approximation around the baseline.
+where $X\equiv Q_X=e^\nu Q_M$ is the common baseline value of exports and imports, and $\varepsilon_X\equiv\partial\log Q_X/\partial\nu$ and $\varepsilon_M\equiv-\partial\log Q_M/\partial\nu$ are the export and import quantity elasticities with respect to the exchange rate. A depreciation therefore improves the trade balance if and only if $\varepsilon_X+\varepsilon_M>1$. 
 
-The bilateral appreciation result therefore requires two conditions: the tariff must improve the trade balance at the initial exchange rate, $\TB_{A\tau}>0$, and a depreciation must improve the trade balance, $\TB_{A\nu}>0$. The nested-CES model below satisfies the tariff-disturbance condition at the free-trade benchmark. With three or more countries, however, these conditions no longer sign every bilateral exchange-rate response.
+The familiar bilateral appreciation result therefore follows when two conditions are met: an increase in the tariff improves the trade balance at the initial exchange rate ($\TB_{A\tau}>0$), and the Marshall--Lerner condition holds ($\TB_{A\nu}>0$). \Cref{fig:bilateral} illustrates the resulting exchange-rate adjustment.
 
 \begin{figure}[t]
 \centering
@@ -38,108 +37,116 @@ The bilateral appreciation result therefore requires two conditions: the tariff 
 \subsection{Multilateral adjustment}
 \label{sec:representation}
 
-Now consider $N$ countries, indexed by $\mathcal I=\{1,\dots,N\}$, and let $\mathcal I_{-A}=\mathcal I\setminus\{A\}$. Take $A$'s currency as numeraire. The $N-1$ bilateral rates $e_{Aj}$, $j\in\mathcal I_{-A}$, span all exchange-rate changes. Trade balances sum to zero (Walras' law), which leaves $N-1$ independent trade-balance conditions, indexed by $i\in\mathcal I_{-A}$:
+Now consider $N$ countries, indexed by $\mathcal I=\{1,\dots,N\}$, and let $\mathcal I_{-A}=\mathcal I\setminus\{A\}$ denote the set of countries excluding $A$. The full matrix of bilateral exchange rates is determined by the $N-1$ exchange rates against $A$, $e_{Aj}$, $j\in\mathcal I_{-A}$. In particular, the cross rate between partners $j$ and $k$ is $e_{jk}=e_{Ak}/e_{Aj}$, expressed in units of $j$'s currency per unit of $k$'s.
+
+Throughout the paper, we measure the nominal effective exchange rate (NEER) using baseline bilateral trade weights. Let $f_{ij}$ denote the border value of country $i$'s imports from $j$, and define
+\begin{equation*}
+w_{Aj}\equiv\frac{f_{Aj}+f_{jA}}{\sum_{k\neq A}(f_{Ak}+f_{kA})},\qquad
+E_A\equiv\prod_{j\neq A}e_{Aj}^{w_{Aj}}.
+\end{equation*}
+Writing $\nu_j=\log e_{Aj}$ and holding the baseline weights fixed, the change in the log NEER is
+\begin{equation*}
+d\nu_A^E\equiv d\log E_A=\sum_{j\neq A}w_{Aj}\,d\nu_j.
+\end{equation*} A rise in $E_A$ corresponds to an effective depreciation of $A$'s currency.
+
+In equilibrium, each country's trade balance is zero. By Walras' law, trade balances sum to zero, leaving $N-1$ independent equilibrium conditions:
 \begin{equation*}
 \TB_i\big(\{e_{Aj}\}_{j\in\mathcal I_{-A}},\{\tau_{jk}\}_{(j,k)\in\mathcal T}\big)=0,\qquad i\in\mathcal I_{-A},
 \end{equation*}
-where $\tau_{jk}$ is country $j$'s ad valorem tariff on imports from $k$ and $\mathcal T\equiv\{(j,k)\in\mathcal I\times\mathcal I:j\neq k\}$ is the set of all $N(N-1)$ ordered country pairs. Stack the bilateral rates as $\nu=(\nu_l)_{l\in\mathcal I_{-A}}$ with $\nu_l=\log e_{Al}$, in increasing order of $l$, and the tariffs as $\tau=(\tau_{jk})_{(j,k)\in\mathcal T}$, in lexicographic order of $(j,k)$. Linearizing,
+where $\tau_{jk}$ denotes country $j$'s ad valorem tariff on imports from $k$, and $\mathcal T\equiv\{(j,k)\in\mathcal I\times\mathcal I:j\neq k\}$ is the set of all $N(N-1)$ ordered country pairs.
+
+Let $\nu=(\nu_l)_{l\in\mathcal I_{-A}}$ be the vector of log exchange rates, where $\nu_l=\log e_{Al}$, and let $\tau=(\tau_{jk})_{(j,k)\in\mathcal T}$ be the vector of tariffs. As in the bilateral case, we linearize the trade-balance conditions around the initial equilibrium:
 \begin{equation}
-J\,d\nu+G\,d\tau=0,\qquad J_{il}\equiv\frac{\partial\TB_i}{\partial\nu_l}\bigg|_{\tau},\qquad G_{i,(jk)}\equiv\frac{\partial\TB_i}{\partial\tau_{jk}}\bigg|_{\nu},
+J\,d\nu+G\,d\tau=0,
 \label{eq:JG}
 \end{equation}
-for $i,l\in\mathcal I_{-A}$ and $(j,k)\in\mathcal T$, so $J\in\mathbb R^{(N-1)\times(N-1)}$ and $G\in\mathbb R^{(N-1)\times N(N-1)}$. Consider a tariff change along a fixed direction,
+where $J$ and $G$ are the Jacobian matrices of trade balances with respect to exchange rates and tariffs, respectively, with elements
 \begin{equation*}
-d\tau=a\,ds,\qquad a\in\mathbb R^{N(N-1)},\quad\|a\|_2=1,
+J_{il}\equiv\frac{\partial\TB_i}{\partial\nu_l},\qquad G_{i,(jk)}\equiv\frac{\partial\TB_i}{\partial\tau_{jk}}.
 \end{equation*}
-where the unit norm serves only to normalize the scalar $s$. Define $F\equiv Ga$, the marginal vector of trade-balance disturbances per unit increase in $s$, evaluated at unchanged exchange rates. Substituting into \cref{eq:JG},
-\begin{equation*}
-J\,\frac{d\nu}{ds}+Ga=0.
-\end{equation*}
-Provided $J$ is nonsingular, therefore,
+
+Consider a tariff shock $d\tau=a\,ds$, where $a\in\mathbb R^{N(N-1)}$ specifies the pattern of tariff changes and $ds$ their magnitude, with $\|a\|_2=1$ for normalization. At unchanged exchange rates, the shock generates a vector of trade-balance disturbances $F\,ds$, where $F\equiv Ga$. If $J$ is nonsingular, the exchange-rate adjustment required to restore balanced trade is given by
 \begin{equation}
-\boxed{\;\frac{d\nu}{ds}=(-J)^{-1}F.\;}
+\frac{d\nu}{ds}=(-J)^{-1}F.
 \label{eq:response}
 \end{equation}
-\Cref{eq:response} separates the trade-balance effects of the tariff at unchanged exchange rates, $F$, which include expenditure switching, tariff revenue and income effects, from the exchange-rate movements required to restore external balance, $(-J)^{-1}$. In the bilateral case both are scalars, and \cref{eq:response} reduces to \cref{eq:bilat}. With $N\geq3$, however, the elements of $F$ need not have the same sign: a tariff imposed by $A$ on $B$ can improve a bystander $C$'s trade balance at unchanged exchange rates. The response of any bilateral exchange rate, including $\nu_C$, therefore depends on the full vector of tariff-induced trade-balance disturbances, not on its own element alone.
 
-\subsection{A multilateral Marshall--Lerner condition}
+As in the bilateral case, \cref{eq:response} separates the trade-balance effects of tariffs at unchanged exchange rates, $F$, which include expenditure switching, tariff revenue and income effects, from the exchange-rate adjustment required to restore external balance, $(-J)^{-1}$. In a multilateral setting, however, a tariff imposed by $A$ on $B$ can also affect trade balances in third countries and hence the exchange rate between $A$ and an untariffed bystander $C$. Characterizing bilateral exchange-rate responses is therefore more challenging, as each response depends on the entire vector of trade-balance disturbances and the structure of the inverse Jacobian.
+
+\subsection{The multilateral Marshall--Lerner condition}
 \label{sec:mml}
 
-\begin{definition}[Multilateral Marshall--Lerner condition, MML]
+As in the bilateral case, we impose some structure on the trade-balance adjustment mechanism to characterize the exchange-rate response. To this end, we introduce the multilateral Marshall--Lerner (MML) condition, which generalizes the familiar Marshall--Lerner condition to a setting with multiple trading partners.
+
+\begin{definition}[Multilateral Marshall--Lerner condition]
 \label{def:mml}
-Let $i,l\in\mathcal I_{-A}$. The adjustment mechanism satisfies MML if $J_{il}\geq0$ for every $l\neq i$, and $(-J)^{-1}$ exists with $(-J)^{-1}\geq0$ componentwise, that is, $[(-J)^{-1}]_{il}\geq0$ for all $i,l$. Equivalently, $-J$ is a nonsingular M-matrix.
+The MML condition holds if $J_{il}\geq 0$ for all $i\neq l$ and $(-J)^{-1}$ exists and is componentwise nonnegative, i.e., $[(-J)^{-1}]_{il}\geq 0$ for all $i,l\in\mathcal I_{-A}$. Equivalently, $-J$ is a nonsingular M-matrix.
 \end{definition}
 
-Under MML, writing $\vartheta_{ij}\equiv[(-J)^{-1}]_{ij}\geq0$,
+For $N=2$, the off-diagonal restriction is vacuous and $J=-\TB_{A\nu}$ by Walras' law, so the MML condition reduces to $\TB_{A\nu}>0$, the familiar bilateral Marshall--Lerner condition. More generally, under MML, let $\vartheta_{ij}\equiv[(-J)^{-1}]_{ij}\geq 0$. It follows that
 \begin{equation}
-\frac{d\nu_i}{ds}=\sum_{j\in\mathcal I_{-A}}\vartheta_{ij}F_j,\qquad i\in\mathcal I_{-A}.
+\frac{d\nu_i}{ds}=\sum_{j\in\mathcal I_{-A}}\vartheta_{ij}F_j,\qquad i\in\mathcal I_{-A},
 \label{eq:signrule}
 \end{equation}
-Every disturbance enters every bilateral response with a nonnegative weight. Hence, componentwise, if $F\geq0$ then $d\nu/ds\geq0$, and if $F\leq0$ then $d\nu/ds\leq0$, where a positive $d\nu_i/ds$ is a depreciation of $A$ against $i$. This is the multilateral counterpart of the two-country result.
+so each bilateral exchange-rate response is a nonnegatively weighted sum of the trade-balance disturbances. Consequently, $F\geq 0$ implies $d\nu/ds\geq 0$, while $F\leq 0$ implies $d\nu/ds\leq 0$, corresponding to a weak depreciation or appreciation of $A$'s currency against all trading partners, respectively. This sign-preserving property is the multilateral counterpart of the bilateral Marshall--Lerner condition.
 
-A primitive sufficient condition for MML is gross substitutability of trade balances, which is stated in terms of the full $N\times N$ Jacobian with respect to currency values. Let $\chi_l\equiv\log v_l$, $l\in\mathcal I$, be the log common-unit value of currency $l$. Since $e_{Aj}=v_j/v_A$,
+To provide economic intuition for the MML condition, we establish a more primitive sufficient condition based on the gross substitutability of trade balances. Let $\chi_l\equiv\log v_l$ denote the log value of currency $l$ in the common unit of account, and define the full Jacobian $\widetilde J$ with elements
 \begin{equation*}
-\nu_j=\chi_j-\chi_A,\qquad j\in\mathcal I_{-A}.
+\widetilde J_{il}\equiv\frac{\partial\TB_i}{\partial\chi_l},\qquad i,l\in\mathcal I.
 \end{equation*}
-Define $\widetilde J_{il}\equiv\partial\TB_i/\partial\chi_l$ for $i,l\in\mathcal I$, at fixed tariffs. If each trade balance is homogeneous of degree one in currency values, Euler's identity gives $\sum_{l\in\mathcal I}\widetilde J_{il}=\TB_i=0$ at the balanced baseline, and Walras' law, $\sum_{i\in\mathcal I}\TB_i\equiv0$, gives $\sum_{i\in\mathcal I}\widetilde J_{il}=0$ for every $l\in\mathcal I$. Because $\chi_A$ is fixed by the normalization $v_A=1$, a change in $\nu_l$ is a change in $\chi_l$ alone, so the reduced Jacobian of \cref{eq:JG} is $J=(\widetilde J_{il})_{i,l\in\mathcal I_{-A}}$. Trade balances are gross substitutes if
-\begin{equation*}
-\widetilde J_{il}\geq0\qquad\text{for all }i,l\in\mathcal I,\ l\neq i,
-\end{equation*}
-that is, if an appreciation of currency $l$, a rise in $\chi_l$, weakly improves every other country's trade balance.
+Since $\nu_l=\chi_l-\chi_A$ and $\chi_A=0$ under our numeraire normalization, the reduced Jacobian is given by $J=(\widetilde J_{il})_{i,l\in\mathcal I_{-A}}$. Trade balances are gross substitutes if $\widetilde J_{il}\geq 0$ for all $i\neq l$, meaning that an appreciation of any currency weakly improves the trade balances of all other countries.
 
 \begin{lemma}
 \label{lem:gs}
-If each trade balance is homogeneous of degree one in currency values, $\widetilde J_{il}\geq0$ for all $i,l\in\mathcal I$ with $l\neq i$, the reduced matrix $J=(\widetilde J_{il})_{i,l\in\mathcal I_{-A}}$ is irreducible, and $\widetilde J_{iA}>0$ for at least one $i\in\mathcal I_{-A}$, then MML holds.
+Suppose each trade balance is homogeneous of degree one in currency values, trade balances are gross substitutes, the reduced Jacobian $J=(\widetilde J_{il})_{i,l\in\mathcal I_{-A}}$ is irreducible, and $\widetilde J_{iA}>0$ for at least one $i\in\mathcal I_{-A}$. Then the MML condition holds.
 \end{lemma}
 
-\Cref{lem:gs} is the trade-balance analogue of the gross-substitutes stability results of \citet{hicks1939}, \citet{mosak1944}, \citet{metzler1945} and \citet{arrow1959}. MML ensures that multilateral adjustment is well behaved, and a disturbance vector of one sign produces exchange-rate responses of the same sign. When $F$ contains both positive and negative elements, however, MML alone does not determine the sign of an individual bilateral exchange-rate response.
+\Cref{lem:gs} is the trade-balance analogue of the classical gross-substitutes stability results of \citet{hicks1939}, \citet{mosak1944}, \citet{metzler1945} and \citet{arrow1959}. Although MML ensures that trade-balance disturbances of a common sign generate exchange-rate responses of the same sign, it does not generally determine the direction of individual bilateral exchange-rate movements when $F$ contains both positive and negative elements.
+
 \subsection{Symmetric trading partners}
 \label{sec:decomposition}
 
-\Cref{eq:response} holds at any balanced baseline. When the tariffing country's partners are symmetric, it can be solved using two eigenspace-specific eigenvalues of $-J$ and two of $G^{(A)}$.
+We now examine how symmetry among the tariffing country's trading partners simplifies the multilateral exchange-rate adjustment. Restrict attention to tariffs imposed by country $A$, and let $t=(t_j)_{j\in\mathcal I_{-A}}$, with $t_j\equiv d\tau_{Aj}$, denote the vector of tariff changes. The linearized equilibrium conditions reduce to
+\begin{equation*}
+J\,d\nu+G^{(A)}t=0,
+\end{equation*}
+where $G^{(A)}$ is the submatrix of $G$ corresponding to tariffs imposed by $A$, with elements
+\begin{equation*}
+G^{(A)}_{ij}\equiv\frac{\partial\TB_i}{\partial\tau_{Aj}}\bigg|_{\nu},\qquad i,j\in\mathcal I_{-A}.
+\end{equation*}
 
-Restrict attention to tariff changes imposed by $A$, $t=(t_j)_{j\in\mathcal I_{-A}}$ with $t_j\equiv d\tau_{Aj}$, and let $G^{(A)}\in\mathbb R^{(N-1)\times(N-1)}$ be the corresponding restriction of the tariff-incidence matrix,
+Suppose that $A$'s trading partners are symmetric, in the sense that the economic primitives and the balanced baseline allocation are invariant to any relabeling of the partners. Under this assumption, neither the trade-balance effects of tariffs nor those of exchange-rate movements depend on the identity of a particular partner, but only on whether the affected countries are the same or different. Formally, for any $(N-1)\times(N-1)$ permutation matrix $P$,
 \begin{equation*}
-G^{(A)}_{ij}\equiv\frac{\partial\TB_i}{\partial\tau_{Aj}}\bigg|_{\nu},\qquad i,j\in\mathcal I_{-A},
+PJP'=J,\qquad PG^{(A)}P'=G^{(A)}.
 \end{equation*}
-so that $J\,d\nu+G^{(A)}t=0$. Assume that the primitives and the balanced baseline allocation are invariant to every relabeling of $A$'s $N-1$ partners. This implies that, for every $(N-1)\times(N-1)$ partner-permutation matrix $P$,
-\begin{equation*}
-PJP'=J\qquad\text{and}\qquad PG^{(A)}P'=G^{(A)}.
-\end{equation*}
-A free-trade or common-external-tariff baseline is an example only when the partner primitives are also symmetric. We then call $A$'s partners symmetric. With $\bone$ the $(N-1)$-vector of ones, decompose
+Consequently, both $J$ and $G^{(A)}$ have constant diagonal and constant off-diagonal elements.
+
+To exploit this symmetry, we decompose the vector of tariff changes into a component common to all trading partners and a vector of deviations from the average:
 \begin{equation}
-t=\bar t\,\bone+\widetilde t,\qquad \bar t=\tfrac{1}{N-1}\bone't,\qquad \bone'\widetilde t=0.
+t=\bar t\,\bone+\widetilde t,\qquad \bar t=\frac{1}{N-1}\bone't,\qquad \bone'\widetilde t=0,
 \label{eq:tsplit}
 \end{equation}
-We call $\bar t$ \emph{average protection} and $\widetilde t$ \emph{relative treatment}. Any permutation-invariant matrix has the form $aI+b\bone\bone'$, so the one-dimensional common subspace $\operatorname{span}\{\bone\}$ and the $(N-2)$-dimensional deviation subspace $\{v:\bone'v=0\}$ are eigenspaces of both $G^{(A)}$ and $-J$:
-\begin{equation*}
-G^{(A)}\bone=g_S\bone,\quad G^{(A)}v=g_Dv;\qquad (-J)\bone=j_S\bone,\quad (-J)v=j_Dv\qquad(\bone'v=0).
-\end{equation*}
-The eigenvalues $j_D$ and $g_D$ each have multiplicity $N-2$.
+where $\bone$ is the $(N-1)$-vector of ones. We refer to $\bar t$ as \emph{average protection} and $\widetilde t$ as \emph{relative treatment}. The former captures the overall increase in protection against foreign suppliers, while the latter captures differences in tariff changes across trading partners.
 
-We measure $A$'s effective exchange rate by its nominal effective exchange rate (NEER) with baseline bilateral trade weights. With $f_{ij}$ the border value of country $i$'s imports from $j$,
-\begin{gather*}
-w_{Aj}\equiv\frac{f_{Aj}+f_{jA}}{\sum_{k\neq A}(f_{Ak}+f_{kA})},\qquad \sum_{j\neq A}w_{Aj}=1,\\
-E_A\equiv\prod_{j\neq A}e_{Aj}^{w_{Aj}},\qquad
-d\nu^E_A\equiv d\log E_A=\sum_{j\neq A}w_{Aj}\,d\nu_j,
-\end{gather*}
-holding the baseline weights fixed for the local comparative static. This is the effective exchange rate throughout the paper. Under partner symmetry the bilateral trade weights are equal, $w_{Aj}=1/(N-1)$, so in this section the NEER reduces to the simple average of the bilateral log exchange rates, $d\nu^E_A=\frac{1}{N-1}\sum_{j\neq A}d\nu_j$. For partners $j,k\in\mathcal I_{-A}$ the cross rate is $e_{jk}=e_{Ak}/e_{Aj}$, units of $j$'s currency per unit of $k$'s.
+Under partner symmetry, both $G^{(A)}$ and $-J$ have the form $aI+b\bone\bone'$ and therefore share two eigenspaces: the common subspace $\operatorname{span}\{\bone\}$ and the deviation subspace $\{v:\bone'v=0\}$. Denote their respective eigenvalues by $g_S$ and $j_S$ in the common subspace, and $g_D$ and $j_D$ in the deviation subspace. Partner symmetry also implies equal bilateral trade weights, $w_{Aj}=1/(N-1)$, so the change in the log NEER is simply the average change in the log bilateral exchange rates.
 
-\begin{proposition}[Average protection and relative treatment]
+\begin{theorem}[Average protection and relative treatment]
 \label{prop:decomposition}
-Let partners be symmetric, $N\geq3$, and $j_S,j_D\neq0$, so that $J$ is nonsingular. For any tariff vector $t$,
+Suppose $A$'s trading partners are symmetric, $N\geq 3$, and $J$ is nonsingular. For any vector of tariff changes $t=\bar t\,\bone+\widetilde t$, the equilibrium exchange-rate response is given by
 \begin{equation}
-d\nu=\lambda_{\mathrm{avg}}\,\bar t\,\bone+\lambda_{\mathrm{rel}}\,\widetilde t,\qquad \lambda_{\mathrm{avg}}=\frac{g_S}{j_S},\quad \lambda_{\mathrm{rel}}=\frac{g_D}{j_D}.
+d\nu=\lambda_{\mathrm{avg}}\,\bar t\,\bone+\lambda_{\mathrm{rel}}\,\widetilde t,\qquad
+\lambda_{\mathrm{avg}}=\frac{g_S}{j_S},\quad
+\lambda_{\mathrm{rel}}=\frac{g_D}{j_D}.
 \label{eq:decomp}
 \end{equation}
-Hence
-\begin{equation}
-d\nu^E_A=\lambda_{\mathrm{avg}}\bar t,\qquad d\nu_j-d\nu^E_A=\lambda_{\mathrm{rel}}\widetilde t_j,\qquad d\log e_{jk}=d\nu_k-d\nu_j=\lambda_{\mathrm{rel}}(t_k-t_j).
+In particular,
+\begin{align}
+d\nu_A^E&=\lambda_{\mathrm{avg}}\bar t,\\
+d\nu_j-d\nu_A^E&=\lambda_{\mathrm{rel}}\widetilde t_j,\\
+d\log e_{jk}&=\lambda_{\mathrm{rel}}(t_k-t_j),
 \label{eq:decompparts}
-\end{equation}
-Moreover, under the permutation-symmetry assumptions above, MML is equivalent to $j_S>0$ and $j_D\geq j_S$.
-\end{proposition}
+\end{align}
+Moreover, the MML condition holds if and only if $j_S>0$ and $j_D\geq j_S$.
+\end{theorem}
 
-The two components lie in complementary subspaces, $\mathbb R^{N-1}=\operatorname{span}\{\bone\}\oplus\{v:\bone'v=0\}$, and each is scaled by its own coefficient. With $N=3$ these subspaces span a plane, which \cref{fig:geometry} uses to illustrate the decomposition.
-
-\Cref{prop:decomposition} thus reduces the exchange-rate response to any tariff vector to two coefficients: $\lambda_{\mathrm{avg}}$, through which average protection moves the common component of $A$'s bilateral rates and hence its effective exchange rate, and $\lambda_{\mathrm{rel}}$, through which relative treatment moves individual bilateral rates around that component and the cross rates among partners. The decomposition follows from partner symmetry alone and does not rely on the nested-CES structure or any other particular demand system. What symmetry alone does not determine are the signs and magnitudes of $\lambda_{\mathrm{avg}}$ and $\lambda_{\mathrm{rel}}$, and hence the relative strength of the two components. Relating these coefficients to underlying economic mechanisms requires additional structure, which we introduce in \cref{sec:nestedces}.
+\Cref{prop:decomposition} reduces the exchange-rate response to any tariff vector to two coefficients: $\lambda_{\mathrm{avg}}$, which determines how average protection affects $A$'s effective exchange rate, and $\lambda_{\mathrm{rel}}$, which determines how relative treatment affects individual bilateral rates around it and the cross rates among partners. While the decomposition follows from partner symmetry alone, the signs and magnitudes of these coefficients depend on the underlying structure of the trade environment. \Cref{fig:geometry} illustrates this dependence for $N=3$ using alternative parameterizations of the nested-CES trade model developed in \cref{sec:nestedces}.
