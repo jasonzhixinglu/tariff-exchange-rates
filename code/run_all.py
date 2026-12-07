@@ -27,6 +27,7 @@ def main():
     run([py, os.path.join("checks", "appendix_c.py")], CODE)
     run([py, os.path.join("checks", "appendix_c.py"), "--kappa-grid"], CODE)
     run([py, os.path.join("checks", "asymmetry_checks.py")], CODE)
+    run([py, os.path.join("checks", "fig4_calibration.py")], CODE)
     run([py, os.path.join("checks", "us_china_row.py")], CODE)
     run([py, os.path.join("checks", "appendix_d.py")], CODE)
     run([py, os.path.join("data", "fetch_fx_2025.py")], CODE)

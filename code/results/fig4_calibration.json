@@ -1,0 +1,50 @@
+{
+ "a": {
+  "baseline_balance_residual": 0.0,
+  "max_tb_residual_fixed_primitives": 0.0,
+  "max_tb_residual_recalibrated": 0.0,
+  "max_linear_vs_exact_jacobian_gap": 2.220446049250313e-16,
+  "max_linear_vs_exact_response_gap": 3.3306690738754696e-16,
+  "mml_all": true,
+  "max_eq314_gap_tariff_on_B": 1.6653345369377348e-16,
+  "max_eq314_gap_general_t": 2.220446049250313e-16,
+  "sign_R_equals_sign_cond": true
+ },
+ "b": {
+  "baseline_balance_residual": 5.551115123125783e-17,
+  "max_tb_residual_fixed_primitives": 0.02721447720037248,
+  "max_tb_residual_recalibrated": 2.0816681711721685e-16,
+  "max_linear_vs_exact_jacobian_gap": 4.440892098500626e-16,
+  "max_linear_vs_exact_response_gap": 4.996003610813204e-16,
+  "mml_all": true,
+  "max_eq314_gap_tariff_on_B": 9.71445146547012e-17,
+  "max_eq314_gap_general_t": 6.106226635438361e-16,
+  "sign_R_equals_sign_cond": true,
+  "rho_star_R": 3.3442865160499755,
+  "rho_star_eq315": 3.344286516049964,
+  "rho_star_polynomial": 3.3442865160499613,
+  "b_AB": 0.09437541293888395,
+  "beta_A_at_rho_1": [
+   0.09437541293888396,
+   0.905624587061116
+  ],
+  "beta_A_at_rho_10": [
+   0.5985147709084786,
+   0.4014852290915213
+  ],
+  "aD_at_rho_1": [
+   0.8011173774241562,
+   0.8001077811929479,
+   0.8032693875080178
+  ],
+  "aD_at_rho_10": [
+   0.7960927766393148,
+   0.7997799649554163,
+   0.7931267468188931
+  ],
+  "nu_baseline": [
+   0.356094667167756,
+   0.06046969658910044
+  ]
+ }
+}
