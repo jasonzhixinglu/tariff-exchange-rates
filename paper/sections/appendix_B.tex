@@ -36,7 +36,7 @@ The benchmark is invariant to relabeling $A$'s partners, so \cref{prop:decomposi
 \end{proof}
 
 \begin{proof}[Proof of \cref{prop:unilateral}]
-\Cref{eq:unilateral} follows from \cref{eq:lambdas} (\cref{app:linear-unilateral}). Under MML $M_N>0$, and $\rho_D>0$ since $\alpha_D\eta>0$; hence $d\nu^E_A/d\tau<0$ and, since $N\rho_D+(N-2)\rho>0$, $d\nu_B/d\tau<0$. The denominator of $d\nu_c/d\tau$ is positive, so $d\nu_c/d\tau>0$ if and only if $\rho>N\rho_D$, with $d\nu_c=0$ at $\rho=N\rho_D$. For (iv), with $k\leq N-2$ targets the response against each untargeted partner is $k$ times the unilateral response (\cref{app:linear-unilateral}), so the threshold is again $\rho>N\rho_D$. For a general tariff vector with $\bar t>0$, \cref{eq:reltreat} gives the stated condition; when $t_j\geq0$ its left side is nonnegative, so it can hold only if $1-N\rho_D/\rho>0$, that is, $\rho>N\rho_D$, and it then implies $t_j<\bar t$.
+\Cref{eq:unilateral} follows from \cref{eq:lambdas} (\cref{app:linear-unilateral}). Under MML $M_N>0$, and $\rho_D>0$ since $\alpha_D\eta>0$; hence $d\nu^E_A/d\tau<0$ and, since $N\rho_D+(N-2)\rho>0$, $d\nu_B/d\tau<0$. The denominator of $d\nu_c/d\tau$ is positive, so $d\nu_c/d\tau>0$ if and only if $\rho>N\rho_D$, with $d\nu_c=0$ at $\rho=N\rho_D$. For (iii), with $k\leq N-2$ targets the response against each untargeted partner is $k$ times the unilateral response (\cref{app:linear-unilateral}), so the threshold is again $\rho>N\rho_D$. For a general tariff vector with $\bar t>0$, \cref{eq:reltreat} gives the stated condition; when $t_j\geq0$ its left side is nonnegative, so it can hold only if $1-N\rho_D/\rho>0$, that is, $\rho>N\rho_D$, and it then implies $t_j<\bar t$.
 \end{proof}
 
 \begin{proof}[Proof of \cref{cor:single}]
@@ -64,7 +64,58 @@ The $D$ terms coincide; the $S$ terms coincide if and only if $(1-\eta_C)(N-1)h_
 \emph{Equivalence.} The mapped baseline flows and demand responses therefore reproduce the two independent equilibrium conditions for $(d\nu_B,d\nu_C)$. Nonsingularity gives the same unique solution in the original and composite economies, and the composite trade weights reproduce $A$'s NEER. For $N=3$, $C$ is the single bystander. Additional flow-by-flow verification is reported in the online supplement.
 \end{proof}
 
-\subsection{Retaliation, welfare, and asymmetry}
+\subsection{Asymmetry and welfare}
+
+\paragraph{Derivation of \cref{eq:welfare}.}
+Indirect utility is proportional to $I_A/(P_{TA}^{\alpha_T}P_{NA}^{1-\alpha_T})$, so the welfare change in units of income is $d\log I_A-\alpha_T\,d\log P_{TA}-(1-\alpha_T)\,d\log P_{NA}$. By Shephard's lemma, $\alpha_T\,d\log P_{TA}=\sum_js_{Aj}\,d\log p_{Aj}$. Under the producer-price normalization $P_{NA}$ and the domestic tradable's price are fixed in $A$'s currency, and at free trade $d\log p_{Aj}=d\nu_j+d\tau_{Aj}$. Income is $I_A=w_AL_A/(1-\sum_j\theta_{Aj}s_{Aj})$ with $\theta_{Aj}=\tau_{Aj}/(1+\tau_{Aj})$; at free trade $\theta_{Aj}=0$ and $d\theta_{Aj}=d\tau_{Aj}$, so share changes drop out and $d\log I_A=\sum_js_{Aj}\,d\tau_{Aj}$. Combining,
+\begin{equation*}
+\frac{dU_A}{U_A'\,I_A}=\sum_js_{Aj}\,d\tau_{Aj}-\sum_js_{Aj}(d\nu_j+d\tau_{Aj})=-m_A\sum_{j\neq A}b_{Aj}\,d\nu_j,
+\end{equation*}
+with $m_A=\sum_js_{Aj}$ and $b_{Aj}=s_{Aj}/m_A$. The tariff terms cancel because $\tau_{Aj}=0$ at the baseline; the cancellation is first order only. Other countries' tariffs enter $A$'s prices and income only through $d\nu$, so the formula holds for any tariff vector.
+
+\begin{proof}[Proof of \cref{prop:uniform}]
+Use \cref{eq:linear} with country-specific $\eta_i$, $\rho_i$ and $\alpha_T^i$, so $s_{Aj}=\alpha_T^A(1-h_A)b_{Aj}$ and $m_A=\alpha_T^A(1-h_A)$. At $d\nu=0$, no country other than $A$ faces a price change, so $F_j=f_{Aj}(d\log s_{Aj}+d\log\tilde I_A-dt)$. In $A$, $dp_{Aj}=dt$ for every $j$, so $d\log P_{MA}=dt$, the cross-origin term vanishes, $d\log s_{Aj}=(1-\eta_A)h_A\,dt$ and $d\log\tilde I_A=m_A\,dt$. Hence
+\begin{equation*}
+F_j=f_{Aj}\big[(1-\eta_A)h_A+\alpha_T^A(1-h_A)-1\big]dt=-f_{Aj}\,\rho_D^A\,dt,\qquad \rho_D^A\equiv\eta_Ah_A+(1-h_A)(1-\alpha_T^A)>0,
+\end{equation*}
+so $F_j\leq0$, strictly if $f_{Aj}>0$. Under MML, \cref{eq:signrule} gives $d\nu_i\leq0$ for every $i$. If $A$ imports from every partner, $F<0$, and each row of the nonsingular nonnegative $(-J)^{-1}$ has a positive entry, so $d\nu_i<0$ for every $i$; if $J$ is irreducible, $(-J)^{-1}>0$ entrywise (\cref{lem:gs}), so $d\nu_i<0$ for every $i$ whenever $F\neq0$. By \cref{eq:welfare}, the welfare change $-m_A\sum_jb_{Aj}d\nu_j$ is positive, and the aggregate terms of trade improve for the same reason.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:reversal}]
+At the balanced free-trade baseline, the change in the log import price index of country $A$ at unchanged exchange rates is $\bar t_b=\sum_{j\neq A}b_{Aj}t_j$. The corresponding change in import expenditure at border prices from partner $j$ is
+\begin{equation}
+d\log f_{Aj}=-\rho_D^A\bar t_b-\rho_A(t_j-\bar t_b).
+\end{equation}
+The first term captures expenditure diversion toward domestic goods, while the second captures expenditure switching across foreign suppliers. Since $f_{Aj}=M_A b_{Aj}$, the tariff-induced trade-balance disturbance in country $j$ is
+\begin{equation}
+F_j=-M_A b_{Aj}\left[\rho_D^A\bar t_b+\rho_A(t_j-\bar t_b)\right].
+\end{equation}
+
+Let $F=(F_j)_{j\neq A}$. The equilibrium exchange-rate adjustment is given by $d\nu=KF$, where $K=(-J)^{-1}$. Premultiplying by $b'$ and using $\kappa_j=b'K\mathbf e_j$ yields
+\begin{align}
+b'd\nu
+&=\sum_{j\neq A}\kappa_j F_j \
+&=-M_A\left[\rho_D^A\bar t_b\sum_{j\neq A}b_{Aj}\kappa_j+\rho_A\sum_{j\neq A}b_{Aj}\kappa_j(t_j-\bar t_b)\right] \
+&=-M_A\left[\rho_D^A\bar\kappa_A\bar t_b+\rho_A\operatorname{Cov}_b(\kappa_j,t_j)\right],
+\end{align}
+which establishes \cref{eq:asymmetric_decomposition}.
+
+For a marginal tariff on a single partner $B$, we have $\bar t_b=b_{AB}\,d\tau$ and
+\begin{equation}
+\operatorname{Cov}_b(\kappa_j,t_j)=b_{AB}(\kappa_B-\bar\kappa_A)\,d\tau.
+\end{equation}
+Hence,
+\begin{equation}
+R_{A|B}=M_A b_{AB}\left[-\rho_D^A\bar\kappa_A+\rho_A(\bar\kappa_A-\kappa_B)\right].
+\end{equation}
+Under MML, $K$ is nonnegative and nonsingular, so $\bar\kappa_A=b'Kb>0$ given interior import shares. Since $M_A b_{AB}>0$, it follows that $R_{A|B}>0$ if and only if
+\begin{equation}
+\rho_A\left(1-\frac{\kappa_B}{\bar\kappa_A}\right)>\rho_D^A.
+\end{equation}
+By \cref{eq:welfare}, this condition is necessary and sufficient for a first-order welfare loss, completing the proof.
+\end{proof}
+
+\subsection{Retaliation}
 
 \begin{proof}[Proof of \cref{prop:retaliation}]
 Under MML $M_N>0$ (\cref{thm:main}), and the response is linear in tariffs, so responses to simultaneous tariffs superpose. (i) Shock~1, $d\tau_{AB}=d\tau$, is \cref{eq:unilateral}. Shock~2, $d\tau_{BA}=d\tau$, is the same experiment with $A$ and $B$ exchanged, so $d\log e_{BA}=-\frac{N\rho_D+(N-2)\rho}{N(N-1)M_N}d\tau$ and $d\log e_{Bc}=\frac{\rho-N\rho_D}{N(N-1)M_N}d\tau$; with $e_{AB}=1/e_{BA}$ and $e_{Ac}=e_{AB}e_{Bc}$,
@@ -82,26 +133,6 @@ for every bystander, so cross rates among bystanders are unchanged and $d\log e_
 \frac{d\nu_j}{d\tau}=-\frac{\rho_D}{M_N}+\frac{N\rho_D+(N-2)\rho}{N(N-1)M_N}+\frac{(N-2)\rho}{NM_N}=\frac{(N-2)(\rho-\rho_D)}{(N-1)M_N},
 \end{equation*}
 common to all $j$, so cross rates among partners are unchanged and $d\nu^E_A$ equals this response, with the sign of $\rho-\rho_D$.
-\end{proof}
-
-\begin{proof}[Proof of \cref{lem:welfare}]
-Indirect utility is $V_A=\kappa\,I_A/(P_{TA}^{\alpha_T}P_{NA}^{1-\alpha_T})$, so the welfare change in units of income is $d\log I_A-\alpha_T\,d\log P_{TA}-(1-\alpha_T)\,d\log P_{NA}$. By Shephard's lemma, $\alpha_T\,d\log P_{TA}=\sum_js_{Aj}\,d\log p_{Aj}$. Under the producer-price normalization $P_{NA}$ and the domestic tradable's price are fixed in $A$'s currency, and at free trade $d\log p_{Aj}=d\nu_j+d\tau_{Aj}$. Income is $I_A=w_AL_A/(1-\sum_j\theta_{Aj}s_{Aj})$ with $\theta_{Aj}=\tau_{Aj}/(1+\tau_{Aj})$; at free trade $\theta_{Aj}=0$ and $d\theta_{Aj}=d\tau_{Aj}$, so share changes drop out and $d\log I_A=\sum_js_{Aj}\,d\tau_{Aj}$. Combining,
-\begin{equation*}
-\frac{dU_A}{U_A'\,I_A}=\sum_js_{Aj}\,d\tau_{Aj}-\sum_js_{Aj}(d\nu_j+d\tau_{Aj})=-m_A\sum_{j\neq A}b_{Aj}\,d\nu_j,
-\end{equation*}
-with $m_A=\sum_js_{Aj}$ and $b_{Aj}=s_{Aj}/m_A$. The tariff terms cancel because $\tau_{Aj}=0$ at the baseline; the cancellation is first order only. Other countries' tariffs enter $A$'s prices and income only through $d\nu$, so the formula holds for any tariff vector.
-\end{proof}
-
-\begin{proof}[Proof of \cref{prop:uniform}]
-Use \cref{eq:linear} with country-specific $\eta_i$, $\rho_i$ and $\alpha_T^i$, so $s_{Aj}=\alpha_T^A(1-h_A)b_{Aj}$ and $m_A=\alpha_T^A(1-h_A)$. At $d\nu=0$, no country other than $A$ faces a price change, so $F_j=f_{Aj}(d\log s_{Aj}+d\log\tilde I_A-dt)$. In $A$, $dp_{Aj}=dt$ for every $j$, so $d\log P_{MA}=dt$, the cross-origin term vanishes, $d\log s_{Aj}=(1-\eta_A)h_A\,dt$ and $d\log\tilde I_A=m_A\,dt$. Hence
-\begin{equation*}
-F_j=f_{Aj}\big[(1-\eta_A)h_A+\alpha_T^A(1-h_A)-1\big]dt=-f_{Aj}\,\rho_D^A\,dt,\qquad \rho_D^A\equiv\eta_Ah_A+(1-h_A)(1-\alpha_T^A)>0,
-\end{equation*}
-so $F_j\leq0$, strictly if $f_{Aj}>0$. Under MML, \cref{eq:signrule} gives $d\nu_i\leq0$ for every $i$. If $A$ imports from every partner, $F<0$, and each row of the nonsingular nonnegative $(-J)^{-1}$ has a positive entry, so $d\nu_i<0$ for every $i$; if $J$ is irreducible, $(-J)^{-1}>0$ entrywise (\cref{lem:gs}), so $d\nu_i<0$ for every $i$ whenever $F\neq0$. By \cref{lem:welfare}, the welfare change $-m_A\sum_jb_{Aj}d\nu_j$ is positive, and the aggregate terms of trade improve for the same reason.
-\end{proof}
-
-\begin{proof}[Proof of \cref{prop:reversal}]
-By \cref{lem:welfare}, a marginal tariff on $B$ worsens $A$'s aggregate terms of trade and lowers its welfare to first order if and only if $R_{A|B}>0$. Consider the three-country baseline used in panel (b) of \cref{fig:tot}, with the US-like parameters, $L=(1,0.22,1)$, $\beta_{AB}=0.2$, $\beta_{AC}=0.8$, and the remaining origin weights symmetric. The free-trade baseline is solved at $\bar\rho=3\rho_D=3.96$ and then held fixed, giving $b_{AB}=0.094$. MML holds over the range used in the figure. The aggregate response crosses zero at $\rho^*=3.344$ and is positive above that threshold over the reported range. Hence a discriminatory tariff can worsen $A$'s aggregate terms of trade and reduce its welfare to first order. The general analytical characterization and additional asymmetric configurations are reported in the online supplement.
 \end{proof}
 
 \subsection{Verification}

@@ -1,5 +1,6 @@
-"""Paper Figure 6, panels (a)-(b), and online-supplement Figure S4.1, panel (c)
-(files fig6*).
+"""Earlier target/bystander version of paper Figure 4 (fig:tot), panels (a)-(b),
+kept for the online supplement, and supplement Figure S4.1, panel (c)
+(files figS_aggregate_tot_*).  The paper now uses fig4_tot_decomposition.py.
 
 Panels (a) and (b) plot the aggregate terms-of-trade response
 R_{A|B} = b_AB R^B_B + (1-b_AB) Rbar^B_{-B} at a fixed baseline: (a) symmetric
@@ -85,4 +86,4 @@ for name, (fn, xr) in panels.items():
         ax.set_xlim(*xr)
         ax.set_xlabel(r"$\rho$")
         ax.set_ylabel(r"$\hat Q_{A|B}(\rho)$")
-    style.save(fig, "fig6%s_aggregate_tot.pdf" % name)
+    style.save(fig, "figS_aggregate_tot_%s.pdf" % name)

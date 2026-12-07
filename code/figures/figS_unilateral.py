@@ -1,4 +1,4 @@
-"""Figure 3: bilateral and effective responses to a unilateral tariff,
+"""Earlier version of paper Figure 3 (kept for the online supplement): bilateral and effective responses to a unilateral tariff,
 US-like parameters, N = 3 (panel a) and N = 5 (panel b).  Closed forms of
 Proposition 3.3, cross-checked against the linear solver."""
 import numpy as np
@@ -38,4 +38,4 @@ for panel, N in (("a", 3), ("b", 5)):
     ax.set_title(r"$N=%d$" % N)
     ax.legend(loc="upper center", bbox_to_anchor=(0.45, -0.24), ncol=2, fontsize=8,
               handlelength=2.4, columnspacing=1.0)
-    style.save(fig, "fig3%s_unilateral.pdf" % panel)
+    style.save(fig, "figS_unilateral_%s.pdf" % panel)

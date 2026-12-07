@@ -1,4 +1,4 @@
-"""Figure 7: the 2025 episode (stylized; no model magnitudes).
+"""Figure 6: the 2025 episode (stylized; no model magnitudes).
 
 (a) Monthly-average USD/EUR, USD/CNY, USD/VND, the Fed H.10 broad dollar index
     and the broad index excluding China, % deviation from the January 2025
@@ -69,9 +69,9 @@ ax.set_ylabel("% vs January 2025 average\n(+ = dollar depreciation)", fontsize=8
 finish(ax)
 ax.legend(loc="center left", bbox_to_anchor=(1.01, 0.5), fontsize=7)
 style.os.makedirs(style.OUT, exist_ok=True)
-fig.savefig(os.path.join(style.OUT, "fig7a_fx2025.pdf"), bbox_inches=None)
+fig.savefig(os.path.join(style.OUT, "fig6a_fx2025.pdf"), bbox_inches=None)
 plt.close(fig)
-print("wrote paper/figures/fig7a_fx2025.pdf")
+print("wrote paper/figures/fig6a_fx2025.pdf")
 
 # ------------------------------------------------------------------ (b)
 tar = pd.read_csv(TAR, parse_dates=["effective_date"])
@@ -101,6 +101,6 @@ ax.set_ylabel("pp above pre-2025\nbaseline", fontsize=8)
 ax.set_ylim(0, 155)
 finish(ax)
 ax.legend(loc="center left", bbox_to_anchor=(1.01, 0.5), fontsize=7)
-fig.savefig(os.path.join(style.OUT, "fig7b_tariffs2025.pdf"), bbox_inches=None)
+fig.savefig(os.path.join(style.OUT, "fig6b_tariffs2025.pdf"), bbox_inches=None)
 plt.close(fig)
-print("wrote paper/figures/fig7b_tariffs2025.pdf")
+print("wrote paper/figures/fig6b_tariffs2025.pdf")

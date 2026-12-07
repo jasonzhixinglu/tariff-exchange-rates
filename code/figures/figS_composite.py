@@ -1,4 +1,4 @@
-"""Figure 4: the composite bystander.  (a) N rho_D and the threshold of the
+"""Supplementary figure (not in the paper): the composite bystander.  (a) N rho_D and the threshold of the
 'ordinary-eta' composite against N; (b) eta_C against N for rho in {2, 4, 8}.
 US-like parameters.  Thresholds are computed from the composite economy with
 the linear solver and checked against N rho_D."""
@@ -31,7 +31,7 @@ style.line(ax, Ns, true, 1, r"$N\rho_D$ (composite with $\eta_C$)", marker="o", 
 style.line(ax, Ns, ordinary, 2, r"ordinary-$\eta$ composite", marker="s", ms=4)
 ax.set_xlabel(r"$N$"); ax.set_ylabel(r"bystander threshold in $\rho$")
 ax.set_ylim(0, 14); ax.legend(loc="upper left", fontsize=8)
-style.save(fig, "fig4a_composite_threshold.pdf")
+style.save(fig, "figS_composite_threshold.pdf")
 
 fig, ax = plt.subplots(figsize=(style.PANEL_W, 2.6))
 for slot, rho, mk in zip((1, 2, 3), (2.0, 4.0, 8.0), ("o", "s", "^")):
@@ -43,4 +43,4 @@ ax.text(10.15, CAL["eta"], r"$\eta$", va="center", fontsize=9)
 ax.set_xlabel(r"$N$"); ax.set_ylabel(r"$\eta_C$")
 ax.set_ylim(0, 9.8); ax.legend(loc="upper center", ncol=3, fontsize=8, columnspacing=0.8,
                                handlelength=2.2)
-style.save(fig, "fig4b_eta_C.pdf")
+style.save(fig, "figS_composite_eta_C.pdf")
