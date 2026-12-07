@@ -1,4 +1,4 @@
-"""Section 4.5 and Table 6: exchange-rate changes within each phase of the
+"""Section 4.2 and Table 1: exchange-rate changes within each phase of the
 2025 tariff episode, from monthly averages and from daily data.
 
 Phases are dated by announcements, when markets learn the configuration:

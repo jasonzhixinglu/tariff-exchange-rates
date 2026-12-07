@@ -1,38 +1,137 @@
 \FloatBarrier
-\section{Retaliation and Multilateral Tariff Configurations}
+\section{Tariff Retaliation and the 2025 Tariff Episode}
 \label{sec:tradewars}
 
-How does retaliation change the balance between average protection and relative treatment? Under a unilateral tariff, average protection pushes the tariffing country's currency toward appreciation, while favorable relative treatment pushes untariffed bystanders in the opposite direction. Retaliation strengthens this second force. As a result, the bystander-depreciation threshold falls from $\rho>N\rho_D$ under a unilateral tariff to $\rho>\rho_D$.
+Under symmetry, a unilateral tariff can depreciate the tariffing country's currency against individual trading partners, but the conventional effective appreciation result survives. Under asymmetry, discriminatory protection can also overturn the conventional aggregate terms-of-trade and welfare results. We now show that effective depreciation can arise even under symmetry when trading partners retaliate. Thus, holding the underlying trade environment fixed, the effective exchange-rate response can be reversed simply by changing the configuration of tariffs. This distinction is particularly relevant to understanding exchange-rate movements during the 2025 tariff episode.
 
-\subsection{Retaliation}
+\subsection{Retaliation and trade wars}
+\label{sec:retaliation}
 
-\begin{proposition}[Retaliation and trade wars]
-\label{prop:retaliation}
-At the symmetric benchmark with $N\geq3$ under MML, to first order:
-\begin{enumerate}[label=(\roman*)]
-\item Under bilateral retaliation ($A$ tariffs $B$ and $B$ tariffs $A$ by $d\tau$), $d\nu_B=0$ and
+Return to the fully symmetric benchmark and consider a tariff imposed by country $A$ on country $B$, with $B$ retaliating by a fraction $\gamma$ of $A$'s tariff increase:
+\begin{equation*}
+d\tau_{AB}=d\tau,\qquad d\tau_{BA}=\gamma\,d\tau,\qquad \gamma\in[0,1].
+\end{equation*}
+Since the first-order exchange-rate response is linear in tariff changes, the effects of retaliation can be obtained by superimposing the responses to two unilateral tariffs. Using the average-protection and relative-treatment coefficients of \cref{prop:decomposition}, $A$'s unilateral tariff generates the responses
+\begin{equation*}
+d\log e_{AB}=\frac{\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}}{N-1}\,d\tau,\qquad
+d\log e_{Ac}=\frac{\lambda_{\mathrm{avg}}-\lambda_{\mathrm{rel}}}{N-1}\,d\tau.
+\end{equation*}
+By symmetry, $B$'s retaliatory tariff generates the same responses with the roles of $A$ and $B$ reversed. Combining the two shocks and using the cross-rate identity $e_{Ac}=e_{AB}e_{Bc}$ yields
 \begin{equation}
-\frac{d\nu_c}{d\tau}=\frac{\rho-\rho_D}{(N-1)M_N},\qquad
-\frac{d\nu^E_A}{d\tau}=\frac{N-2}{N-1}\cdot\frac{\rho-\rho_D}{(N-1)M_N}.
+\frac{d\nu_B}{d\tau}=(1-\gamma)\frac{\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}}{N-1},\qquad
+\frac{d\nu_c}{d\tau}=\frac{\lambda_{\mathrm{avg}}-[1+(N-1)\gamma]\lambda_{\mathrm{rel}}}{N-1},
+\label{eq:retal-bilateral}
 \end{equation}
-Both belligerents depreciate against every bystander, and in effective terms, if and only if $\rho>\rho_D$. Cross rates among bystanders are unchanged.
-\item Under a multilateral trade war ($A$ tariffs every partner, and every partner retaliates against $A$), $d\nu_j=d\nu^E_A=\frac{(N-2)(\rho-\rho_D)}{(N-1)M_N}\,d\tau$ for all $j$, so $A$ depreciates against every partner if and only if $\rho>\rho_D$.
-\end{enumerate}
-\end{proposition}
+and
+\begin{equation}
+\frac{d\nu_A^E}{d\tau}=\frac{(N-1-\gamma)\lambda_{\mathrm{avg}}-\gamma N(N-2)\lambda_{\mathrm{rel}}}{(N-1)^2}.
+\label{eq:retal-neer}
+\end{equation}
+Suppose both $\lambda_{\mathrm{avg}}$ and $\lambda_{\mathrm{rel}}$ are negative, as in the nested-CES model under MML. Retaliation attenuates $A$'s appreciation against $B$ while shifting its exchange rates against bystanders toward depreciation. The average-protection effects of the two tariffs work in opposite directions against each other, whereas their relative-treatment effects reinforce each other against bystanders. Consequently, retaliation also shifts $A$'s effective exchange rate toward depreciation.
 
-Under bilateral retaliation, the average-protection effects on the belligerents' bilateral rate cancel, leaving that rate unchanged. Against a bystander, however, the relative-treatment effects reinforce each other. The bystander threshold therefore falls from $N\rho_D$ under a unilateral tariff to $\rho_D$. When $\rho>\rho_D$, both belligerents depreciate against the bystanders and in effective terms.
+These effects are particularly transparent when $B$ retaliates with an equal tariff ($\gamma=1$). The bilateral exchange rate between $A$ and $B$ remains unchanged, and both countries experience the same exchange-rate response against every bystander:
+\begin{equation*}
+\frac{d\nu_c}{d\tau}=\frac{\lambda_{\mathrm{avg}}-N\lambda_{\mathrm{rel}}}{N-1}.
+\end{equation*}
+Both countries therefore depreciate against the bystanders and in effective terms if and only if
+\begin{equation*}
+\frac{\lambda_{\mathrm{rel}}}{\lambda_{\mathrm{avg}}}>\frac{1}{N}.
+\end{equation*}
+Recall from \cref{sec:theorem} that bystander depreciation under a unilateral tariff instead requires $\lambda_{\mathrm{rel}}/\lambda_{\mathrm{avg}}>1$. Retaliation thus lowers the threshold for bystander depreciation and, in contrast to unilateral protection, makes effective depreciation possible even under symmetry.
 
-A multilateral trade war produces the same threshold but shifts the location of adjustment. Under bilateral retaliation, the belligerents' bilateral rate is unchanged and adjustment occurs against the bystanders. In a multilateral trade war there are no untreated bystanders, so all of the tariffing country's bilateral rates move together. In both cases, retaliation increases the importance of relative treatment relative to average protection. \Cref{fig:configurations} compares these responses directly.
+In the nested-CES model, substituting the coefficients from \cref{thm:main} into the preceding expressions gives
+\begin{equation}
+\frac{d\nu_B}{d\tau}=-\frac{(1-\gamma)[N\rho_D+(N-2)\rho]}{N(N-1)M_N},\qquad
+\frac{d\nu_c}{d\tau}=\frac{[1+(N-1)\gamma]\rho-N\rho_D}{N(N-1)M_N},
+\label{eq:retal-ces}
+\end{equation}
+and
+\begin{equation}
+\frac{d\nu_A^E}{d\tau}=\frac{\gamma(N-2)\rho-(N-1-\gamma)\rho_D}{(N-1)^2M_N}.
+\label{eq:retal-ces-neer}
+\end{equation}
+Under MML, the condition for bystander depreciation becomes
+\begin{equation*}
+\rho>\frac{N\rho_D}{1+(N-1)\gamma},
+\end{equation*}
+while effective depreciation occurs if and only if
+\begin{equation*}
+\gamma>\frac{(N-1)\rho_D}{\rho_D+(N-2)\rho}.
+\end{equation*}
+The threshold for bystander depreciation decreases continuously with the extent of retaliation, from $N\rho_D$ under a unilateral tariff to $\rho_D$ under equal retaliation. In particular, when $\rho_D<\rho<N\rho_D$, a unilateral tariff appreciates $A$'s currency against every trading partner, whereas equal retaliation leaves the exchange rate between the two belligerents unchanged and causes both to depreciate against every bystander and in effective terms. The reversal arises entirely from the change in the tariff configuration, with no change in the underlying substitution elasticities or other economic parameters.
 
-\begin{figure}[t]
+\begin{figure}[!htb]
 \centering
-\includegraphics[width=0.94\textwidth]{fig5_configurations.pdf}
-\caption{Unilateral tariffs and retaliation. Under a unilateral tariff, the bystander response changes sign at $\rho=3\rho_D$. Under bilateral retaliation, the threshold falls to $\rho=\rho_D$. $N=3$; US-like calibration. Shading denotes $\rho\in[2,4]$.}
-\label{fig:configurations}
+\includegraphics[width=0.66\textwidth]{fig5_retaliation.pdf}
+\caption{Exchange-rate responses and the extent of retaliation. Country $A$ imposes a tariff on $B$, and $B$ retaliates by a fraction $\gamma$ of $A$'s tariff increase. Increasing retaliation attenuates appreciation against the target and reverses the exchange-rate responses against the bystander and in effective terms. \textit{Notes:} $N=3$, $\alpha_D=0.8$, $\alpha_T=0.4$, $\eta=1.5$, and $\rho=3$.}
+\label{fig:retaliation}
 \end{figure}
 
-\subsection{Connection to Preferential Trade}
+\Cref{fig:retaliation} illustrates this reversal using the three-country benchmark and expenditure shares considered in \cref{fig:unilateral}. As retaliation intensifies, the appreciation against the target diminishes, while the exchange rates against the bystander and in effective terms eventually switch from appreciation to depreciation.
 
-The bystander response is also a third-country terms-of-trade effect of discriminatory protection, connecting the analysis to the preferential-trade literature. In the canonical competing-exporter model, a tariff on one exporter improves the terms of trade of an untariffed exporter because demand is diverted toward it. In the present model, the tariffing country also produces a competing tradable, so diverted expenditure can instead shift toward domestic production.
+The same mechanism extends to a multilateral trade war in which $A$ imposes an equal tariff on every trading partner and every partner retaliates with an equal tariff against $A$. Superimposing the responses to these tariff changes gives
+\begin{equation}
+\frac{d\nu_j}{d\tau}=\frac{d\nu_A^E}{d\tau}=\frac{(N-2)(\rho-\rho_D)}{(N-1)M_N},\qquad j\neq A.
+\label{eq:tradewar}
+\end{equation}
+Hence, under MML, $A$ depreciates against every trading partner if and only if $\rho>\rho_D$, the same condition as under equal bilateral retaliation. In this case there are no untariffed bystanders. Nevertheless, the trading partners benefit from expenditure diversion away from $A$ toward one another. The mechanism therefore depends on relative tariff treatment across countries rather than on the existence of an untariffed country.
 
-The bystander therefore gains only when cross-origin substitution is sufficiently strong relative to domestic diversion. The formal comparison with the competing-exporter model, extensions to a positive common external tariff, and results for discrete preferential cuts are reported in the online supplement.
+These results illustrate why the exchange-rate implications of a tariff cannot be inferred from the tariffing country's own trade policy alone. A tariff configuration dominated by unilateral protection favors effective appreciation, whereas reciprocal protection strengthens the forces toward effective depreciation. We next use this distinction to interpret exchange-rate movements during the 2025 tariff episode.
+
+\subsection{Exchange-rate movements during the 2025 tariff episode}
+\label{sec:episode}
+
+The depreciation of the US dollar during the 2025 tariff episode appears at odds with the conventional prediction that tariffs appreciate the tariffing country's currency. However, the episode involved substantial differences in tariff treatment across trading partners as well as retaliation. Our framework suggests that these features can alter the exchange-rate response through the trade channel itself.
+
+We distinguish three phases of the episode according to the configuration of tariffs: the initial escalation concentrated on China, the subsequent sharp escalation of reciprocal US--China tariffs, and the later period in which US tariffs became more nearly uniform across trading partners. \Cref{fig:episode} shows the evolution of exchange rates and headline tariff rates, while \cref{tab:phases} reports exchange-rate changes within each phase. The Federal Reserve's broad dollar index is the closest empirical counterpart of the model's NEER, and the index excluding China provides a complementary measure of dollar movements against other trading partners.
+
+\begin{figure}[!htbp]
+\centering
+\begin{subfigure}[t]{0.9\textwidth}\centering
+\includegraphics[width=\textwidth]{fig6a_fx2025.pdf}
+\caption{Exchange rates, percent deviation from the January~2025 average (positive = dollar depreciation)}
+\end{subfigure}
+
+\vspace{6pt}
+\begin{subfigure}[t]{0.9\textwidth}\centering
+\includegraphics[width=\textwidth]{fig6b_tariffs2025.pdf}
+\caption{Headline tariff increases above the pre-2025 baseline (percentage points)}
+\end{subfigure}
+\caption{Exchange rates and headline tariff increases during 2025. Shading denotes the three policy phases. Sources: Federal Reserve, BIS, Federal Register, Department of Finance Canada, and China's State Council Tariff Commission.}
+\label{fig:episode}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Exchange-rate changes within the three phases of the 2025 episode (percent; positive = dollar depreciation)}
+\label{tab:phases}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Phase 1} & \multicolumn{2}{c}{Phase 2} & \multicolumn{2}{c}{Phase 3} \\
+ & \multicolumn{2}{c}{Initial escalation} & \multicolumn{2}{c}{US--China retaliation} & \multicolumn{2}{c}{Broader protection} \\
+ & \multicolumn{2}{c}{Feb~1--Apr~2} & \multicolumn{2}{c}{Apr~3--May~12} & \multicolumn{2}{c}{Aug~7--Dec~31} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & Monthly & Daily & Monthly & Daily & Monthly & Daily \\
+\midrule
+\tabinput{tables/tab6_phases.tex}
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\begin{minipage}{0.95\textwidth}\footnotesize
+\textit{Notes:} Monthly columns compare monthly averages (January with March, March with April, July with December); daily columns compare the last available observations at the phase boundaries. VND daily entries (marked $^{a}$) use BIS end-of-month rates. Sources: Federal Reserve H.10 and BIS; see \cref{app:episode-data}.
+\end{minipage}
+\end{table}
+
+The comparison is illustrative rather than a calibration or a causal test. Our model describes comparative-static exchange-rate responses around a balanced free-trade benchmark, whereas observed exchange rates are forward-looking asset prices affected by multiple contemporaneous shocks. Moreover, markets may respond to the tariff configuration expected to prevail rather than only to the tariffs currently in force. Anticipated retaliation may therefore affect exchange rates before retaliatory measures are implemented.
+
+\paragraph{Phase 1: Initial tariff escalation (February~1--April~2).} The United States initially raised tariffs on China, which responded with narrower product-specific tariffs. The United States subsequently imposed tariffs on Canada and Mexico, and Canada retaliated. The configuration therefore combined discriminatory US protection with some retaliation. Under unilateral protection, our framework predicts effective dollar appreciation but allows for depreciation against relatively favorably treated trading partners when cross-origin substitution is sufficiently strong. Retaliation strengthens the forces toward depreciation against these partners and in effective terms. During this phase, the dollar was approximately unchanged against the renminbi but depreciated against the euro and in effective terms. The presence of multiple tariff measures and some retaliation makes this phase difficult to interpret as an example of unilateral protection alone.
+
+\paragraph{Phase 2: US--China retaliation (April~3--May~12).} The United States and China sharply increased tariffs against each other, while most other US trading partners faced a common baseline tariff of 10 percent. Relative to the first phase, reciprocal protection became a much more prominent feature of the tariff configuration. \Cref{sec:retaliation} shows that retaliation attenuates appreciation against the targeted partner while strengthening the forces toward depreciation against other trading partners and in effective terms. The uniform component of US protection works in the opposite direction by strengthening average protection. During this phase, the dollar moved comparatively little against the renminbi but depreciated against the euro and in effective terms, including against the broad index excluding China. This pattern is consistent with the exchange-rate responses associated with bilateral retaliation.
+
+\paragraph{Phase 3: Broader protection with residual retaliation (August~7--December~31).} Following the de-escalation of reciprocal US--China tariffs and the negotiation of tariff arrangements with other trading partners, US tariffs became more nearly uniform across countries, although differences in tariff treatment and some retaliation remained. In our framework, a greater uniform component strengthens the average-protection channel, while a reduction in retaliation weakens the forces toward effective depreciation. The broad dollar index was approximately flat during this phase. Thus, the effective depreciation observed during the earlier phases did not continue to the same extent, although there was no clear reversal toward effective appreciation.
+
+The comparison across phases highlights the importance of distinguishing unilateral from reciprocal protection. In particular, the relatively stable US--China exchange rate and broader dollar depreciation during the sharp escalation of reciprocal tariffs are consistent with the trade-diversion mechanism developed in \cref{sec:retaliation}. This interpretation complements the empirical evidence of \citet{ostry2025}, who find that the dollar tends to appreciate following unilateral US tariffs but depreciate when trading partners retaliate.
+
+The observed exchange-rate movements do not establish the quantitative importance of this mechanism, nor do they rule out other explanations, including changes in risk premia, convenience yields, and perceptions of the dollar's international role, as emphasized by \citet{itskhoki2025} and \citet{kalemliozcan2026}. Rather, our analysis shows that effective dollar depreciation in response to tariffs need not originate outside the trade channel. Once retaliation and multilateral expenditure diversion are taken into account, the same trade environment can generate effective appreciation under unilateral protection and effective depreciation under reciprocal protection.

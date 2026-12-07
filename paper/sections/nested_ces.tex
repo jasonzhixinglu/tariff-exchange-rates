@@ -206,23 +206,6 @@ Let $K\equiv(-J)^{-1}$, and let $b\equiv(b_{Aj})_{j\neq A}$ denote the vector of
 \end{equation}
 where $\mathbf e_j$ is the unit vector corresponding to country $j$. The coefficient $\kappa_j$ measures the sensitivity of $A$'s import-weighted exchange rate to a trade-balance disturbance in country $j$, accounting for both direct trade exposure and indirect exchange-rate adjustment through other countries.
 
-\begin{figure}[t]
-\centering
-\begin{subfigure}[t]{0.40\textwidth}\centering
-\includegraphics[width=\textwidth]{fig4a_tot_decomposition.pdf}
-\caption{Symmetric benchmark}
-\end{subfigure}\hfill
-\begin{subfigure}[t]{0.40\textwidth}\centering
-\includegraphics[width=\textwidth]{fig4b_tot_decomposition.pdf}
-\caption{Small, low-weight target}
-\end{subfigure}
-
-\vspace{4pt}
-\includegraphics[scale=0.90]{fig4_tot_decomposition_legend.pdf}
-\caption{Decomposition of the aggregate terms-of-trade response into average protection and relative treatment under symmetry and asymmetry. Positive values indicate deterioration. \textit{Notes:} $\alpha_D=0.8$, $\alpha_T=0.4$, $\eta=1.5$. Panel (b): $L=(1,0.22,1)$, $\beta_{AB}=0.2$, $\beta_{AC}=0.8$. Preference weights are recalibrated as $\rho$ varies to preserve the baseline allocation at $\bar\rho=3.96$.}
-\label{fig:tot}
-\end{figure}
-
 \begin{proposition}[Aggregate terms-of-trade adjustment under asymmetry]
 \label{prop:reversal}
 At a balanced free-trade baseline satisfying MML, the import-weighted exchange-rate response to any vector of tariff changes $t$ imposed by $A$ is
@@ -241,8 +224,25 @@ where $M_A$ is the baseline value of $A$'s imports and $\operatorname{Cov}_b$ de
 \end{equation}
 \end{proposition}
 
+\begin{figure}[!htb]
+\centering
+\begin{subfigure}[t]{0.40\textwidth}\centering
+\includegraphics[width=\textwidth]{fig4a_tot_decomposition.pdf}
+\caption{Symmetric benchmark}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.40\textwidth}\centering
+\includegraphics[width=\textwidth]{fig4b_tot_decomposition.pdf}
+\caption{Small, low-weight target}
+\end{subfigure}
+
+\vspace{4pt}
+\includegraphics[scale=0.90]{fig4_tot_decomposition_legend.pdf}
+\caption{Decomposition of the aggregate terms-of-trade response into average protection and relative treatment under symmetry and asymmetry. Positive values indicate deterioration. \textit{Notes:} $\alpha_D=0.8$, $\alpha_T=0.4$, $\eta=1.5$. Panel (b): $L=(1,0.22,1)$, $\beta_{AB}=0.2$, $\beta_{AC}=0.8$ at $\bar\rho=3.96$. Preference weights are recalibrated as $\rho$ varies to preserve the baseline allocation.}
+\label{fig:tot}
+\end{figure}
+
 The decomposition identifies how discriminatory protection can overturn the favorable aggregate terms-of-trade effect of average protection. Concentrating tariffs on partners with relatively low values of $\kappa_j$ generates a negative covariance, working against the average-protection effect. For a tariff on a single partner $B$, an aggregate reversal requires both that $\kappa_B<\bar\kappa_A$ and that cross-origin substitution be sufficiently strong relative to domestic diversion. Unlike the bystander-depreciation condition under symmetry, this condition involves equilibrium adjustment coefficients that themselves depend on the substitution elasticities.
 
 \Cref{fig:tot} illustrates the decomposition of the aggregate terms-of-trade response into average protection and relative treatment. Under symmetry, the relative-treatment contribution is zero. With a small, low-weight target, the adverse relative-treatment contribution eventually outweighs the favorable average-protection contribution as cross-origin substitution becomes stronger, reversing the aggregate terms-of-trade and welfare effects of the tariff.
 
-Under asymmetry, bystander depreciation, effective depreciation, and aggregate terms-of-trade deterioration can occur at different values of $\rho$. Moreover, heterogeneous bystanders can experience different exchange-rate responses despite identical tariff treatment, so the exact three-region representation established under symmetry no longer generally applies. Additional asymmetric cases are reported in the online supplement. We next return to the symmetric benchmark and examine how the balance between average protection and relative treatment changes when trading partners retaliate.
+Under asymmetry, bystander depreciation, effective depreciation, and aggregate terms-of-trade deterioration can occur at different values of $\rho$. Moreover, heterogeneous bystanders can experience different exchange-rate responses despite identical tariff treatment, so the exact three-region representation established under symmetry no longer generally applies. We next return to the symmetric benchmark and examine how retaliation changes the balance between average protection and relative treatment.

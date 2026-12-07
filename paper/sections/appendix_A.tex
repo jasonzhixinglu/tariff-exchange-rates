@@ -35,7 +35,19 @@ At the symmetric balanced baseline, $\widetilde J_{il}=mM_N/(N-1)$ for $i,l\in\m
 \end{lemma}
 
 \begin{proof}
-Substituting the symmetric baseline into \cref{eq:linear} gives $\widetilde J_{il}=mM_N/(N-1)$ for $i\neq l$. Homogeneity and balanced trade imply zero row sums, giving $\widetilde J_{ii}=-mM_N$. Deleting the numeraire row and column yields \cref{eq:Jsym}. The corresponding tariff disturbance follows from \cref{eq:linear} at $d\nu=0$, giving \cref{eq:disturbance} and the eigenvalues in \cref{eq:geigen}. Detailed differentiation is reported in the online supplement.
+Set $d\tau=0$ in the $\widetilde J$ version of \cref{eq:linear}, so $dp_{ij}=d\chi_j-d\chi_i$ and $d\log\tilde I_i=d\chi_i$. With equal weights and $l\neq i$,
+\begin{gather*}
+\frac{\partial\log P_{Mk}}{\partial\chi_l}=\frac{1-N\delta_{kl}}{N-1},\qquad
+\sum_{j\neq i}d\log s_{ij}=(N-1)(1-\eta)\alpha_D\,d\log P_{Mi},\\
+\frac{\partial}{\partial\chi_l}\sum_{k\neq i}\log s_{ki}=-(1-\rho)\frac{N-2}{N-1}-\frac{(1-\eta)\alpha_D}{N-1},\\
+d\TB_i=\frac{m}{N-1}\Big[\sum_{k\neq i}(d\log s_{ki}+d\chi_k)-(N-1)(1-\eta)\alpha_D\,d\log P_{Mi}-(N-1)\,d\chi_i\Big],
+\end{gather*}
+so that
+\begin{equation*}
+\widetilde J_{il}=\frac{m}{(N-1)^2}\Big[(N-1)-(1-\rho)(N-2)+N\alpha_D(\eta-1)\Big]=\frac{mM_N}{N-1}.
+\end{equation*}
+Homogeneity of degree one and $\TB_i=0$ give zero row sums, so $\widetilde J_{ii}=-mM_N$. Deleting the numeraire row and column $A$ gives \cref{eq:Jsym}, with eigenvalue $j_S$ on $\operatorname{span}\{\bone\}$ and $Nj_S$ on the zero-sum subspace.
+The corresponding tariff disturbance follows from \cref{eq:linear} at $d\nu=0$, giving \cref{eq:disturbance} and the eigenvalues in \cref{eq:geigen}.
 \end{proof}
 
 At $d\nu=0$, a change $t=(t_j)_{j\in\mathcal I_{-A}}$, $t_j=d\tau_{Aj}$, in $A$'s tariffs moves only $A$'s import prices and income, so among $A$'s partners only $i$'s exports to $A$ change:
@@ -88,4 +100,4 @@ the second of which is positive if and only if $\rho>\rho_D$. For a general tari
 \frac{\rho}{N}(\bar t-t_j)>\rho_D\,\bar t\qquad\Longleftrightarrow\qquad\frac{t_j}{\bar t}<1-\frac{N\rho_D}{\rho}.
 \label{eq:reltreat}
 \end{equation}
-If $A$ raises its tariff by $d\tau$ on $k\leq N-2$ partners, its response against each untargeted partner is $k$ times the unilateral bystander response; the derivation is in the online supplement.
+If $A$ imposes an equal tariff increase $d\tau$ on $k$ partners, then $\bar t=kd\tau/(N-1)$ and $\widetilde t_c=-kd\tau/(N-1)$ for each untargeted partner. Substitution into \cref{eq:lambdas} gives $d\nu_c/d\tau=k(\rho-N\rho_D)/[N(N-1)M_N]$, which establishes the result.

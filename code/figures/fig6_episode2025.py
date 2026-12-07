@@ -9,10 +9,9 @@
     US on Canada (non-USMCA goods; Mexico identical until Aug 1, then 25) and
     Canada's surtax on covered US goods.
 Phases, dated by announcements as in code/checks/episode2025.py: Phase 1,
-China-focused escalation with North American retaliation (Feb 1 - Apr 2);
-Phase 2, US-China retaliation with a uniform baseline (Apr 3 - May 12, to the
-Geneva statement); Phase 3, narrower tariff dispersion with residual
-retaliation (framework rates in force from Aug 7)."""
+initial tariff escalation (Feb 1 - Apr 2); Phase 2, US-China retaliation
+(Apr 3 - May 12, to the Geneva statement); Phase 3, broader protection with
+residual retaliation (framework rates in force from Aug 7)."""
 import os
 from datetime import date
 

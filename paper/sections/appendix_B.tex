@@ -52,6 +52,8 @@ The argument compares the two linearized systems at the benchmark; it does not c
 
 \emph{Composite structure.} Summing \cref{eq:tb} over bystanders, intra-bloc flows cancel, so $\sum_c\TB_c$ has the form of $\TB_C=f_{AC}+f_{BC}-f_{CA}-f_{CB}$. Since all bystander goods face a common price change in $A$ and in $B$, $A$'s and $B$'s demand for the bloc's goods responds as their demand for $C$'s good. It remains to match the bloc's demand for $A$'s and $B$'s goods.
 
+\emph{Flows.} In the $N$-country economy $\sum_cf_{Ac}=\sum_cf_{cA}=m\frac{N-2}{N-1}$; in the composite $f_{AC}=m\frac{N-2}{N-1}$ and, since $1-h_C=2(1-\alpha_D)/(N-1)$, $f_{CA}=\alpha_T(1-h_C)\tfrac12(N-2)=m\frac{N-2}{N-1}$; likewise for $B$, and $f_{AB}=f_{BA}=m/(N-1)$ in both, so $s_{CA}=s_{cA}=m/(N-1)$. All bystander goods face the common price change $d\nu_C+d\tau_{Ac}$ in $A$, so $A$'s import price index, its common share change $d\log s_{Ac}$ and its income response coincide with the composite's, and $\sum_cdf_{Ac}=df_{AC}$; the same holds for $B$. Since $d\log f_{cA}=d\log s_{cA}+d\log\tilde I_c-d\tau_{cA}$ is common across $c$, $\sum_cdf_{cA}=f_{CA}\,d\log f_{cA}$, which fixes $y_C=N-2$. Incomes match because $s_{CA}=s_{cA}$ and $s_{CB}=s_{cB}$, and $d\tau_{cA}=d\tau_{CA}$. The residual share matches because shares sum to one.
+
 \emph{Internal elasticity.} Measure prices in bystander currency, so other bystanders' goods have $dp=0$, and write $S\equiv dp_{cA}+dp_{cB}$ and $D\equiv dp_{cA}-dp_{cB}$. A bystander's import index moves by $S/(N-1)$ and the composite's by $S/2$, so
 \begin{equation*}
 \begin{aligned}
@@ -61,7 +63,18 @@ d\log s_{CA}&=(1-\rho)\frac D2+(1-\eta_C)h_C\frac S2.
 \end{equation*}
 The $D$ terms coincide; the $S$ terms coincide if and only if $(1-\eta_C)(N-1)h_C=(1-\rho)(N-3)+2\alpha_D(1-\eta)$, which, with $(N-1)h_C=N-3+2\alpha_D$, is \cref{eq:etaC}. The argument for $B$'s good replaces $D$ by $-D$.
 
-\emph{Equivalence.} The mapped baseline flows and demand responses therefore reproduce the two independent equilibrium conditions for $(d\nu_B,d\nu_C)$. Nonsingularity gives the same unique solution in the original and composite economies, and the composite trade weights reproduce $A$'s NEER. For $N=3$, $C$ is the single bystander. Additional flow-by-flow verification is reported in the online supplement.
+\emph{Restricted system.} Imposing $d\nu_c=d\nu_C$ on row $B$ and on the sum of the bystander rows of $-J$,
+\begin{equation*}
+-J=j_S\begin{pmatrix}N-1&-(N-2)\\-(N-2)&2(N-2)\end{pmatrix},\qquad \det(-J)=j_S^2N(N-2),
+\end{equation*}
+which for $N\geq3$ is nonsingular if and only if $j_S\neq0$, whatever its sign. With disturbances $F_B$, $F_c$ and $F_C=(N-2)F_c$,
+\begin{equation}
+d\nu_C=\frac{F_B+(N-1)F_c}{Nj_S},\qquad d\nu_B=\frac{2F_B+(N-2)F_c}{Nj_S},
+\label{eq:reducedsol}
+\end{equation}
+the unique solution of both systems. For the unilateral tariff, $F_B+(N-1)F_c=m(\rho-N\rho_D)/(N-1)^2$, so \cref{eq:reducedsol} reproduces the threshold of \cref{prop:unilateral}.
+
+\emph{Equivalence.} The mapped baseline flows and demand responses therefore reproduce the two independent equilibrium conditions for $(d\nu_B,d\nu_C)$. Nonsingularity gives the same unique solution in the original and composite economies, and the composite trade weights reproduce $A$'s NEER. For $N=3$, $C$ is the single bystander.
 \end{proof}
 
 \subsection{Asymmetry and welfare}
@@ -115,25 +128,13 @@ Under MML, $K$ is nonnegative and nonsingular, so $\bar\kappa_A=b'Kb>0$ given in
 By \cref{eq:welfare}, this condition is necessary and sufficient for a first-order welfare loss, completing the proof.
 \end{proof}
 
-\subsection{Retaliation}
+\subsection{Multilateral trade wars}
 
-\begin{proof}[Proof of \cref{prop:retaliation}]
-Under MML $M_N>0$ (\cref{thm:main}), and the response is linear in tariffs, so responses to simultaneous tariffs superpose. (i) Shock~1, $d\tau_{AB}=d\tau$, is \cref{eq:unilateral}. Shock~2, $d\tau_{BA}=d\tau$, is the same experiment with $A$ and $B$ exchanged, so $d\log e_{BA}=-\frac{N\rho_D+(N-2)\rho}{N(N-1)M_N}d\tau$ and $d\log e_{Bc}=\frac{\rho-N\rho_D}{N(N-1)M_N}d\tau$; with $e_{AB}=1/e_{BA}$ and $e_{Ac}=e_{AB}e_{Bc}$,
+Under a multilateral trade war, $A$'s uniform tariff contributes $\lambda_{\mathrm{avg}}d\tau$ to each bilateral exchange-rate response. The retaliatory tariff imposed by partner $j$ contributes $-[\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}]d\tau/(N-1)$ to $d\nu_j$. Each of the other $N-2$ retaliating partners contributes $-\lambda_{\mathrm{rel}}d\tau$ to $d\nu_j$. Summing these contributions gives
 \begin{equation*}
-d\nu^{(2)}_B=\frac{N\rho_D+(N-2)\rho}{N(N-1)M_N}\,d\tau,\qquad d\nu^{(2)}_c=\frac{\rho}{NM_N}\,d\tau.
+\frac{d\nu_j}{d\tau}=\frac{N-2}{N-1}(\lambda_{\mathrm{avg}}-N\lambda_{\mathrm{rel}}).
 \end{equation*}
-Adding shock~1, $d\nu_B=0$ and
-\begin{equation*}
-\frac{d\nu_c}{d\tau}=\frac{\rho-N\rho_D}{N(N-1)M_N}+\frac{\rho}{NM_N}=\frac{\rho-\rho_D}{(N-1)M_N}
-\end{equation*}
-for every bystander, so cross rates among bystanders are unchanged and $d\log e_{Bc}=d\nu_c-d\nu_B=d\nu_c$. With equal weights, $d\nu^E_A=\frac{N-2}{N-1}d\nu_c$, and $B$'s NEER, $[0+(N-2)d\nu_c]/(N-1)$, is the same. Since $M_N>0$ and $N\geq3$, every response has the sign of $\rho-\rho_D$.
-
-(ii) $A$'s uniform tariff contributes $\lambda_{\mathrm{avg}}d\tau=-\frac{\rho_D}{M_N}d\tau$ to every $d\nu_j$. Partner $j$'s tariff on $A$ is shock~2 with $j$ in the role of $B$: it contributes $\frac{N\rho_D+(N-2)\rho}{N(N-1)M_N}d\tau$ to $d\nu_j$ and $\frac{\rho}{NM_N}d\tau$ to each of the other $N-2$ partners. Summing,
-\begin{equation*}
-\frac{d\nu_j}{d\tau}=-\frac{\rho_D}{M_N}+\frac{N\rho_D+(N-2)\rho}{N(N-1)M_N}+\frac{(N-2)\rho}{NM_N}=\frac{(N-2)(\rho-\rho_D)}{(N-1)M_N},
-\end{equation*}
-common to all $j$, so cross rates among partners are unchanged and $d\nu^E_A$ equals this response, with the sign of $\rho-\rho_D$.
-\end{proof}
+Substituting the coefficients from \cref{thm:main} establishes the expression in \cref{sec:retaliation}. Since the response is common across all partners, it also equals the effective exchange-rate response.
 
 \subsection{Verification}
 
