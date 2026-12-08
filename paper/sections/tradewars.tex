@@ -1,82 +1,77 @@
 \FloatBarrier
-\section{Tariff Retaliation and the 2025 Tariff Episode}
+\section{Trade Wars and the 2025 Tariff Episode}
 \label{sec:tradewars}
 
-Under symmetry, a unilateral tariff can depreciate the tariffing country's currency against individual trading partners, but the conventional effective appreciation result survives. Under asymmetry, discriminatory protection can also overturn the conventional aggregate terms-of-trade and welfare results. We now show that effective depreciation can arise even under symmetry when trading partners retaliate. Thus, holding the underlying trade environment fixed, the effective exchange-rate response can be reversed simply by changing the configuration of tariffs. This distinction is particularly relevant to understanding exchange-rate movements during the 2025 tariff episode.
+Under symmetry, a unilateral tariff appreciates the tariffing country's NEER even if its currency depreciates against some trading partners. We show that retaliation by the targeted country can reverse the NEER response and use this result to interpret exchange-rate movements during the 2025 tariff episode.
 
 \subsection{Retaliation and trade wars}
 \label{sec:retaliation}
 
-Return to the fully symmetric benchmark with $N\geq3$ and consider a tariff imposed by country $A$ on country $B$, with $B$ retaliating by a fraction $\gamma$ of $A$'s tariff increase:
+Under symmetry, a unilateral tariff by country $A$ on country $B$ appreciates $A$'s NEER. We examine how much of this appreciation is offset when $B$ retaliates. In the fully symmetric benchmark with $N\geq 3$, suppose $B$ raises its tariff on $A$ by a fraction $\gamma$ of $A$'s tariff increase,
 \begin{equation*}
 d\tau_{AB}=d\tau,\qquad d\tau_{BA}=\gamma\,d\tau,\qquad \gamma\in[0,1].
 \end{equation*}
-Since the first-order exchange-rate response is linear in tariff changes, the effects of retaliation can be obtained by superimposing the responses to two unilateral tariffs. Using the average-protection and relative-treatment coefficients of \cref{prop:decomposition}, $A$'s unilateral tariff generates the responses
-\begin{equation*}
-d\log e_{AB}=\frac{\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}}{N-1}\,d\tau,\qquad
-d\log e_{Ac}=\frac{\lambda_{\mathrm{avg}}-\lambda_{\mathrm{rel}}}{N-1}\,d\tau.
-\end{equation*}
-By symmetry, $B$'s retaliatory tariff generates the same responses with the roles of $A$ and $B$ reversed. Combining the two shocks and using the cross-rate identity $e_{Ac}=e_{AB}e_{Bc}$ yields
+Because the first-order exchange-rate response is linear in tariff changes, we can add the responses to the two tariffs. We use \cref{prop:decomposition} for $A$'s tariff and obtain the response to $B$'s tariff by interchanging $A$ and $B$ and scaling the tariff increase by $\gamma$. Combining the responses using the cross-rate identity $e_{Ac}=e_{AB}e_{Bc}$ gives $A$'s bilateral responses against $B$ and a bystander $c$,
 \begin{equation}
-\frac{d\nu_B}{d\tau}=(1-\gamma)\frac{\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}}{N-1},\qquad
-\frac{d\nu_c}{d\tau}=\frac{\lambda_{\mathrm{avg}}-[1+(N-1)\gamma]\lambda_{\mathrm{rel}}}{N-1},
+\frac{d\nu_B}{d\tau}
+=\frac{(1-\gamma)[\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}]}{N-1},
+\qquad
+\frac{d\nu_c}{d\tau}
+=\frac{\lambda_{\mathrm{avg}}-[1+(N-1)\gamma]\lambda_{\mathrm{rel}}}{N-1}.
 \label{eq:retal-bilateral}
 \end{equation}
-and
+The NEER response is the average of these bilateral responses across $A$'s trading partners,
 \begin{equation}
-\frac{d\nu_A^E}{d\tau}=\frac{(N-1-\gamma)\lambda_{\mathrm{avg}}-\gamma N(N-2)\lambda_{\mathrm{rel}}}{(N-1)^2}.
+\frac{d\nu_A^E}{d\tau}
+=\frac{\lambda_{\mathrm{avg}}}{N-1}
+-\gamma\,\frac{\lambda_{\mathrm{avg}}+N(N-2)\lambda_{\mathrm{rel}}}{(N-1)^2}.
 \label{eq:retal-neer}
 \end{equation}
-Suppose both $\lambda_{\mathrm{avg}}$ and $\lambda_{\mathrm{rel}}$ are negative, as in the nested-CES model under MML. Retaliation attenuates $A$'s appreciation against $B$, since both the average-protection and relative-treatment effects of $B$'s tariff oppose those of $A$'s tariff along their bilateral exchange rate. Against a bystander, however, the average-protection effect of $B$'s tariff is common to $A$ and the bystander and therefore cancels in their cross rate. Only the relative-treatment effect remains, shifting $A$'s exchange rate against the bystander toward depreciation. Both bilateral effects shift $A$'s effective exchange-rate response toward depreciation.
 
-These effects are particularly transparent when $B$ retaliates with an equal tariff ($\gamma=1$). The bilateral exchange rate between $A$ and $B$ remains unchanged, and both countries experience the same exchange-rate response against every bystander:
-\begin{equation*}
-\frac{d\nu_c}{d\tau}=\frac{\lambda_{\mathrm{avg}}-N\lambda_{\mathrm{rel}}}{N-1}.
-\end{equation*}
-Both countries therefore depreciate against the bystanders and in effective terms if and only if
-\begin{equation*}
-\frac{\lambda_{\mathrm{rel}}}{\lambda_{\mathrm{avg}}}>\frac{1}{N}.
-\end{equation*}
-Recall from \cref{sec:theorem} that bystander depreciation under a unilateral tariff instead requires $\lambda_{\mathrm{rel}}/\lambda_{\mathrm{avg}}>1$. Retaliation thus lowers the threshold for bystander depreciation and, in contrast to unilateral protection, makes effective depreciation possible even under symmetry.
+The two terms in \cref{eq:retal-neer} separate the unilateral response from the effect of retaliation. When $\lambda_{\mathrm{avg}}$ and $\lambda_{\mathrm{rel}}$ are both negative, as in the nested-CES model under MML, the first term implies appreciation and the second offsets it in proportion to $\gamma$. Against $B$, both the average-protection and relative-treatment effects of retaliation offset the corresponding effects of $A$'s tariff. Against a bystander, the average-protection effect of $B$'s tariff cancels in the cross rate, so only the relative-treatment effect shifts the response toward depreciation.
 
-In the nested-CES model, substituting the coefficients from \cref{thm:main} into the preceding expressions gives
+The mechanism is particularly transparent when $B$ matches $A$'s tariff increase ($\gamma=1$). In this case, the bilateral exchange rate between $A$ and $B$ is unchanged to first order, and both currencies respond identically against each bystander. The bystander response therefore determines the direction of both NEERs. By \cref{eq:retal-bilateral}, both currencies depreciate in effective terms if and only if $\lambda_{\mathrm{rel}}/\lambda_{\mathrm{avg}}>1/N$.
+
+More generally, the extent of retaliation needed to reverse $A$'s NEER response depends on the substitution elasticities. Substituting the coefficients from \cref{thm:main} gives
 \begin{equation}
-\frac{d\nu_B}{d\tau}=-\frac{(1-\gamma)[N\rho_D+(N-2)\rho]}{N(N-1)M_N},\qquad
-\frac{d\nu_c}{d\tau}=\frac{[1+(N-1)\gamma]\rho-N\rho_D}{N(N-1)M_N},
+\frac{d\nu_B}{d\tau}
+=-\frac{(1-\gamma)[N\rho_D+(N-2)\rho]}{N(N-1)M_N},
+\qquad
+\frac{d\nu_c}{d\tau}
+=\frac{[1+(N-1)\gamma]\rho-N\rho_D}{N(N-1)M_N},
 \label{eq:retal-ces}
 \end{equation}
 and
 \begin{equation}
-\frac{d\nu_A^E}{d\tau}=\frac{\gamma(N-2)\rho-(N-1-\gamma)\rho_D}{(N-1)^2M_N}.
+\frac{d\nu_A^E}{d\tau}
+=\frac{\gamma(N-2)\rho-(N-1-\gamma)\rho_D}{(N-1)^2M_N}.
 \label{eq:retal-ces-neer}
 \end{equation}
-Under MML, the condition for bystander depreciation becomes
+Under MML, $A$'s currency depreciates against bystanders if
 \begin{equation*}
-\rho>\frac{N\rho_D}{1+(N-1)\gamma},
+\gamma>\frac{N\rho_D-\rho}{(N-1)\rho},
 \end{equation*}
-while effective depreciation occurs if and only if
+and in effective terms if
 \begin{equation*}
 \gamma>\frac{(N-1)\rho_D}{\rho_D+(N-2)\rho}.
 \end{equation*}
-The threshold for bystander depreciation decreases continuously with the extent of retaliation, from $N\rho_D$ under a unilateral tariff to $\rho_D$ under equal retaliation. In particular, when $\rho_D<\rho<N\rho_D$, a unilateral tariff appreciates $A$'s currency against every trading partner, whereas equal retaliation leaves the exchange rate between the two belligerents unchanged and causes both to depreciate against every bystander and in effective terms. The reversal arises entirely from the change in the tariff configuration, with no change in the underlying substitution elasticities or other economic parameters.
 
-\Cref{fig:retaliation} illustrates these results using the three-country benchmark and expenditure shares considered in \cref{fig:unilateral}. As retaliation intensifies, $A$ first switches from appreciation to depreciation against the bystander and subsequently depreciates in effective terms, while continuing to appreciate against the target until retaliation is complete. Thus, bystander depreciation can arise with considerably less retaliation than is required for effective depreciation.
+Retaliation can reverse $A$'s NEER response if and only if $\rho>\rho_D$. In that case, the threshold for effective depreciation, $(N-1)\rho_D/[\rho_D+(N-2)\rho]$, falls as $\rho/\rho_D$ rises. When $\rho_D<\rho<N\rho_D$, $A$'s currency appreciates against every trading partner in the absence of retaliation ($\gamma=0$). As $\gamma$ rises, $A$'s currency begins to depreciate against bystanders while it still appreciates against $B$. Once $\gamma$ exceeds the threshold for effective depreciation, the depreciation against bystanders outweighs the remaining appreciation against $B$. \Cref{fig:retaliation} illustrates this sequence using the three-country benchmark and expenditure shares from \cref{fig:unilateral}.
+
+Finally, the bilateral retaliation analysis extends to tariffs on several partners. Suppose $A$ raises its tariff on each partner $j$ by $d\tau_{Aj}\geq0$, not all zero, and $j$ retaliates by a fraction $\gamma_j$ of that increase. At first order, $A$'s NEER response is the sum of the responses to these tariff pairs. Under MML, $A$'s currency depreciates in effective terms if and only if the average retaliation fraction, weighted by $A$'s tariff increases, exceeds the bilateral cutoff,
+\begin{equation*}
+\frac{\sum_{j\ne A}\gamma_j\,d\tau_{Aj}}
+     {\sum_{j\ne A}d\tau_{Aj}}
+>
+\frac{(N-1)\rho_D}{\rho_D+(N-2)\rho}.
+\end{equation*}
 
 \begin{figure}[!htb]
 \centering
 \includegraphics[width=0.66\textwidth]{fig5_retaliation.pdf}
-\caption{Exchange-rate responses and the extent of retaliation. Country $A$ imposes a tariff on $B$, and $B$ retaliates by a fraction $\gamma$ of $A$'s tariff increase. Increasing retaliation attenuates appreciation against the target and reverses the exchange-rate responses against the bystander and in effective terms. \textit{Notes:} Positive values indicate depreciation of $A$'s currency. $N=3$, $\alpha_D=0.8$, $\alpha_T=0.4$, $\eta=1.5$, and $\rho=3$.}
+\caption{Exchange-rate responses to retaliation. As $B$ matches a larger fraction $\gamma$ of $A$'s tariff increase, $A$'s currency depreciates first against the bystander and then in effective terms. \textit{Notes:} Positive values indicate depreciation of $A$'s currency. $N=3$, $\alpha_D=0.8$, $\alpha_T=0.4$, $\eta=1.5$, and $\rho=3$.}
 \label{fig:retaliation}
 \end{figure}
-
-The same mechanism extends to a multilateral trade war in which $A$ imposes an equal tariff on every trading partner and every partner retaliates with an equal tariff against $A$. Superimposing the responses to these tariff changes gives
-\begin{equation}
-\frac{d\nu_j}{d\tau}=\frac{d\nu_A^E}{d\tau}=\frac{(N-2)(\rho-\rho_D)}{(N-1)M_N},\qquad j\neq A.
-\label{eq:tradewar}
-\end{equation}
-Hence, under MML, $A$ depreciates against every trading partner if and only if $\rho>\rho_D$, the same condition as under equal bilateral retaliation. In this case there are no untariffed bystanders, but $A$'s trading partners do not impose tariffs on one another. Expenditure diversion therefore favors trade among $A$'s partners at the expense of trade with $A$. Effective depreciation can thus arise even when the tariffing country treats all its partners equally, provided that the resulting pattern of reciprocal protection favors trade among those partners.
-
-These results illustrate why the exchange-rate implications of a tariff cannot be inferred from the tariffing country's own trade policy alone. A tariff configuration dominated by unilateral protection favors effective appreciation, whereas reciprocal protection strengthens the forces toward effective depreciation. We next use this distinction to interpret exchange-rate movements during the 2025 tariff episode.
 
 \subsection{Exchange-rate movements during the 2025 tariff episode}
 \label{sec:episode}

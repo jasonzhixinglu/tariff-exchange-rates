@@ -130,11 +130,15 @@ By \cref{eq:welfare}, this condition is necessary and sufficient for a first-ord
 
 \subsection{Multilateral trade wars}
 
-Under a multilateral trade war, $A$'s uniform tariff contributes $\lambda_{\mathrm{avg}}d\tau$ to each bilateral exchange-rate response. The retaliatory tariff imposed by partner $j$ contributes $-[\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}]d\tau/(N-1)$ to $d\nu_j$. Each of the other $N-2$ retaliating partners contributes $-\lambda_{\mathrm{rel}}d\tau$ to $d\nu_j$. Summing these contributions gives
+Suppose $A$ raises its tariff on each partner $j$ by $d\tau_{Aj}\geq0$, not all zero, and $j$ retaliates by $\gamma_j\,d\tau_{Aj}$. By symmetry, the pair of tariffs between $A$ and $j$ contributes to $A$'s NEER the response in \cref{eq:retal-ces-neer} with $j$ in the role of $B$, $\gamma=\gamma_j$ and $d\tau=d\tau_{Aj}$. Writing the numerator of \cref{eq:retal-ces-neer} as $\gamma[\rho_D+(N-2)\rho]-(N-1)\rho_D$ and summing over partners gives
 \begin{equation*}
-\frac{d\nu_j}{d\tau}=\frac{N-2}{N-1}(\lambda_{\mathrm{avg}}-N\lambda_{\mathrm{rel}}).
+d\nu^E_A=\frac{[\rho_D+(N-2)\rho]\sum_{j\neq A}\gamma_j\,d\tau_{Aj}-(N-1)\rho_D\sum_{j\neq A}d\tau_{Aj}}{(N-1)^2M_N}.
 \end{equation*}
-Substituting the coefficients from \cref{thm:main} establishes the expression in \cref{sec:retaliation}. Since the response is common across all partners, it also equals the effective exchange-rate response.
+Under MML $M_N>0$, so $d\nu^E_A>0$ if and only if the weighted-average condition in \cref{sec:retaliation} holds. In a multilateral trade war, $d\tau_{Aj}=d\tau$ and $\gamma_j=1$ for every partner, and the condition reduces to $\rho>\rho_D$. In this case $A$'s uniform tariff contributes $\lambda_{\mathrm{avg}}d\tau$ to each bilateral response, the retaliatory tariff imposed by partner $j$ contributes $-[\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}]d\tau/(N-1)$ to $d\nu_j$, and each of the other $N-2$ partners contributes $-\lambda_{\mathrm{rel}}d\tau$. Summing these contributions and substituting the coefficients from \cref{thm:main} gives the common response
+\begin{equation*}
+\frac{d\nu_j}{d\tau}=\frac{N-2}{N-1}(\lambda_{\mathrm{avg}}-N\lambda_{\mathrm{rel}})=\frac{(N-2)(\rho-\rho_D)}{(N-1)M_N},\qquad j\neq A,
+\end{equation*}
+which therefore also equals the effective exchange-rate response.
 
 \subsection{Verification}
 
