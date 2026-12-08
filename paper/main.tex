@@ -22,10 +22,12 @@
 
 \onehalfspacing
 \graphicspath{{figures/}}
-\captionsetup{font=small,labelfont=bf}
-\captionsetup[sub]{font=small}
+\captionsetup{font=footnotesize,labelfont=bf}
+\captionsetup[sub]{font=footnotesize}
 \numberwithin{equation}{section}
-\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{3em}
+\clubpenalty=10000
+\widowpenalty=10000
 
 % Theorem environments, numbered within section (cleveref is loaded first so
 % that shared counters keep their own names in \cref).
@@ -59,36 +61,21 @@
 \DeclareMathOperator{\adj}{adj}
 \hyphenation{none-the-less}
 
-\title{\textbf{Understanding Multilateral Tariffs and Exchange Rates}\thanks{Preliminary draft. The views expressed are those of the authors and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.}}
-\author{Jason Lu\\[2pt]
-  {\small International Monetary Fund}\\
-  {\small Research Department}\\
-  {\small\href{mailto:jlu2@imf.org}{jlu2@imf.org}}
-  \and
-  Dimitre Milkov\\[2pt]
-  {\small International Monetary Fund}\\
-  {\small Research Department}\\
-  {\small\href{mailto:dmilkov@imf.org}{dmilkov@imf.org}}}
-\date{December 7, 2026}
+\title{Understanding Multilateral Tariffs and Exchange Rates}
+\author{Jason Lu\thanks{Email: \texttt{jlu2@imf.org}. Preliminary draft. The views expressed herein are those of the authors and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.} \\ International Monetary Fund \and Dimitre Milkov\thanks{Email: \texttt{dmilkov@imf.org}.} \\ International Monetary Fund}
+\date{December 2026}
 
 \begin{document}
-
-\begingroup
-\singlespacing
 \maketitle
-\thispagestyle{empty}
+
 \begin{abstract}
-\small\noindent\input{sections/abstract}
+\input{sections/abstract}
+
+\medskip
+\noindent\textit{Keywords:} multilateral tariffs, exchange rates, trade diversion, terms of trade, Marshall--Lerner condition.
+
+\noindent\textit{JEL codes:} F13, F31, F41.
 \end{abstract}
-
-\vspace{4pt}
-\noindent\textbf{Keywords:} multilateral tariffs, exchange rates, trade diversion, terms of trade, Marshall--Lerner condition.
-
-\noindent\textbf{JEL codes:} F13, F31, F41.
-\clearpage
-\endgroup
-\setcounter{page}{1}
-\onehalfspacing
 
 \input{sections/intro}
 \input{sections/framework}
@@ -96,12 +83,10 @@
 \input{sections/tradewars}
 \input{sections/conclusion}
 
-\clearpage
-\singlespacing
-\bibliographystyle{aer}
+\bibliographystyle{plainnat}
 \bibliography{refs}
-\onehalfspacing
 
+\clearpage
 \appendix
 \crefalias{section}{appendix}
 \crefalias{subsection}{appendix}
