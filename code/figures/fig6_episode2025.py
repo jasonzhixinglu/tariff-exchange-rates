@@ -29,8 +29,8 @@ PHASES = [(pd.Timestamp("2025-02-01"), pd.Timestamp("2025-04-02"), "Phase 1"),
           (pd.Timestamp("2025-04-03"), pd.Timestamp("2025-05-12"), "Phase 2"),
           (pd.Timestamp("2025-08-07"), END, "Phase 3")]
 SHADES = ["#eeeeee", "#dcdcdc", "#eeeeee"]
-SIZE = (style.FULL_W, 2.35)
-MARGINS = dict(left=0.09, right=0.80, top=0.93, bottom=0.14)
+SIZE = (style.FULL_W, 1.95)
+MARGINS = dict(left=0.09, right=0.80, top=0.92, bottom=0.16)
 
 
 def shade(ax, label=False):

@@ -55,7 +55,30 @@ For $m\geq1/N$, $H_N(\rho)\leq H_N(0)<0$.
 \subsection{Data notes for the 2025 episode}
 \label{app:episode-data}
 
-\paragraph{Exchange-rate data.} Bilateral rates and the nominal broad dollar index (goods and services) are from the Federal Reserve H.10 release, obtained from FRED (series DEXUSEU, DEXCHUS, DEXCAUS, DEXMXUS and DTWEXBGS). Rates are expressed in dollars per unit of foreign currency (the CNY, CAD and MXN quotes are inverted), and the broad index is inverted, so a rise is a dollar depreciation. The index excluding China removes the renminbi from the daily log change of the broad index using China's 2025 H.10 weight (10.9 percent) and divides by one minus that weight, so that the remaining H.10 trade weights are renormalized to sum to one. No daily dong series is available; the VND row of \cref{tab:phases} uses BIS monthly averages in the monthly columns and BIS end-of-month rates in the daily columns (marked $^{a}$), running from end-January to end-March, end-March to end-April and end-July to end-December. ``Monthly'' compares monthly averages, January with March (Phase~1), March with April (Phase~2) and July with December (Phase~3), so the monthly windows do not coincide exactly with the phase dates; ``daily'' runs from January~31 to April~2, April~2 to May~12 and August~6 to December~31. Panel~(a) of \cref{fig:episode} plots monthly averages at mid-month, relative to each series' January~2025 average; the August dong average is missing in the source.
+\paragraph{Exchange-rate data.} Bilateral rates and the nominal broad dollar index (goods and services) are from the Federal Reserve H.10 release, obtained from FRED (series DEXUSEU, DEXCHUS, DEXCAUS, DEXMXUS and DTWEXBGS). Rates are expressed in dollars per unit of foreign currency (the CNY, CAD and MXN quotes are inverted), and the broad index is inverted, so a rise is a dollar depreciation. The index excluding China removes the renminbi from the daily log change of the broad index using China's 2025 H.10 weight (10.9 percent) and divides by one minus that weight, so that the remaining H.10 trade weights are renormalized to sum to one. No daily dong series is available; the VND row of \cref{tab:phases} uses BIS monthly averages in the monthly columns and BIS end-of-month rates in the daily columns (marked $^{a}$), running from end-January to end-March, end-March to end-April and end-July to end-December. ``Monthly'' compares monthly averages, January with March (Phase~1), March with April (Phase~2) and July with December (Phase~3), so the monthly windows do not coincide exactly with the phase dates; ``daily'' runs from January~31 to April~2, April~2 to May~12 and August~6 to December~31. Panel~(a) of \cref{fig:episode} plots monthly averages at mid-month, relative to each series' January~2025 average; the August dong average is missing in the source. The numerical comparisons reported in the main text use the daily phase-boundary observations.
+
+\begin{table}[!htb]
+\centering
+\caption{Exchange-rate changes within the three phases of the 2025 episode (percent; positive = dollar depreciation)}
+\label{tab:phases}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Phase 1} & \multicolumn{2}{c}{Phase 2} & \multicolumn{2}{c}{Phase 3} \\
+ & \multicolumn{2}{c}{Initial escalation} & \multicolumn{2}{c}{US--China retaliation} & \multicolumn{2}{c}{Broader protection} \\
+ & \multicolumn{2}{c}{Feb~1--Apr~2} & \multicolumn{2}{c}{Apr~3--May~12} & \multicolumn{2}{c}{Aug~7--Dec~31} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & Monthly & Daily & Monthly & Daily & Monthly & Daily \\
+\midrule
+\tabinput{tables/tab6_phases.tex}
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\begin{minipage}{0.95\textwidth}\footnotesize
+\textit{Notes:} Monthly columns compare monthly averages (January with March, March with April, July with December); daily columns compare the last available observations at the phase boundaries. VND daily entries (marked $^{a}$) use BIS end-of-month rates. Sources: Federal Reserve H.10 and BIS.
+\end{minipage}
+\end{table}
 
 \paragraph{Tariff data and chronology.} Panel~(b) of \cref{fig:episode} plots statutory headline tariffs above the pre-2025 baseline by effective date: US tariffs on China, China's across-the-board tariffs on the United States, US tariffs on the European Union, the 10 percent US baseline on unlisted partners, US tariffs on Canada, and Canada's tariffs on covered US goods. These are headline statutory rates, not trade-weighted measures, and they omit Section~232 product tariffs, exclusions and de minimis changes. Sources are Federal Register executive orders, the Department of Finance Canada, and USDA Foreign Agricultural Service summaries of State Council Tariff Commission announcements. By effective date (2025), the rates in percent are as follows. US on China: 10 (February~4), 20 (March~4), 30 (April~5), 104 (April~9), 145 (April~10), 30 (May~14), 20 (November~10). China on the United States, across the board: 84 (April~10), 125 (April~12), 10 (May~14). US on the EU: 10 (April~5), 20 (April~9 only), 10 (April~10), 15 inclusive of MFN duties (August~7). US baseline on unlisted partners: 10 (April~5). US on Canada: 25 (March~4), applying only to non-USMCA goods from March~7 (10 percent on energy), and 35 (August~1); the rate on Mexico was 25 from March~4 to year-end, also excluding USMCA-qualifying goods from March~7 (not shown). Canada on the United States: 25 on covered goods (March~4), with coverage widened on March~13 and April~9 and narrowed to steel, aluminium and autos on September~1.
 

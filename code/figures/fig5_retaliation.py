@@ -63,6 +63,6 @@ ax.set_xticklabels(["0\nUnilateral tariff", "0.25", "0.5", "0.75", "1\nEqual ret
 for t, ha in zip((ax.get_xticklabels()[0], ax.get_xticklabels()[-1]), ("left", "right")):
     t.set_ha(ha)
 ax.set_xlabel(r"Retaliation intensity, $\gamma$")
-ax.set_ylabel(r"Response per unit $d\tau$")
+ax.set_ylabel(r"Exchange-rate response per unit $d\tau$")
 ax.legend(loc="lower right", handlelength=2.4)
 style.save(fig, "fig5_retaliation.pdf")
