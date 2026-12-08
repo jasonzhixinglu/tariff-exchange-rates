@@ -36,14 +36,15 @@ The benchmark is invariant to relabeling $A$'s partners, so \cref{prop:decomposi
 \end{proof}
 
 \begin{proof}[Proof of \cref{prop:unilateral}]
-\Cref{eq:unilateral} follows from \cref{eq:lambdas} (\cref{app:linear-unilateral}). Under MML $M_N>0$, and $\rho_D>0$ since $\alpha_D\eta>0$; hence $d\nu^E_A/d\tau<0$ and, since $N\rho_D+(N-2)\rho>0$, $d\nu_B/d\tau<0$. The denominator of $d\nu_c/d\tau$ is positive, so $d\nu_c/d\tau>0$ if and only if $\rho>N\rho_D$, with $d\nu_c=0$ at $\rho=N\rho_D$. For (iii), for any untariffed bystander $c$, $t_c=0$. \Cref{eq:lambdas} therefore gives $d\nu_c=(\lambda_{\mathrm{avg}}-\lambda_{\mathrm{rel}})\bar t$. Under MML and for $\bar t>0$, this response is positive if and only if $\rho>N\rho_D$, for any distribution of tariff increases across the targeted partners. For a general tariff vector with $\bar t>0$, \cref{eq:reltreat} gives the stated condition; when $t_j\geq0$ its left side is nonnegative, so it can hold only if $1-N\rho_D/\rho>0$, that is, $\rho>N\rho_D$, and it then implies $t_j<\bar t$.
+\Cref{eq:unilateral} follows from \cref{eq:lambdas} (\cref{app:linear-unilateral}). Under MML $M_N>0$, and $\rho_D>0$ since $\alpha_D\eta>0$; hence $d\nu^E_A/d\tau<0$ and, since $N\rho_D+(N-2)\rho>0$, $d\nu_B/d\tau<0$. The denominator of $d\nu_c/d\tau$ is positive, so $d\nu_c/d\tau>0$ if and only if $\rho>N\rho_D$, with $d\nu_c=0$ at $\rho=N\rho_D$. For part (iii), \cref{app:linear-unilateral} establishes the bystander result for any
+distribution of tariff increases across the targeted partners. For a general tariff vector with $\bar t>0$, \cref{eq:reltreat} gives the stated condition; when $t_j\geq0$ its left side is nonnegative, so it can hold only if $1-N\rho_D/\rho>0$, that is, $\rho>N\rho_D$, and it then implies $t_j<\bar t$.
 \end{proof}
 
 \begin{proof}[Proof of \cref{cor:single}]
 Since $N\rho_D=N[1+\alpha_D(\eta-1)-\alpha_T(1-\alpha_D)]$, \cref{eq:single} is an identity; under $\alpha_D\geq1/N$ both terms on its right are nonnegative, so $N\rho_D\geq\eta$, and since a bystander depreciation requires $\rho>N\rho_D$ (\cref{prop:unilateral}), it requires $\rho>\eta$. With $\rho=\eta=\sigma$, \cref{eq:unilateral} gives $d\nu_c/d\tau=(\sigma-N\rho_D)/[N(N-1)M_N]$ with $\sigma-N\rho_D=-[\sigma(N\alpha_D-1)+N(1-\alpha_D)(1-\alpha_T)]\leq0$; MML is used only to give $M_N>0$, so $d\nu_c/d\tau\leq0$. Since $\sigma>0$ and $\alpha_D<1$, the bracket vanishes if and only if $\alpha_D=1/N$ and $\alpha_T=1$. At $\alpha_D=1/N$, $N\rho_D-\sigma=(N-1)(1-\alpha_T)$ and $M_N=\sigma>0$, so MML holds for every $\sigma>0$, and $d\nu_c/d\tau=-(1-\alpha_T)/(N\sigma)$, which is negative and tends to zero as $\sigma\to\infty$ if $\alpha_T<1$ and is identically zero if $\alpha_T=1$.
 \end{proof}
 
-\Cref{prop:composite} applies to any marginal tariff change that is invariant to permutations of the $N-2$ bystanders and leaves tariffs among bystanders unchanged; the composite's tariffs are the common bystander values. In the three-region economy, $C$ has income $y_C=N-2$, domestic share of tradable expenditure $h_C$ with $(N-1)h_C=N-3+2\alpha_D$, weight $\tfrac12$ on each of $A$ and $B$ in its import nest, tradable share $\alpha_T$, cross-origin elasticity $\rho$ and home--import elasticity $\eta_C$; $A$ and $B$ place import weight $\frac{1}{N-1}$ on each other and $\frac{N-2}{N-1}$ on $C$.
+\Cref{prop:composite} applies to any marginal tariff change that is invariant to permutations of the $N-2$ bystanders and leaves tariffs among bystanders unchanged; the composite's tariffs are the common bystander values. In the three-region economy, $C$ has income $y_C=N-2$, domestic share of tradable expenditure $h_C$ with $(N-1)h_C=N-3+2\alpha_D$, weight $\tfrac12$ on each of $A$ and $B$ in its import nest, tradable share $\alpha_T$, cross-origin elasticity $\rho$, and domestic--import substitution elasticity $\eta_C$; $A$ and $B$ place import weight $\frac{1}{N-1}$ on each other and $\frac{N-2}{N-1}$ on $C$.
 
 \begin{proof}[Proof of \cref{prop:composite}]
 The argument compares the two linearized systems at the benchmark; it does not claim that the nonlinear economies coincide at finite tariffs.
@@ -117,7 +118,7 @@ For a marginal tariff on a single partner $B$, we have $\bar t_b=b_{AB}\,d\tau$ 
 \begin{equation}
 \operatorname{Cov}_b(\kappa_j,t_j)=b_{AB}(\kappa_B-\bar\kappa_A)\,d\tau.
 \end{equation}
-Substituting these expressions into \cref{eq:bdnu} and dividing by $d\tau$ gives the import-weighted exchange-rate response $R_{A|B}$ per unit increase in the tariff on $B$,
+Dividing \cref{eq:bdnu} by $d\tau$ gives the response per unit tariff increase.
 \begin{equation}
 R_{A|B}=M_A b_{AB}\left[-\rho_{D,A}\bar\kappa_A+\rho_A(\bar\kappa_A-\kappa_B)\right].
 \end{equation}

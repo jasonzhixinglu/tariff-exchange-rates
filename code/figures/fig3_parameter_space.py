@@ -63,7 +63,7 @@ ax.text(2.3, 0.6, "No bystander depreciation", fontsize=8, color=MUTED,
         ha="center", va="center")
 
 ax.set_xlim(*ETA); ax.set_ylim(*RHO)
-ax.set_xlabel(r"Domestic-import elasticity, $\eta$")
+ax.set_xlabel(r"Domestic$\endash$import substitution elasticity, $\eta$")
 ax.set_ylabel(r"Cross-origin elasticity, $\rho$")
 ax.set_xticks([1.0, 1.5, 2.0, 2.5, 3.0]); ax.set_yticks([0, 2, 4, 6, 8])
 style.ticks(ax, x="%.1f", y="%d")
