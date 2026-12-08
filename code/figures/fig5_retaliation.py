@@ -53,13 +53,14 @@ style.zero_line(ax)
 ax.plot(g, dB, color=BLUE, lw=1.6, label=r"Target, $d\nu_B$")
 ax.plot(g, dc, color=ORANGE, lw=1.6, ls=(0, (5, 2)), label=r"Bystander, $d\nu_c$")
 ax.plot(g, dE, color=AQUA, lw=1.6, ls=(0, (1, 1.5)), label=r"Effective, $d\nu^E_A$")
-for gz, lab in ((g_c, r"$\gamma=%.2f$" % g_c), (g_E, r"$\gamma=%.2f$" % g_E)):
+for gz, lab in ((g_c, r"$\gamma_c=%.2f$" % g_c), (g_E, r"$\gamma_E=%.2f$" % g_E)):
     ax.axvline(gz, color=MUTED, lw=0.5, ls=(0, (2, 2)), zorder=0)
     ax.plot([gz], [0.0], "o", color=INK, ms=3.5, zorder=5)
     ax.text(gz + 0.015, -0.015, lab, fontsize=8, color=INK, ha="left", va="top")
 ax.set_xlim(0, 1)
 ax.set_xticks([0, 0.25, 0.5, 0.75, 1])
-ax.set_xticklabels(["0\nUnilateral tariff", "0.25", "0.5", "0.75", "1\nEqual retaliation"])
+ax.set_xticklabels(["0.00\nUnilateral tariff", "0.25", "0.50", "0.75", "1.00\nEqual retaliation"])
+style.ticks(ax, x=None, y="%.1f")
 for t, ha in zip((ax.get_xticklabels()[0], ax.get_xticklabels()[-1]), ("left", "right")):
     t.set_ha(ha)
 ax.set_xlabel(r"Retaliation intensity, $\gamma$")

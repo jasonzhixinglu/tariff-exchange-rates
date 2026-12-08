@@ -58,11 +58,13 @@ ax.plot(eta, eta, color=GREY, lw=1.0, ls=(0, (1, 1.5)))
 ax.text(2.55, threshold(2.55) - 0.3, r"$\rho=3\rho_D$", fontsize=8.5, color=INK,
         ha="left", va="top")
 ax.text(2.95, 3.25, r"$\rho=\eta$", fontsize=8.5, color=INK, ha="right", va="bottom")
-ax.text(1.12, 8.3, "bystander depreciation", fontsize=8, color=MUTED, ha="left", va="center")
-ax.text(2.3, 0.6, "no bystander depreciation", fontsize=8, color=MUTED,
+ax.text(1.12, 8.3, "Bystander depreciation", fontsize=8, color=MUTED, ha="left", va="center")
+ax.text(2.3, 0.6, "No bystander depreciation", fontsize=8, color=MUTED,
         ha="center", va="center")
 
 ax.set_xlim(*ETA); ax.set_ylim(*RHO)
-ax.set_xlabel(r"domestic-import elasticity, $\eta$")
-ax.set_ylabel(r"cross-origin elasticity, $\rho$")
+ax.set_xlabel(r"Domestic-import elasticity, $\eta$")
+ax.set_ylabel(r"Cross-origin elasticity, $\rho$")
+ax.set_xticks([1.0, 1.5, 2.0, 2.5, 3.0]); ax.set_yticks([0, 2, 4, 6, 8])
+style.ticks(ax, x="%.1f", y="%d")
 style.save(fig, "fig3_parameter_space.pdf")

@@ -10,19 +10,19 @@ Free trade is not required. By homogeneity and Euler's theorem, $\sum_{l\in\math
 \begin{equation*}
 |J_{ii}|-\sum_{l\in\mathcal I_{-A},\,l\neq i}J_{il}=\widetilde J_{iA}\geq0,
 \end{equation*}
-strictly in at least one row. The diagonal of $-J$ is strictly positive: for $N=2$, $|J_{BB}|=\widetilde J_{BA}>0$; for $N\geq3$, $J_{ii}=0$ would force the nonnegative off-diagonal entries of row $i$ to vanish, contradicting irreducibility. Write $-J=D-K$ with $D=\operatorname{diag}(-J)>0$ and $K\geq0$. The matrix $D^{-1}K$ is nonnegative and irreducible, with every row sum at most one and at least one strictly below one. The spectral radius of an irreducible nonnegative matrix is at most its largest row sum, with equality only if all row sums are equal (Perron--Frobenius), so the spectral radius of $D^{-1}K$ is below one and
+strictly in at least one row. The diagonal of $-J$ is strictly positive: for $N=2$, $|J_{BB}|=\widetilde J_{BA}>0$; for $N\geq3$, $J_{ii}=0$ would force the nonnegative off-diagonal entries of row $i$ to vanish, contradicting irreducibility. Write $-J=D-H$ with $D=\operatorname{diag}(-J)>0$ and $H\geq0$. The matrix $D^{-1}H$ is nonnegative and irreducible, with every row sum at most one and at least one strictly below one. The spectral radius of an irreducible nonnegative matrix is at most its largest row sum, with equality only if all row sums are equal (Perron--Frobenius), so the spectral radius of $D^{-1}H$ is below one and
 \begin{equation*}
-(-J)^{-1}=(I-D^{-1}K)^{-1}D^{-1}=\sum_{k\geq0}(D^{-1}K)^kD^{-1}\geq0 .
+(-J)^{-1}=(I-D^{-1}H)^{-1}D^{-1}=\sum_{k\geq0}(D^{-1}H)^kD^{-1}\geq0 .
 \end{equation*}
-Hence MML holds. Because $D^{-1}K$ is irreducible, the series is entrywise positive, and $\det(-J)=\det D\cdot\det(I-D^{-1}K)>0$.
+Hence MML holds. Because $D^{-1}H$ is irreducible, the series is entrywise positive, and $\det(-J)=\det D\cdot\det(I-D^{-1}H)>0$.
 \end{proof}
 
 \begin{proof}[Proof of \cref{prop:decomposition}]
-No demand system, free-trade baseline or stability condition is used. If $PMP'=M$ for every $(N-1)\times(N-1)$ permutation matrix $P$, conjugating by permutations shows that all diagonal entries are equal and all off-diagonal entries are equal, so $M=aI+b\bone\bone'$, with eigenvalue $a+(N-1)b$ on $\operatorname{span}\{\bone\}$ and $a$ on the zero-sum subspace. For $-J=a_JI+b_J\bone\bone'$ and $G^{(A)}=a_GI+b_G\bone\bone'$ this gives $j_S=a_J+(N-1)b_J$, $j_D=a_J$, $g_S=a_G+(N-1)b_G$ and $g_D=a_G$, and for $j_S,j_D\neq0$
+No demand system, free-trade baseline, or stability condition is used. If $PMP'=M$ for every $(N-1)\times(N-1)$ permutation matrix $P$, conjugating by permutations shows that all diagonal entries are equal and all off-diagonal entries are equal, so $M=aI+b\bone\bone'$, with eigenvalue $a+(N-1)b$ on $\operatorname{span}\{\bone\}$ and $a$ on the zero-sum subspace. For $-J=a_JI+b_J\bone\bone'$ and $G^{(A)}=a_GI+b_G\bone\bone'$ this gives $j_S=a_J+(N-1)b_J$, $j_D=a_J$, $g_S=a_G+(N-1)b_G$ and $g_D=a_G$, and for $j_S,j_D\neq0$
 \begin{equation*}
 (-J)^{-1}=\frac{1}{j_D}I+\frac{1}{N-1}\Big(\frac{1}{j_S}-\frac{1}{j_D}\Big)\bone\bone'.
 \end{equation*}
-Thus $(-J)^{-1}$ and $G^{(A)}$ share the two eigenspaces, and applying them to $t=\bar t\bone+\widetilde t$ gives \cref{eq:decomp}. Partner symmetry makes the baseline flows $f_{Aj}+f_{jA}$ equal across $j$, so $w_{Aj}=1/(N-1)$; since $\widetilde t$ sums to zero, $d\nu^E_A=\lambda_{\mathrm{avg}}\bar t$, and the other two parts of \cref{eq:decompparts} follow directly.
+Thus $(-J)^{-1}$ and $G^{(A)}$ share the two eigenspaces, and applying them to $t=\bar t\bone+\widetilde t$ gives \cref{eq:decomp}. Partner symmetry makes the baseline flows $f_{Aj}+f_{jA}$ equal across $j$, so $\omega_{Aj}=1/(N-1)$; since $\widetilde t$ sums to zero, $d\nu^E_A=\lambda_{\mathrm{avg}}\bar t$, and Eqs.~(\ref{eq:decompdev})--(\ref{eq:decompparts}) follow directly.
 
 For the MML characterization, the off-diagonal entry of $J$ is $-b_J=(j_D-j_S)/(N-1)$, so the sign pattern holds if and only if $j_D\geq j_S$. If $j_D\geq j_S>0$, $-J$ is nonsingular and every entry of $(-J)^{-1}$ above is nonnegative, so MML holds. Conversely, under MML the sign pattern gives $j_D\geq j_S$, nonsingularity gives $j_S\neq0$, and $(-J)^{-1}\bone=\bone/j_S\geq0$ gives $j_S>0$.
 \end{proof}
@@ -32,18 +32,18 @@ For the MML characterization, the off-diagonal entry of $J$ is $-b_J=(j_D-j_S)/(
 The baseline is the symmetric benchmark of \cref{sec:model} with $N\geq3$; for $N=2$, \cref{thm:main} reduces to \cref{eq:twocountry}.
 
 \begin{proof}[Proof of \cref{thm:main}]
-The benchmark is invariant to relabeling $A$'s partners, so \cref{prop:decomposition} applies, and the eigenvalues \cref{eq:eigenvalues} are those of \cref{lem:jacobian} and \cref{eq:geigen}. Since $m>0$, $j_S=mM_N/(N-1)>0$ if and only if $M_N>0$, and then $j_D=Nj_S>j_S$. By \cref{prop:decomposition}, MML is therefore equivalent to $M_N>0$; if $M_N\leq0$, then $j_S\leq0$ and MML fails. If $\eta\geq1$, the bracket in \cref{eq:MN} is $1$ plus a nonnegative term plus $(N-2)\rho>0$, so $M_N>0$. Given $M_N>0$, dividing \cref{eq:geigen} by the eigenvalues of $-J$ gives $\lambda_{\mathrm{avg}}=-\rho_D/M_N$ and $\lambda_{\mathrm{rel}}=-\rho/(NM_N)$, and \cref{eq:lambdas} is \cref{eq:decomp}.
+The benchmark is invariant to relabeling $A$'s partners, so \cref{prop:decomposition} applies, and the eigenvalues \cref{eq:eigenvalues} are those of \cref{lem:jacobian} and \cref{eq:geigen}. Since $m>0$, $j_S=mM_N/(N-1)>0$ if and only if $M_N>0$, and then $j_D=Nj_S>j_S$. By \cref{prop:decomposition}, MML is therefore equivalent to $M_N>0$; if $M_N\leq0$, then $j_S\leq0$ and MML fails. If $\eta\geq1$, then $N\alpha_D(\eta-1)\geq0$ and $(N-2)\rho\geq0$. The constant term in $M_N$ is strictly positive, so $M_N>0$. Given $M_N>0$, dividing \cref{eq:geigen} by the eigenvalues of $-J$ gives $\lambda_{\mathrm{avg}}=-\rho_D/M_N$ and $\lambda_{\mathrm{rel}}=-\rho/(NM_N)$, and \cref{eq:lambdas} is \cref{eq:decomp}.
 \end{proof}
 
 \begin{proof}[Proof of \cref{prop:unilateral}]
-\Cref{eq:unilateral} follows from \cref{eq:lambdas} (\cref{app:linear-unilateral}). Under MML $M_N>0$, and $\rho_D>0$ since $\alpha_D\eta>0$; hence $d\nu^E_A/d\tau<0$ and, since $N\rho_D+(N-2)\rho>0$, $d\nu_B/d\tau<0$. The denominator of $d\nu_c/d\tau$ is positive, so $d\nu_c/d\tau>0$ if and only if $\rho>N\rho_D$, with $d\nu_c=0$ at $\rho=N\rho_D$. For (iii), with $k\leq N-2$ targets the response against each untargeted partner is $k$ times the unilateral response (\cref{app:linear-unilateral}), so the threshold is again $\rho>N\rho_D$. For a general tariff vector with $\bar t>0$, \cref{eq:reltreat} gives the stated condition; when $t_j\geq0$ its left side is nonnegative, so it can hold only if $1-N\rho_D/\rho>0$, that is, $\rho>N\rho_D$, and it then implies $t_j<\bar t$.
+\Cref{eq:unilateral} follows from \cref{eq:lambdas} (\cref{app:linear-unilateral}). Under MML $M_N>0$, and $\rho_D>0$ since $\alpha_D\eta>0$; hence $d\nu^E_A/d\tau<0$ and, since $N\rho_D+(N-2)\rho>0$, $d\nu_B/d\tau<0$. The denominator of $d\nu_c/d\tau$ is positive, so $d\nu_c/d\tau>0$ if and only if $\rho>N\rho_D$, with $d\nu_c=0$ at $\rho=N\rho_D$. For (iii), for any untariffed bystander $c$, $t_c=0$. \Cref{eq:lambdas} therefore gives $d\nu_c=(\lambda_{\mathrm{avg}}-\lambda_{\mathrm{rel}})\bar t$. Under MML and for $\bar t>0$, this response is positive if and only if $\rho>N\rho_D$, for any distribution of tariff increases across the targeted partners. For a general tariff vector with $\bar t>0$, \cref{eq:reltreat} gives the stated condition; when $t_j\geq0$ its left side is nonnegative, so it can hold only if $1-N\rho_D/\rho>0$, that is, $\rho>N\rho_D$, and it then implies $t_j<\bar t$.
 \end{proof}
 
 \begin{proof}[Proof of \cref{cor:single}]
 Since $N\rho_D=N[1+\alpha_D(\eta-1)-\alpha_T(1-\alpha_D)]$, \cref{eq:single} is an identity; under $\alpha_D\geq1/N$ both terms on its right are nonnegative, so $N\rho_D\geq\eta$, and since a bystander depreciation requires $\rho>N\rho_D$ (\cref{prop:unilateral}), it requires $\rho>\eta$. With $\rho=\eta=\sigma$, \cref{eq:unilateral} gives $d\nu_c/d\tau=(\sigma-N\rho_D)/[N(N-1)M_N]$ with $\sigma-N\rho_D=-[\sigma(N\alpha_D-1)+N(1-\alpha_D)(1-\alpha_T)]\leq0$; MML is used only to give $M_N>0$, so $d\nu_c/d\tau\leq0$. Since $\sigma>0$ and $\alpha_D<1$, the bracket vanishes if and only if $\alpha_D=1/N$ and $\alpha_T=1$. At $\alpha_D=1/N$, $N\rho_D-\sigma=(N-1)(1-\alpha_T)$ and $M_N=\sigma>0$, so MML holds for every $\sigma>0$, and $d\nu_c/d\tau=-(1-\alpha_T)/(N\sigma)$, which is negative and tends to zero as $\sigma\to\infty$ if $\alpha_T<1$ and is identically zero if $\alpha_T=1$.
 \end{proof}
 
-\Cref{prop:composite} applies to any marginal tariff change that is invariant to permutations of the $N-2$ bystanders and leaves tariffs among bystanders unchanged; the composite's tariffs are the common bystander values. In the three-region economy, $C$ has income $y_C=N-2$, home share $h_C$ with $(N-1)h_C=N-3+2\alpha_D$, weight $\tfrac12$ on each of $A$ and $B$ in its import nest, tradable share $\alpha_T$, cross-origin elasticity $\rho$ and home--import elasticity $\eta_C$; $A$ and $B$ place import weight $\frac{1}{N-1}$ on each other and $\frac{N-2}{N-1}$ on $C$.
+\Cref{prop:composite} applies to any marginal tariff change that is invariant to permutations of the $N-2$ bystanders and leaves tariffs among bystanders unchanged; the composite's tariffs are the common bystander values. In the three-region economy, $C$ has income $y_C=N-2$, domestic share of tradable expenditure $h_C$ with $(N-1)h_C=N-3+2\alpha_D$, weight $\tfrac12$ on each of $A$ and $B$ in its import nest, tradable share $\alpha_T$, cross-origin elasticity $\rho$ and home--import elasticity $\eta_C$; $A$ and $B$ place import weight $\frac{1}{N-1}$ on each other and $\frac{N-2}{N-1}$ on $C$.
 
 \begin{proof}[Proof of \cref{prop:composite}]
 The argument compares the two linearized systems at the benchmark; it does not claim that the nonlinear economies coincide at finite tariffs.
@@ -87,9 +87,9 @@ Indirect utility is proportional to $I_A/(P_{TA}^{\alpha_T}P_{NA}^{1-\alpha_T})$
 with $m_A=\sum_js_{Aj}$ and $b_{Aj}=s_{Aj}/m_A$. The tariff terms cancel because $\tau_{Aj}=0$ at the baseline; the cancellation is first order only. Other countries' tariffs enter $A$'s prices and income only through $d\nu$, so the formula holds for any tariff vector.
 
 \begin{proof}[Proof of \cref{prop:uniform}]
-Use \cref{eq:linear} with country-specific $\eta_i$, $\rho_i$ and $\alpha_T^i$, so $s_{Aj}=\alpha_T^A(1-h_A)b_{Aj}$ and $m_A=\alpha_T^A(1-h_A)$. At $d\nu=0$, no country other than $A$ faces a price change, so $F_j=f_{Aj}(d\log s_{Aj}+d\log\tilde I_A-dt)$. In $A$, $dp_{Aj}=dt$ for every $j$, so $d\log P_{MA}=dt$, the cross-origin term vanishes, $d\log s_{Aj}=(1-\eta_A)h_A\,dt$ and $d\log\tilde I_A=m_A\,dt$. Hence
+Use \cref{eq:linear} with country-specific $\eta_i$, $\rho_i$ and $\alpha_{T,i}$, so $s_{Aj}=\alpha_{T,A}(1-h_A)b_{Aj}$ and $m_A=\alpha_{T,A}(1-h_A)$. At $d\nu=0$, no country other than $A$ faces a price change, so $F_j=f_{Aj}(d\log s_{Aj}+d\log\tilde I_A-dt)$. In $A$, $dp_{Aj}=dt$ for every $j$, so $d\log P_{MA}=dt$, the cross-origin term vanishes, $d\log s_{Aj}=(1-\eta_A)h_A\,dt$ and $d\log\tilde I_A=m_A\,dt$. Hence
 \begin{equation*}
-F_j=f_{Aj}\big[(1-\eta_A)h_A+\alpha_T^A(1-h_A)-1\big]dt=-f_{Aj}\,\rho_D^A\,dt,\qquad \rho_D^A\equiv\eta_Ah_A+(1-h_A)(1-\alpha_T^A)>0,
+F_j=f_{Aj}\big[(1-\eta_A)h_A+\alpha_{T,A}(1-h_A)-1\big]dt=-f_{Aj}\,\rho_{D,A}\,dt,\qquad \rho_{D,A}\equiv\eta_Ah_A+(1-h_A)(1-\alpha_{T,A})>0,
 \end{equation*}
 so $F_j\leq0$, strictly if $f_{Aj}>0$. Under MML, \cref{eq:signrule} gives $d\nu_i\leq0$ for every $i$. If $A$ imports from every partner, $F<0$, and each row of the nonsingular nonnegative $(-J)^{-1}$ has a positive entry, so $d\nu_i<0$ for every $i$; if $J$ is irreducible, $(-J)^{-1}>0$ entrywise (\cref{lem:gs}), so $d\nu_i<0$ for every $i$ whenever $F\neq0$. By \cref{eq:welfare}, the welfare change $-m_A\sum_jb_{Aj}d\nu_j$ is positive, and the aggregate terms of trade improve for the same reason.
 \end{proof}
@@ -97,19 +97,19 @@ so $F_j\leq0$, strictly if $f_{Aj}>0$. Under MML, \cref{eq:signrule} gives $d\nu
 \begin{proof}[Proof of \cref{prop:reversal}]
 At the balanced free-trade baseline, the change in the log import price index of country $A$ at unchanged exchange rates is $\bar t_b=\sum_{j\neq A}b_{Aj}t_j$. The corresponding change in import expenditure at border prices from partner $j$ is
 \begin{equation}
-d\log f_{Aj}=-\rho_D^A\bar t_b-\rho_A(t_j-\bar t_b).
+d\log f_{Aj}=-\rho_{D,A}\bar t_b-\rho_A(t_j-\bar t_b).
 \end{equation}
 The first term captures expenditure diversion toward domestic goods, while the second captures expenditure switching across foreign suppliers. Since $f_{Aj}=M_A b_{Aj}$, the tariff-induced trade-balance disturbance in country $j$ is
 \begin{equation}
-F_j=-M_A b_{Aj}\left[\rho_D^A\bar t_b+\rho_A(t_j-\bar t_b)\right].
+F_j=-M_A b_{Aj}\left[\rho_{D,A}\bar t_b+\rho_A(t_j-\bar t_b)\right].
 \end{equation}
 
 Let $F=(F_j)_{j\neq A}$. The equilibrium exchange-rate adjustment is given by $d\nu=KF$, where $K=(-J)^{-1}$. Premultiplying by $b'$ and using $\kappa_j=b'K\mathbf e_j$ yields
 \begin{align}
 b'd\nu
 &=\sum_{j\neq A}\kappa_j F_j \\
-&=-M_A\left[\rho_D^A\bar t_b\sum_{j\neq A}b_{Aj}\kappa_j+\rho_A\sum_{j\neq A}b_{Aj}\kappa_j(t_j-\bar t_b)\right] \\
-&=-M_A\left[\rho_D^A\bar\kappa_A\bar t_b+\rho_A\operatorname{Cov}_b(\kappa_j,t_j)\right],
+&=-M_A\left[\rho_{D,A}\bar t_b\sum_{j\neq A}b_{Aj}\kappa_j+\rho_A\sum_{j\neq A}b_{Aj}\kappa_j(t_j-\bar t_b)\right] \\
+&=-M_A\left[\rho_{D,A}\bar\kappa_A\bar t_b+\rho_A\operatorname{Cov}_b(\kappa_j,t_j)\right],\label{eq:bdnu}
 \end{align}
 which establishes \cref{eq:asymmetric_decomposition}.
 
@@ -117,13 +117,13 @@ For a marginal tariff on a single partner $B$, we have $\bar t_b=b_{AB}\,d\tau$ 
 \begin{equation}
 \operatorname{Cov}_b(\kappa_j,t_j)=b_{AB}(\kappa_B-\bar\kappa_A)\,d\tau.
 \end{equation}
-Hence,
+Substituting these expressions into \cref{eq:bdnu} and dividing by $d\tau$ gives the import-weighted exchange-rate response $R_{A|B}$ per unit increase in the tariff on $B$,
 \begin{equation}
-R_{A|B}=M_A b_{AB}\left[-\rho_D^A\bar\kappa_A+\rho_A(\bar\kappa_A-\kappa_B)\right].
+R_{A|B}=M_A b_{AB}\left[-\rho_{D,A}\bar\kappa_A+\rho_A(\bar\kappa_A-\kappa_B)\right].
 \end{equation}
 Under MML, $K$ is nonnegative and nonsingular, so $\bar\kappa_A=b'Kb>0$ given interior import shares. Since $M_A b_{AB}>0$, it follows that $R_{A|B}>0$ if and only if
 \begin{equation}
-\rho_A\left(1-\frac{\kappa_B}{\bar\kappa_A}\right)>\rho_D^A.
+\rho_A\left(1-\frac{\kappa_B}{\bar\kappa_A}\right)>\rho_{D,A}.
 \end{equation}
 By \cref{eq:welfare}, this condition is necessary and sufficient for a first-order welfare loss, completing the proof.
 \end{proof}

@@ -27,7 +27,7 @@ import numpy as np
 from scipy.optimize import brentq
 
 import style
-from style import AQUA, BLUE, INK, MUTED, ORANGE, plt
+from style import AVG, INK, MUTED, REL, TOT, plt
 
 sys.path.insert(0, os.path.join(style.ROOT, "code", "checks"))
 import asymmetry_checks as ac  # noqa: E402
@@ -91,24 +91,30 @@ for name, fn in (("a", ac.example_a), ("b", ac.example_b)):
 
     fig, ax = plt.subplots(figsize=(style.PANEL_W, 2.4))
     style.zero_line(ax)
-    ax.plot(rho, total, color=BLUE, lw=2.2, zorder=2)
-    # contributions drawn over the total, so the coincidence in (a) stays visible
-    ax.plot(rho, avg, color=ORANGE, lw=1.2, ls=(0, (5, 2)), zorder=3)
-    ax.plot(rho, rel, color=AQUA, lw=1.2, ls=(0, (6, 1.5, 1, 1.5)), zorder=3)
+    # all three curves at their true values; contributions drawn over the total,
+    # so the coincidence of total and average protection in (a) stays visible
+    ax.plot(rho, total, color=TOT["color"], ls=TOT["ls"], lw=2.2, zorder=2)
+    ax.plot(rho, avg, color=AVG["color"], ls=AVG["ls"], lw=1.2, zorder=3)
+    ax.plot(rho, rel, color=REL["color"], ls=REL["ls"], lw=1.2, zorder=3)
+    if name == "a":
+        ax.text(5.5, 0.06, "Relative treatment $=0$;\ntotal = average protection",
+                fontsize=8, color=MUTED, ha="center", va="center")
     if star is not None:
         ax.axvline(star, color=MUTED, lw=0.6, ls=(0, (1, 1.5)))
         ax.plot([star], [0.0], "o", color=INK, ms=3.5, zorder=5)
-        ax.text(star + 0.2, 0.185, r"$\rho^*=%.2f$" % star, fontsize=8.5, va="top")
+        ax.text(star + 0.2, 0.185, r"$\rho^*_{\mathrm{ToT}}=%.2f$" % star, fontsize=8.5, va="top")
     ax.set_xlim(*XR); ax.set_ylim(*YLIM)
+    ax.set_yticks([-0.4, -0.2, 0.0, 0.2])
+    style.ticks(ax, x="%d", y="%.1f")
     ax.set_xlabel(r"Cross-origin elasticity, $\rho$")
-    ax.set_ylabel(r"Aggregate ToT response, $R_{A|B}$")
+    ax.set_ylabel(r"Terms-of-trade deterioration, $R_{A|B}$")
     style.save(fig, "fig4%s_tot_decomposition.pdf" % name)
 
 # shared legend, placed under both panels in LaTeX
 fig = plt.figure(figsize=(5.6, 0.25))
-handles = [plt.Line2D([], [], color=ORANGE, lw=1.2, ls=(0, (5, 2))),
-           plt.Line2D([], [], color=AQUA, lw=1.2, ls=(0, (6, 1.5, 1, 1.5))),
-           plt.Line2D([], [], color=BLUE, lw=2.2)]
+handles = [plt.Line2D([], [], color=AVG["color"], lw=1.2, ls=AVG["ls"]),
+           plt.Line2D([], [], color=REL["color"], lw=1.2, ls=REL["ls"]),
+           plt.Line2D([], [], color=TOT["color"], lw=2.2, ls=TOT["ls"])]
 fig.legend(handles, ["Average protection", "Relative treatment", r"Total, $R_{A|B}$"],
            loc="center", ncol=3, handlelength=2.6, columnspacing=2.0)
 style.save(fig, "fig4_tot_decomposition_legend.pdf")

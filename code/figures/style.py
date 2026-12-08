@@ -66,6 +66,21 @@ def line(ax, x, y, slot, label=None, **kw):
     return ax.plot(x, y, color=color, linestyle=dash, label=label, **kw)
 
 
+# Components that recur across figures share a label, colour and line style.
+AVG = dict(color=ORANGE, ls=(0, (5, 2)), label="Average protection")
+REL = dict(color=AQUA, ls=(0, (6, 1.5, 1, 1.5)), label="Relative treatment")
+TOT = dict(color=BLUE, ls="-", label="Total")
+
+
+def ticks(ax, x=None, y="%.1f"):
+    """Common tick precision: one decimal on continuous axes unless stated."""
+    from matplotlib.ticker import FormatStrFormatter
+    if x:
+        ax.xaxis.set_major_formatter(FormatStrFormatter(x))
+    if y:
+        ax.yaxis.set_major_formatter(FormatStrFormatter(y))
+
+
 def zero_line(ax):
     ax.axhline(0.0, color=MUTED, lw=0.6, zorder=0)
 

@@ -7,7 +7,7 @@ This appendix derives the linear system \cref{eq:JG} of the nested-CES model of 
 
 All derivatives are first-order and evaluated at a balanced free-trade baseline, $\tau_{ij}=0$ and $\TB_i=0$ for every $i\in\mathcal I$. Values are in the common unit of account of \cref{sec:bilateral}, with $v_A=1$. Write $\chi_l=\log v_l$ for $l\in\mathcal I$; then $\nu_j=\log e_{Aj}=\chi_j-\chi_A$, $\nu_A\equiv0$, and $d\log e_{ij}=d\nu_j-d\nu_i$.
 
-The baseline is described by origin shares $b_{ij}$ within $i$'s import bundle ($b_{ii}=0$, $\sum_{j\neq i}b_{ij}=1$), home shares $h_i$ of $i$'s tradable spending, and incomes $y_i\equiv\tilde I_i$ in the common unit. The share of $i$'s income spent on $j$'s good is $s_{ij}=\alpha_T^i(1-h_i)b_{ij}$, and the border value of $i$'s imports from $j$ is $f_{ij}=s_{ij}y_i$; $\eta_i$, $\rho_i$ and $\alpha_T^i$ may differ by country. Log-differentiating the price indices of \cref{sec:model}, the demand system \cref{eq:prefs}, income \cref{eq:income} and the trade balance \cref{eq:tb} gives
+The baseline is described by origin shares $b_{ij}$ within $i$'s import bundle ($b_{ii}=0$, $\sum_{j\neq i}b_{ij}=1$), domestic shares of tradable expenditure $h_i$, and incomes $y_i\equiv\tilde I_i$ in the common unit. The share of $i$'s income spent on $j$'s good is $s_{ij}=\alpha_{T,i}(1-h_i)b_{ij}$, and the border value of $i$'s imports from $j$ is $f_{ij}=s_{ij}y_i$; $\eta_i$, $\rho_i$ and $\alpha_{T,i}$ may differ by country. Log-differentiating the price indices of \cref{sec:model}, the demand system \cref{eq:prefs}, income \cref{eq:income} and the trade balance \cref{eq:tb} gives
 \begin{equation}
 \begin{aligned}
 dp_{ij}&=d\nu_j-d\nu_i+d\tau_{ij},\qquad dp_{ii}=0,\\
@@ -47,12 +47,11 @@ so that
 \widetilde J_{il}=\frac{m}{(N-1)^2}\Big[(N-1)-(1-\rho)(N-2)+N\alpha_D(\eta-1)\Big]=\frac{mM_N}{N-1}.
 \end{equation*}
 Homogeneity of degree one and $\TB_i=0$ give zero row sums, so $\widetilde J_{ii}=-mM_N$. Deleting the numeraire row and column $A$ gives \cref{eq:Jsym}, with eigenvalue $j_S$ on $\operatorname{span}\{\bone\}$ and $Nj_S$ on the zero-sum subspace.
-The corresponding tariff disturbance follows from \cref{eq:linear} at $d\nu=0$, giving \cref{eq:disturbance} and the eigenvalues in \cref{eq:geigen}.
 \end{proof}
 
-At $d\nu=0$, a change $t=(t_j)_{j\in\mathcal I_{-A}}$, $t_j=d\tau_{Aj}$, in $A$'s tariffs moves only $A$'s import prices and income, so among $A$'s partners only $i$'s exports to $A$ change:
+The corresponding tariff disturbance follows from \cref{eq:linear} at $d\nu=0$, giving \cref{eq:disturbance} and the eigenvalues in \cref{eq:geigen}. At $d\nu=0$, a change $t=(t_j)_{j\in\mathcal I_{-A}}$, $t_j=d\tau_{Aj}$, in $A$'s tariffs moves only $A$'s import prices and income, so among $A$'s partners only $i$'s exports to $A$ change:
 \begin{equation}
-d\TB_i\big|_{\nu}=f_{Ai}\big(d\log s_{Ai}+d\log\tilde I_A-t_i\big)=\frac{m}{N-1}\Big[-\rho_D\,\bar t-\rho\,(t_i-\bar t)\Big],
+d\TB_i\bigg|_{\nu}=f_{Ai}\big(d\log s_{Ai}+d\log\tilde I_A-t_i\big)=\frac{m}{N-1}\Big[-\rho_D\,\bar t-\rho\,(t_i-\bar t)\Big],
 \label{eq:disturbance}
 \end{equation}
 using $d\log P_{MA}=\bar t$, $d\log s_{Ai}=(1-\rho)(t_i-\bar t)+(1-\eta)\alpha_D\bar t$, $d\log\tilde I_A=m\bar t$ and $1-(1-\eta)\alpha_D-m=\rho_D$. Equivalently, $G^{(A)}=\frac{m}{N-1}\big[-\rho I+\frac{\rho-\rho_D}{N-1}\bone\bone'\big]$, with eigenvalues
@@ -100,4 +99,4 @@ the second of which is positive if and only if $\rho>\rho_D$. For a general tari
 \frac{\rho}{N}(\bar t-t_j)>\rho_D\,\bar t\qquad\Longleftrightarrow\qquad\frac{t_j}{\bar t}<1-\frac{N\rho_D}{\rho}.
 \label{eq:reltreat}
 \end{equation}
-If $A$ imposes an equal tariff increase $d\tau$ on $k$ partners, then $\bar t=kd\tau/(N-1)$ and $\widetilde t_c=-kd\tau/(N-1)$ for each untargeted partner. Substitution into \cref{eq:lambdas} gives $d\nu_c/d\tau=k(\rho-N\rho_D)/[N(N-1)M_N]$, which establishes the result.
+For any untariffed bystander $c$, $t_c=0$. \Cref{eq:lambdas} therefore gives $d\nu_c=(\lambda_{\mathrm{avg}}-\lambda_{\mathrm{rel}})\bar t$. Under MML and for $\bar t>0$, this response is positive if and only if $\rho>N\rho_D$, for any distribution of tariff increases across the targeted partners.
