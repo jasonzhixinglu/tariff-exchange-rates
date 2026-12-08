@@ -128,17 +128,15 @@ Under MML, $K$ is nonnegative and nonsingular, so $\bar\kappa_A=b'Kb>0$ given in
 By \cref{eq:welfare}, this condition is necessary and sufficient for a first-order welfare loss, completing the proof.
 \end{proof}
 
-\subsection{Multilateral trade wars}
+\subsection{Retaliation and trade wars}
 
-Suppose $A$ raises its tariff on each partner $j$ by $d\tau_{Aj}\geq0$, not all zero, and $j$ retaliates by $\gamma_j\,d\tau_{Aj}$. By symmetry, the pair of tariffs between $A$ and $j$ contributes to $A$'s NEER the response in \cref{eq:retal-ces-neer} with $j$ in the role of $B$, $\gamma=\gamma_j$ and $d\tau=d\tau_{Aj}$. Writing the numerator of \cref{eq:retal-ces-neer} as $\gamma[\rho_D+(N-2)\rho]-(N-1)\rho_D$ and summing over partners gives
+\paragraph{Bilateral retaliation.} By \cref{eq:retal-ces}, $d\nu_c>0$ if and only if $[1+(N-1)\gamma]\rho>N\rho_D$, which gives the bystander threshold in \cref{sec:retaliation}. By \cref{eq:retal-ces-neer}, the numerator of $d\nu^E_A$ equals $\gamma[\rho_D+(N-2)\rho]-(N-1)\rho_D$, which is increasing in $\gamma$ and positive if and only if $\gamma>\gamma_E\equiv(N-1)\rho_D/[\rho_D+(N-2)\rho]$. Since $\gamma_E=(N-1)/[1+(N-2)\rho/\rho_D]$, it falls as $\rho/\rho_D$ rises, and $\gamma_E<1$ if and only if $\rho>\rho_D$. Hence retaliation with $\gamma\in[0,1]$ can reverse $A$'s NEER response if and only if $\rho>\rho_D$. At the bystander threshold, $d\nu_c=0$ and $d\nu_B<0$, so $d\nu^E_A<0$; since $d\nu^E_A$ is increasing in $\gamma$, the bystander threshold lies below $\gamma_E$, so $A$ depreciates against bystanders before it depreciates in effective terms.
+
+\paragraph{Several partners.} Suppose $A$ raises its tariff on each partner $j$ by $d\tau_{Aj}\geq0$, not all zero, and $j$ retaliates by $\gamma_j\,d\tau_{Aj}$. By symmetry, the pair of tariffs between $A$ and $j$ contributes to $A$'s NEER the response in \cref{eq:retal-ces-neer} with $j$ in the role of $B$, $\gamma=\gamma_j$ and $d\tau=d\tau_{Aj}$. Summing over partners gives
 \begin{equation*}
 d\nu^E_A=\frac{[\rho_D+(N-2)\rho]\sum_{j\neq A}\gamma_j\,d\tau_{Aj}-(N-1)\rho_D\sum_{j\neq A}d\tau_{Aj}}{(N-1)^2M_N}.
 \end{equation*}
-Under MML $M_N>0$, so $d\nu^E_A>0$ if and only if the weighted-average condition in \cref{sec:retaliation} holds. In a multilateral trade war, $d\tau_{Aj}=d\tau$ and $\gamma_j=1$ for every partner, and the condition reduces to $\rho>\rho_D$. In this case $A$'s uniform tariff contributes $\lambda_{\mathrm{avg}}d\tau$ to each bilateral response, the retaliatory tariff imposed by partner $j$ contributes $-[\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}]d\tau/(N-1)$ to $d\nu_j$, and each of the other $N-2$ partners contributes $-\lambda_{\mathrm{rel}}d\tau$. Summing these contributions and substituting the coefficients from \cref{thm:main} gives the common response
-\begin{equation*}
-\frac{d\nu_j}{d\tau}=\frac{N-2}{N-1}(\lambda_{\mathrm{avg}}-N\lambda_{\mathrm{rel}})=\frac{(N-2)(\rho-\rho_D)}{(N-1)M_N},\qquad j\neq A,
-\end{equation*}
-which therefore also equals the effective exchange-rate response.
+Under MML $M_N>0$, so $d\nu^E_A>0$ if and only if the weighted-average condition in \cref{sec:retaliation} holds. In a multilateral trade war, with $d\tau_{Aj}=d\tau$ and $\gamma_j=1$ for every partner, the weighted average equals one and the condition reduces to $\rho>\rho_D$.
 
 \subsection{Verification}
 
