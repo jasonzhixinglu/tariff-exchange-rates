@@ -1,0 +1,43 @@
+foreign_action_id,us_action_ids,link_strength,evidence,source
+EU180307,U180301a;U180301b,explicit,"EU 'announces its planned retaliatory response if it were to be hit with tariffs' (steel/aluminum of Mar 1)",PIIE_TL;BOE_S2
+CN180402,U180323a;U180323b,explicit,"China 'imposes retaliatory tariffs' on $2.4bn, compared with 'US steel and aluminum tariffs covering Chinese exports worth $2.8bn' (in force Mar 23)",PIIE_TL
+CN180404,U180403,explicit,"China publishes its list 'as retaliation for Trump's Section 301 tariffs'",PIIE_TL
+CN180417,U180122a;U180122b,weak,"Sorghum duties: 'not an explicit retaliation' but timing suggests a response to the solar/washer safeguards (investigation launched Feb 5)",PIIE_TL
+CN180615,U180615,explicit,"China issues an updated $50bn retaliation list the same day as the revised US list",PIIE_TL
+EU180622,U180601a;U180601b,explicit,"EU 'activates its previous tariff threat' after the US ended the EU exemption on June 1",PIIE_TL
+CN180706,U180706,explicit,"'In parallel with President Trump's tariffs, China's tariffs on the first $34 billion ... go into effect'",PIIE_TL
+CN180803,U180801;U180720,explicit,"China warns of duties on $60bn 'following Trump's threat to raise proposed tariff rates on $200bn ... from 10 to 25 percent as well as potentially cover all $500bn'",PIIE_TL
+CN180808,U180807,explicit,"China revises its second tranche, to take effect when the US second tranche is imposed",PIIE_TL
+CN180823,U180823,explicit,"'China immediately responded with its own revised tariffs on $16bn'",PIIE_TL
+CN180918,U180917a;U180917b,explicit,"China will tariff $60bn 'if Trump goes ahead with his recently finalized tariffs on $200bn'",PIIE_TL
+CN180924,U180924,explicit,"US $200bn tariffs take effect 'along with retaliatory tariffs by China on $60bn'",PIIE_TL
+CN190513,U190510,explicit,"'In retaliation for President Trump's tariff rate increase on May 10'",PIIE_TL
+CN190601,U190510,explicit,"Implementation of the May 13 retaliation",PIIE_TL
+CN190823a,U190801;U190813a;U190813b,explicit,"Retaliation 'in response to Trump's forthcoming tariffs on $300bn of Chinese goods'",PIIE_TL
+CN190823b,U190801;U190813a;U190813b,explicit,"Part of the same retaliation package (auto tariffs restored)",PIIE_TL
+CN190911,U190911,author_narrative,"Paper: 'in retaliation on the same day, China announced the removal of some tariffs on the U.S.' PIIE gives no explicit causal link (product exclusions).",BOE_S2;PIIE_TL
+CA200806,U200806,explicit,"'The Canadian government plans to retaliate on a proportionate amount of US exports'",PIIE_TL
+CA200915,U200915,explicit,"'Canada withdraws its planned retaliation'",PIIE_TL
+CA180701,U180601a;U180601b,explicit,"Canada strikes back on July 1 (steel/aluminum retaliation)",PIIE_TL
+CA190517,U190517a;U190517b,explicit,"'Canada and Mexico will remove their retaliatory tariffs'",PIIE_TL
+CA250201a,U250131a;U250131b,explicit,"Canada announces two rounds of tariffs 'imposed immediately following the US tariffs'",PIIE_TL2
+CA250201b,U250131a;U250131b,explicit,"Second round of the same package",PIIE_TL2
+CA250203a,U250203a;U250203b,explicit,"Pause mirrors the 30-day US pause (Trudeau/White House)",PIIE_TL2;TA1
+CA250203b,U250203a;U250203b,explicit,"See CA250203a",PIIE_TL2;TA1
+CN250204,U250204,explicit,"China announces tariffs 'in response to US tariffs imposed on February 4'",PIIE_TL2
+CA250303a,U250303a;U250303b,explicit,"Canada retaliates as US tariffs go into effect (Mar 4)",PIIE_TL2
+CA250303b,U250303a;U250303b,explicit,"Second wave of the same package",PIIE_TL2
+CN250303,U250303d,explicit,"'In response to the additional US tariffs of March 4'",PIIE_TL2
+CA250306,U250306a;U250306b,explicit,"Canada holds its second wave after the USMCA exemption ('Canada follows')",TA1
+CN250310,U250303d,explicit,"China's tariff retaliation of March 4 goes into effect",PIIE_TL2
+CA250312,U250312a;U250312b;U250312c,explicit,"Canada 'retaliates against US steel and aluminum tariffs'",PIIE_TL2
+EU250312,U250312a;U250312b;U250312c,explicit,"Two-part retaliation 'for the US tariffs that went into effect on March 12'",PIIE_TL2
+CA250403,U250326a;U250326b;U250403a;U250403b,explicit,"Countermeasures 'in response to US tariffs on autos'",PIIE_TL2
+CN250404,U250402,explicit,"China announces 34 percent tariffs 'in response to US tariffs announced on April 2'",PIIE_TL2
+CN250409,U250408,explicit,"China announces additional 50 percent tariffs 'in response to US tariffs announced on April 8'",PIIE_TL2
+EU250409,U250312a;U250312b;U250312c,explicit,"EU confirms retaliation 'for the US steel and aluminium tariffs of March 12'",PIIE_TL2
+CA250409,U250403a;U250403b,explicit,"Canadian auto countermeasures (announced Apr 3) enter into force",PIIE_TL2
+CN250410,U250402;U250408,explicit,"China's retaliatory tariffs 'in response to the additional US tariffs of April 2 and April 8' go into effect",PIIE_TL2
+EU250410,U250409a,explicit,"EU puts countermeasures on hold for 90 days after the US pause",PIIE_TL2
+CN250411,U250409b,explicit,"China announces additional tariffs 'in response to US tariffs announced on April 9'",PIIE_TL2
+CN250412,U250409b,explicit,"China's April 11 tariff changes go into effect",PIIE_TL2

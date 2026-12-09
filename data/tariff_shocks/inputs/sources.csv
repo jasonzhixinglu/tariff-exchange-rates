@@ -1,0 +1,23 @@
+source_key,description,url,archived_file
+TA1,"Ostry, Lloyd & Corsetti (2025), BoE SWP 1139, Appendix Table A.1",https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2025/trading-blows-the-exchange-rate-response-to-tariffs-and-retaliations.pdf,raw/boe_swp/trading_blows_boe_swp_aug2025.pdf
+BOE_S2,"Ostry, Lloyd & Corsetti (2025), BoE SWP 1139, Section 2 text",https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2025/trading-blows-the-exchange-rate-response-to-tariffs-and-retaliations.pdf,raw/boe_swp/trading_blows_boe_swp_aug2025.pdf
+FIG2,"BoE SWP 1139 Figure 2, marker values recovered from PDF vector paths (digitized/figure2_digitized.csv)",https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2025/trading-blows-the-exchange-rate-response-to-tariffs-and-retaliations.pdf,raw/boe_swp/trading_blows_boe_swp_aug2025.pdf
+CEPR_V2,"Ostry, Lloyd & Corsetti, CEPR DP20452 v2 (Nov 2025): Section 2 counts, Appendix C robustness",https://danielostry.github.io/DP20452-2.pdf,raw/cepr_dp/DP20452_v2.pdf
+PIIE_TL,"Bown & Kolb, Trump's Trade War Timeline: An Up-to-Date Guide (PIIE; text version updated Jan 20 2025)",https://www.piie.com/sites/default/files/documents/trump-trade-war-timeline.pdf,raw/piie/bown_kolb_trade_war_timeline.pdf
+PIIE_TL2,"Bown, Trump's trade war timeline 2.0 (PIIE), Datawrapper table NaAq8 v51 (as of 2025-06-16)",https://datawrapper.dwcdn.net/NaAq8/51/dataset.csv,raw/piie/dw/v51.csv
+EO14257,"Executive Order 14257 (Apr 2 2025), reciprocal tariffs, 90 FR 15041",https://www.federalregister.gov/documents/2025/04/07/2025-06063,raw/fedreg/EO_2025-06063.txt
+ANNEX1,"Annex I to EO 14257: country-specific reciprocal tariff rates",https://www.whitehouse.gov/wp-content/uploads/2025/04/Annex-I.pdf,raw/fedreg/WH_Annex_I_2025-04-02.pdf
+EO14259,"Executive Order 14259 (Apr 8 2025): China reciprocal rate 34->84 percent",https://www.federalregister.gov/documents/2025/04/14/2025-06378,raw/fedreg/EO_2025-06378.txt
+EO14266,"Executive Order 14266 (Apr 9 2025): 90-day pause; China 125 percent",https://www.federalregister.gov/documents/2025/04/15/2025-06462,raw/fedreg/EO_2025-06462.txt
+COMTRADE,"UN Comtrade public preview API: US imports by partner for HS proxy codes (2017, 2024)",https://comtradeapi.un.org/public/v1/preview/C/A/HS,raw/comtrade/us_imports_product_proxies.csv
+IMTS,"IMF IMTS: monthly bilateral goods imports (US by partner; China, Canada, EU, euro area from US)",https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IMTS,raw/imf/
+BEA_B021RC,"BEA NIPA Table 1.1.5 line 'Imports of goods and services' (B021RC), quarterly SAAR",https://apps.bea.gov/national/Release/TXT/NipaDataQ.txt,raw/bea/B021RC.csv
+IMF_BOP,"IMF BOP: quarterly imports (debit) of goods and services, USD",https://api.imf.org/external/sdmx/2.1/data/IMF.STA,BOP,raw/imf/bop_q_imports.csv
+EUROSTAT_P7,"Eurostat nama_10_gdp, P7 imports of goods and services, EUR mn",https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp,raw/eurostat/nama_10_gdp_P7.json
+IMF_ER,"IMF ER: monthly average exchange rates, national currency per USD",https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER,raw/imf/er_monthly.csv
+CA_FIN_2025_02,"Department of Finance Canada, Feb 1 2025: C$155bn tariff package (C$30bn immediate, C$125bn in 21 days) - linked from PIIE_TL2",https://www.canada.ca/en/department-finance/news/2025/02/canada-announces-155b-tariff-package-in-response-to-unjustified-us-tariffs.html,
+CA_FIN_2025_03,"Department of Finance Canada, Mar 12 2025: 25% countermeasures on C$29.8bn (steel/aluminum response) - per PIIE_TL2",https://www.canada.ca/en/department-finance.html,
+EU_2025_03,"European Commission, Mar 12 2025 press release: countermeasures up to EUR 26bn (restored 2018/2020 rebalancing + new package ~EUR 18bn) - per PIIE_TL2",https://ec.europa.eu/commission/presscorner/,
+CN_MOF_2025_02,"China MOF Tariff Commission announcement, Feb 4 2025 (15% coal/LNG; 10% crude, farm machinery, large-engine cars, pickups) - linked from PIIE_TL2",https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202502/t20250204_3955222.htm,
+CN_MOF_2025_03,"China MOF Tariff Commission announcement, Mar 4 2025 (15% chicken, wheat, corn, cotton; 10% sorghum, soybeans, pork, beef, aquatic products, fruit, vegetables, dairy)",https://www.mof.gov.cn/,
+PRESS_EST,"Contemporaneous press/analyst estimate of covered trade value; not verified against primary customs data (flagged approximate)",,

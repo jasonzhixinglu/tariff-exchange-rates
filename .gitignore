@@ -54,3 +54,6 @@ Thumbs.db
 # Large raw downloads kept locally only (see data/raw/trade2024/README.md)
 data/raw/trade2024/bea_NipaDataA.txt
 .pytest_cache/
+
+# Trading Blows reconstruction: 35 MB BEA bulk file (B021RC is extracted to raw/bea/B021RC.csv)
+data/tariff_shocks/raw/bea/NipaDataQ.txt
