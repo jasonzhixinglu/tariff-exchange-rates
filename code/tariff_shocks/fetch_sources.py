@@ -85,14 +85,14 @@ BEA_Q = ("bea/NipaDataQ.txt", "https://apps.bea.gov/national/Release/TXT/NipaDat
 IMF = "https://api.imf.org/external/sdmx/2.1/data/"
 IMF_QUERIES = [
     ("imf/bop_q_imports.csv",
-     IMF + "IMF.STA,BOP/CHN+CAN+USA+G163+DEU.DB_T.GS+G+S.USD.Q?startPeriod=2016-Q1&endPeriod=2025-Q4",
+     IMF + "IMF.STA,BOP/CHN+CAN+USA+G163+DEU+MEX+TUR.DB_T.GS+G+S.USD.Q?startPeriod=2016-Q1&endPeriod=2025-Q4",
      "IMF BOP: quarterly imports (debit) of goods & services, goods, services, USD"),
     ("imf/imts_usa_imports_by_partner_monthly.csv",
      IMF + "IMF.STA,IMTS/USA.MG_CIF_USD..M?startPeriod=2016-01&endPeriod=2025-06",
      "IMF IMTS: US imports by partner, monthly, USD (values equal Census general imports)"),
     ("imf/imts_row_imports_from_us_monthly.csv",
-     IMF + "IMF.STA,IMTS/CHN+CAN+G998+G163+MEX.MG_CIF_USD.USA+G001.M?startPeriod=2016-01&endPeriod=2025-06",
-     "IMF IMTS: China, Canada, EU, euro area, Mexico imports from US and from world, monthly, USD"),
+     IMF + "IMF.STA,IMTS/CHN+CAN+G998+G163+MEX+TUR.MG_CIF_USD.USA+G001.M?startPeriod=2016-01&endPeriod=2025-06",
+     "IMF IMTS: China, Canada, EU, euro area, Mexico, Turkey imports from US and from world, monthly, USD"),
     ("imf/er_monthly.csv",
      IMF + "IMF.STA,ER/CAN+G163+CHN+MEX.XDC_USD.PA_RT.M?startPeriod=2016-01&endPeriod=2025-12",
      "IMF ER: national currency per USD, period average, monthly (euro area = G163)"),

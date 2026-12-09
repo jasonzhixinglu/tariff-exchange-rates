@@ -1,0 +1,22 @@
+configuration,group,description,weekend_roll,missed_us,missed_foreign,impl_2025,author_sequence_2025,leg_split,eu_usd_den,calibrate,author_labels,retaliation,mx_tr
+author,baseline,"Author-matched database (published sequence, markers, Figure 2 magnitudes)",False,False,False,False,True,False,False,live,True,author_markers,False
+author+weekend_roll,author + one correction,Weekend-dated actions rolled to Monday,True,False,False,False,True,False,False,stored,True,author_markers,False
+author+missed_us,author + one correction,"Omitted U.S. actions added (Dec 1 2018, Feb 24 2019, May 5 2019, Dec 13 2019 List 4A halving, Feb 14 2020)",False,True,False,False,True,False,False,stored,True,author_markers,False
+author+missed_foreign,author + one correction,"Omitted foreign actions added (CN Jun 1 2019, CA Jul 1 2018, CA May 17 2019)",False,False,True,False,True,False,False,stored,True,author_markers,False
+author+leg_split,author + one correction,U.S. days split into China and world legs,False,False,False,False,True,True,False,stored,True,author_markers,False
+author+eu_usd_den,author + one correction,Euro-area denominator in US$,False,False,False,False,True,False,True,stored,True,author_markers,False
+author+rebuilt_magnitudes,author + one correction,Rebuilt magnitudes instead of Figure 2 values,False,False,False,False,True,False,False,False,True,author_markers,False
+author+own_scope_labels,author + one correction,"China/world labels from the coding, not the marker colours",False,False,False,False,True,False,False,stored,False,author_markers,False
+author+window_rule,author + one correction,Retaliation = any CN/EU/CA action within 7 days,False,False,False,False,True,False,False,stored,True,window,False
+author+targeted_rule,author + one correction,"Retaliation = targeted, direction-matched 7-day rule",False,False,False,False,True,False,False,stored,True,targeted,False
+author+mx_tr,Mexico/Turkey,Mexican and Turkish retaliation added to the author markers,False,False,False,False,True,False,False,stored,True,author_markers,True
+corrected,baseline,Corrected database,True,True,True,True,False,True,True,False,False,targeted,False
+corrected-weekend_roll,corrected - one correction,No weekend roll (missed weekend actions still rolled),False,True,True,True,False,True,True,False,False,targeted,False
+corrected-missed_us,corrected - one correction,Omitted U.S. actions not added,True,False,True,True,False,True,True,False,False,targeted,False
+corrected-missed_foreign,corrected - one correction,Omitted foreign actions not added,True,True,False,True,False,True,True,False,False,targeted,False
+corrected-leg_split,corrected - one correction,No China/world leg split,True,True,True,True,False,False,True,False,False,targeted,False
+corrected-eu_usd_den,corrected - one correction,Euro-area denominator in EUR (author convention),True,True,True,True,False,True,False,False,False,targeted,False
+corrected-rebuilt_magnitudes,corrected - one correction,Author (Figure 2) magnitudes where available,True,True,True,True,False,True,True,stored,False,targeted,False
+corrected-own_scope_labels,corrected - one correction,China/world labels from the marker colours,True,True,True,True,False,True,True,False,True,targeted,False
+corrected-targeted_rule,corrected - one correction,Retaliation = author markers (window rule where unpublished),True,True,True,True,False,True,True,False,False,author_markers,False
+corrected+mx_tr,Mexico/Turkey,Mexican and Turkish responders added (targeted rule),True,True,True,True,False,True,True,False,False,targeted,True

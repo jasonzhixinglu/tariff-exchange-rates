@@ -1,0 +1,78 @@
+date,side,author_value_pp,rebuilt_pp,factor,responders,treatment
+2018-01-22,US,0.0958,0.09591285970618364,1.0,US,within tolerance: unchanged
+2018-03-01,US,0.295,0.29498972315132077,1.0,US,within tolerance: unchanged
+2018-03-08,US,-0.0866,-0.08486626620309828,1.0,US,within tolerance: unchanged
+2018-03-22,US,0.4942,0.494396184052493,1.0,US,within tolerance: unchanged
+2018-03-23,US,0.0971,0.10942635540361843,0.8873547843373496,US,scaled resolved components
+2018-04-03,US,0.3734,0.37338776497196036,1.0,US,within tolerance: unchanged
+2018-04-05,US,0.5494,,,US,"author value at event level, not allocated to partners"
+2018-04-30,US,-0.1878,-0.1611797739232969,1.1651586016578683,US,scaled resolved components
+2018-05-23,US,1.6808,1.6810531409993024,1.0,US,within tolerance: unchanged
+2018-05-29,US,0.4041,0.4040993127402168,1.0,US,within tolerance: unchanged
+2018-06-01,US,0.1383,0.13611402118750884,1.0,US,within tolerance: unchanged
+2018-06-15,US,0.4041,0.4040993127402168,1.0,US,within tolerance: unchanged
+2018-06-18,US,0.6465,0.6465589003843469,1.0,US,within tolerance: unchanged
+2018-07-06,US,0.2737,0.27366431690971815,1.0,US,within tolerance: unchanged
+2018-07-10,US,0.6437,0.6439160397875722,1.0,US,within tolerance: unchanged
+2018-07-20,US,0.8432,0.8435300121217195,1.0,US,within tolerance: unchanged
+2018-08-01,US,1.6097,1.6097900994689303,1.0,US,within tolerance: unchanged
+2018-08-07,US,0.1286,0.1287832079575144,1.0,US,within tolerance: unchanged
+2018-08-10,US,0.0108,0.009818766957409766,1.0,US,within tolerance: unchanged
+2018-08-23,US,0.1286,0.1287832079575144,1.0,US,within tolerance: unchanged
+2018-09-17,US,1.0946,1.6097900994689303,0.6799644254,US,scaled resolved components
+2018-09-24,US,0.6437,0.6439160397875722,1.0,US,within tolerance: unchanged
+2019-05-10,US,0.9575,0.9576895930106536,1.0,US,within tolerance: unchanged
+2019-05-17,US,-0.0838,-0.08219677109375653,1.0,US,within tolerance: unchanged
+2019-05-30,US,0.5584,0.5600090290416175,1.0,US,within tolerance: unchanged
+2019-06-07,US,-0.5588,-0.5643162224827846,0.9902249443432349,US,scaled resolved components
+2019-08-01,US,0.9475,0.9477445259855753,1.0,US,within tolerance: unchanged
+2019-08-13,US,0.8592,0.8592883702269217,1.0,US,within tolerance: unchanged
+2019-08-23,US,1.6835,1.6838261078343721,1.0,US,within tolerance: unchanged
+2019-09-11,US,-0.3949,-0.3948935524939897,1.0,US,within tolerance: unchanged
+2019-10-11,US,-0.4009,-0.40090418325875443,1.0,US,within tolerance: unchanged
+2019-12-13,US,-0.7794,-0.7697360318568085,1.0125549120000001,US,scaled resolved components
+2020-01-24,US,0.003,0.0025812698470970463,1.0,US,within tolerance: unchanged
+2020-08-06,US,0.0292,0.01155291268506012,2.5275011415745023,US,scaled resolved components
+2020-09-15,US,-0.0295,-0.01154009729576273,2.5563042705741963,US,scaled resolved components
+2018-03-07,RoW,0.0169,0.0168473027864646,1.0,EU,within tolerance: unchanged
+2018-04-02,RoW,0.0215,0.01966041767816256,1.0,CN,within tolerance: unchanged
+2018-04-04,RoW,0.5119,0.51199004370215,1.0,CN,within tolerance: unchanged
+2018-04-17,RoW,0.0585,0.07315313744416319,0.7996922899534182,CN,scaled resolved components
+2018-05-18,RoW,-0.0586,-0.07315313744416319,0.8010592853208599,CN,scaled resolved components
+2018-06-15,RoW,0.5119,0.51199004370215,1.0,CN,within tolerance: unchanged
+2018-06-22,RoW,0.0159,0.015856284975496092,1.0,EU,within tolerance: unchanged
+2018-07-06,RoW,0.3321,0.33218609468953764,1.0,CN,within tolerance: unchanged
+2018-08-03,RoW,0.3517,0.3517264532006869,1.0,CN,within tolerance: unchanged
+2018-08-08,RoW,0.1563,0.15632286808919418,1.0,CN,within tolerance: unchanged
+2018-08-23,RoW,0.1563,0.15632286808919418,1.0,CN,within tolerance: unchanged
+2018-09-18,RoW,0.1641,0.1641390114936539,1.0,CN,within tolerance: unchanged
+2018-09-24,RoW,0.1641,0.1641390114936539,1.0,CN,within tolerance: unchanged
+2019-05-13,RoW,0.2584,0.2557229457066958,1.0,CN,within tolerance: unchanged
+2019-08-23,RoW,0.3635,0.22496533560878504,1.615804492795845,CN,scaled resolved components (unresolved responders left missing)
+2019-09-11,RoW,-0.0041,,,CN,"author value at event level, not allocated to partners"
+2020-08-06,RoW,0.0157,0.06265767935739583,0.25056784995895065,CA,scaled resolved components
+2020-09-15,RoW,-0.0158,-0.06258817458614671,0.25244385388253804,CA,scaled resolved components
+2025-01-31,US,5.9314,6.035559450244641,0.9827423702635522,US,scaled resolved components
+2025-02-03,US,-4.9016,-5.041744618354417,0.972203150107163,US,scaled resolved components
+2025-02-04,US,1.0315,1.0593325476516648,0.9737263357825037,US,scaled resolved components
+2025-02-10,US,0.338,0.2607787356316227,1.296117949116298,US,scaled resolved components (unresolved responders left missing)
+2025-03-03,US,5.9314,6.117867195513294,0.9695208821057697,US,scaled resolved components
+2025-03-06,US,-4.8531,-4.739855123161261,1.02389205448187,US,scaled resolved components
+2025-03-12,US,0.338,0.2607787356316227,1.296117949116298,US,scaled resolved components (unresolved responders left missing)
+2025-03-26,US,1.5639,1.6537981657931642,0.9456413922493082,US,scaled resolved components
+2025-04-02,US,13.9988,14.165226191573622,0.9882510741923328,US,scaled resolved components
+2025-04-03,US,0.6758,1.135715663022999,0.5950433035335487,US,scaled resolved components
+2025-04-08,US,6.4701,4.89926114766378,1.3206277038498504,US,scaled resolved components
+2025-04-09,US,10.2813,4.017394141084299,2.5591962448636085,US,scaled resolved components
+2025-04-10,US,10.2813,4.017394141084299,2.5591962448636085,US,scaled resolved components
+2025-02-03,RoW,-0.4208,-3.6917445746730366,0.1139840504911607,CA,scaled resolved components
+2025-02-04,RoW,0.0718,0.05103773339009396,1.406802285893359,CN,scaled resolved components
+2025-03-03,RoW,0.4591,3.7534406412108203,0.12231444263679608,CA;CN,scaled resolved components
+2025-03-06,RoW,-0.4166,-2.965229065423935,0.1404950480412343,CA,scaled resolved components
+2025-03-10,RoW,0.0743,0.07655660008514094,1.0,CN,within tolerance: unchanged
+2025-03-12,RoW,0.1811,0.8093689554994501,0.22375456677634215,CA;EU,scaled resolved components
+2025-04-03,RoW,0.0386,,,CA,"author value at event level, not allocated to partners"
+2025-04-04,RoW,1.5151,1.8201354835420789,0.8324105615761833,CN,scaled resolved components
+2025-04-09,RoW,1.2715,2.76663155767522,0.459584145374396,CA;CN;EU,scaled resolved components (unresolved responders left missing)
+2025-04-10,RoW,1.0789,4.406843583343561,0.24482375641329587,CN;EU,scaled resolved components
+2025-04-11,RoW,1.8271,2.194869259565448,0.8324413821175568,CN,scaled resolved components

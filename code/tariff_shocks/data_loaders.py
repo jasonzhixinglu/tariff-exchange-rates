@@ -106,7 +106,7 @@ def denominator(economy, ts, convention="author"):
             return float(m.loc[end - 11:end].sum()), "US BOP goods+services imports, 12 months to %s" % end
         v = float(bea_b021rc().loc[pq])
         return v, "BEA B021RC %s SAAR" % pq
-    code = {"CN": "CHN", "CA": "CAN", "EU": "G163"}[economy]
+    code = {"CN": "CHN", "CA": "CAN", "EU": "G163", "MX": "MEX", "TR": "TUR"}[economy]
     if economy == "EU" and convention == "author":
         year = min(ts.year, 2024)
         v = float(eurostat_p7().loc[("EA19", year)]) / 1000.0
@@ -171,7 +171,8 @@ def us_imports_ttm(partner, ts):
 
 
 def row_imports_from_us_ttm(reporter, ts):
-    code = {"CN": "CHN", "CHN": "CHN", "CA": "CAN", "CAN": "CAN", "EU": "G998", "EA": "G163"}[reporter]
+    code = {"CN": "CHN", "CHN": "CHN", "CA": "CAN", "CAN": "CAN", "EU": "G998", "EA": "G163",
+            "MX": "MEX", "MEX": "MEX", "TR": "TUR", "TUR": "TUR"}[reporter]
     s = imts_row_from_us()
     a, b = ttm_window(ts)
     x = s.loc[(code, "USA")].loc[a:b]

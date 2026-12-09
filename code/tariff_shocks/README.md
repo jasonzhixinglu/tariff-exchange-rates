@@ -1,8 +1,23 @@
-# Trading Blows event and tariff-shock reconstruction
+# Trading Blows reconstruction: tariff-shock databases and the Figure 3, 4 and B.1 replication
 
-This code rebuilds the event calendar and tariff-shock series used by Ostry, Lloyd and Corsetti, "Trading Blows" (Bank of England Staff Working Paper 1139, August 2025; also EUI WP June 2025 and CEPR DP v1 July 2025 / v2 November 2025). The authors have not published their event file or code. Every value here is therefore either rebuilt from public sources or digitized from the paper's own figures, and the two are kept apart.
+This code rebuilds the event calendar and tariff-shock series in Ostry, Lloyd and Corsetti, "Trading Blows" (Bank of England Staff Working Paper 1139, August 2025). It then re-estimates their exchange-rate local projections (Figures 3, 4 and B.1), tests which database corrections drive the differences, adds Mexican and Turkish retaliation, and runs leave-one-event-out checks. Results: `data/tariff_shocks/REPLICATION_REPORT.md`. The authors have not published their data or code. Their published values are digitized from the paper's vector figures and kept apart from rebuilt values.
 
-This code does not touch the manuscript (`paper/`) or the existing 2025 episode analysis.
+The code does not touch the manuscript (`paper/`) or the existing 2025 episode analysis.
+
+## Two databases
+
+Both are built from the same base coding, `inputs/action_coding.csv`:
+
+* **`data/tariff_shocks/author/`** matches the authors' published sequence. It uses their event list, China/world labels, retaliation markers and denominator conventions. Where the rebuild differs from Figure 2, magnitudes are calibrated to the digitized published values, and the factor is recorded. It reproduces all 77 Figure 2 markers.
+* **`data/tariff_shocks/corrected/`** is our preferred construction: the authors' rules applied consistently.
+  * Weekend actions are rolled to the next business day.
+  * Actions the authors missed are added.
+  * U.S. days that mix China-only and global measures are split into two legs.
+  * The euro-area denominator is in US$.
+  * Retaliation requires a response by a targeted economy in the same direction.
+  * A news-only shock, which excludes pure implementations, is reported alongside.
+
+Each difference is a switch in `build_shocks.CONFIGS`; its coding lives in `inputs/variant_overrides.csv` and `inputs/action_coding_additions.csv` (column `group`), and each change carries a reason. `robustness.py` turns the switches on and off one at a time.
 
 ## Build
 
@@ -11,26 +26,23 @@ python code/tariff_shocks/build.py            # cached raw data; downloads anyth
 python code/tariff_shocks/build.py --refresh  # re-download the API extracts first
 ```
 
-Requires Python 3.10+ with `pandas`, `numpy`, `matplotlib`, `pymupdf` and `openpyxl`. The build takes about 30 s with a warm cache.
+Requires Python 3.10+ with `pandas`, `numpy`, `matplotlib`, `pymupdf` and `openpyxl`. A full build takes a few minutes; the robustness step runs about 300 local-projection sets.
 
-| Step | Script | Output |
+| Step | Script | Output (under `data/tariff_shocks/`) |
 |---|---|---|
-| 1 Fetch sources | `fetch_sources.py` | `data/tariff_shocks/raw/` plus `raw/source_manifest.csv` (URL, date, SHA-256) |
-| 2 Transcribe Table A.1 | `extract_table_a1.py` | `events_as_published.csv` |
-| 3 Digitize Figure 2 | `digitize_figure2.py` | `digitized/figure2_digitized.csv` |
-| 4 Build shocks | `build_shocks.py` (with `data_loaders.py`) | `event_actions.csv`, `event_tariff_shocks.csv`, `daily_tariff_shocks.csv`, `bilateral_tariff_shocks.csv`, `daily_bilateral_tariff_shocks.csv`, `bilateral_tariff_coverage.csv`, `retaliation_links.csv` |
-| 5 Audit | `build.py` | `audit/excluded_actions.csv`, `audit/unresolved_actions.csv` |
-| 6 Figure 2 | `figures.py` | `figures/figure2_reconstructed.{png,pdf}`, `figures/figure2_reconstructed_markers.csv` |
-| 7 Validate | `validate.py` | `validation_report.md`, `audit/figure2_comparison.csv` |
-
-## Hand-coded inputs (`data/tariff_shocks/inputs/`)
-
-* `action_coding.csv`: one row per tariff action or component. It records the rates, the affected-trade basis, a partner-allocation rule, the status and the sources. This is the only file where judgement enters the build.
-* `retaliation_narrative.csv`: documentary links from each foreign action to the U.S. action(s) it answered.
-* `sources.csv`: the source registry referenced by the `source` columns.
+| Fetch sources | `fetch_sources.py` | `raw/` plus `raw/source_manifest.csv` |
+| Transcribe Table A.1 | `extract_table_a1.py` | `events_as_published.csv` |
+| Digitize Figure 2 and Figures 3, 4, B.1 | `digitize_figure2.py`, `digitize_lp_figures.py` | `digitized/` |
+| Build both databases | `build_shocks.py` (with `data_loaders.py`) | `author/`, `corrected/`: event, daily, bilateral, coverage and retaliation files, plus `audit/` |
+| Figure 2 per database | `figures.py` | `<db>/figures/figure2_<db>.png` |
+| Validate | `validate.py` | `validation_report.md`, `<db>/audit/figure2_comparison.csv` |
+| Market data | `fetch_market_data.py` | `raw/market/` (BIS daily effective rates, FRED, ECB) |
+| Local projections, Figures 3, 4, B.1 | `lp_figures.py` (estimator in `lp.py`) | `lp/lp_estimates.csv`, `lp/lp_summary.csv`, `lp/lp_fit_to_published.csv`, `lp/<figure>_<db>_<spec>.png` |
+| Robustness | `robustness.py` | `robustness/`: ablations, Mexico/Turkey, leave-one-event-out, `tables.md` |
 
 ## Documentation
 
-* `data/tariff_shocks/DATA_DICTIONARY.md`: every output column.
-* `data/tariff_shocks/DECISION_LOG.md`: sources, recovered author conventions, coding decisions and open issues.
-* `data/tariff_shocks/validation_report.md`: counts, business days, units, aggregation, retaliation, benchmarks, comparison with the digitized values, and remaining inputs.
+* `data/tariff_shocks/REPLICATION_REPORT.md`: published vs replicated vs corrected results; what is robust.
+* `data/tariff_shocks/DATA_DICTIONARY.md`: every column.
+* `data/tariff_shocks/DECISION_LOG.md`: sources, recovered author conventions, the author/corrected differences, the local-projection specification, the correction switches, and the Mexico/Turkey coding.
+* `data/tariff_shocks/validation_report.md`: checks for both databases and an event-by-event comparison.

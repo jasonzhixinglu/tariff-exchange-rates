@@ -1,0 +1,18 @@
+action_id,row_id,event_date,original_event_date,imposing,component,in_table,in_baseline,exclusion_reason,shock_pp,magnitude_status,variant_change,source
+U180322b,A1_A05,2018-03-22,2018-03-22,US,steel temp exemptions,1,0,"overlaps the Mar 23 implementation, which is coded net of exemptions; authors' Mar 22 value contains only the China component",-0.09637552332929293,approximate,,PIIE_TL;COMTRADE
+U180322c,A1_A05,2018-03-22,2018-03-22,US,aluminum temp exemptions,1,0,see U180322b,-0.007304646778834871,approximate,,PIIE_TL;COMTRADE
+CA190517,,2019-05-17,2019-05-17,CA,Canada removes steel retaliation,0,0,not in Table A.1 (authors do not code a foreign response on May 17 2019),-0.36849361657491514,approximate,,PIIE_TL
+CN190601,A1_A36,2019-06-01,2019-06-01,CN,raised rates in force,1,0,Saturday: not a business day (kept in Table A.1 but not plotted in Figure 2b),0.1534337674240175,approximate,,TA1;PIIE_TL
+U191213b,A1_A43,2019-12-13,2019-12-13,US,list 4A 15->7.5,1,0,omitted from the authors' value (FIG2 = -15% on $160bn only),-0.269407611149883,approximate,,PIIE_TL;FIG2
+CA180701,,2018-07-01,2018-07-01,CA,Canada steel/aluminum countermeasures,0,0,Sunday (non-business day); response to the June 1 US action,0.3591077090528609,approximate,,PIIE_TL
+U181201,,2018-12-01,2018-12-01,US,G20 truce,0,0,Saturday (non-business day),-0.951249418548793,approximate,,PIIE_TL
+U190224,,2019-02-24,2019-02-24,US,increase delayed,0,0,Sunday (non-business day),-0.9458882552838895,approximate,,PIIE_TL
+U190505,,2019-05-05,2019-05-05,US,tweet: 10->25 and 25% on $325bn,0,0,Sunday (non-business day); implemented May 10,0.9576895930106536,approximate,,PIIE_TL
+U200214,,2020-02-14,2020-02-14,US,phase one in force,0,0,not in Table A.1 (phase-one implementation not coded by the authors),-0.2753354503570183,approximate,,PIIE_TL
+U250201,,2025-02-01,2025-02-01,US,executive orders signed,0,0,Saturday (non-business day); content coded on Jan 31,,unresolved,,PIIE_TL2
+CA250201a,,2025-02-01,2025-02-01,CA,Canada first wave,0,0,Saturday (non-business day),0.7145312080012328,approximate,,CA_FIN_2025_02;PIIE_TL2
+CA250201b,,2025-02-01,2025-02-01,CA,Canada second wave,0,0,Saturday (non-business day),2.977213366671804,approximate,,CA_FIN_2025_02;PIIE_TL2
+U250405,,2025-04-05,2025-04-05,US,10% baseline in force,0,0,Saturday (non-business day),,unresolved,,PIIE_TL2
+U250409a,A1_B14,2025-04-09,2025-04-09,US,country-specific rates paused,1,0,,-6.24818455834632,approximate,"in_baseline=0: The authors' +10.28pp on Apr 9 is positive, so it cannot net the reciprocal pause against the China increase; the pause is dropped to follow their sequence.",EO14266;ANNEX1;IMTS
+U250410a,A1_B15,2025-04-10,2025-04-10,US,pause in force,1,0,,-6.24818455834632,approximate,in_baseline=0: As U250409a: the authors' Apr 10 value (+10.28pp) excludes the pause.,EO14266;IMTS
+CN250412,,2025-04-12,2025-04-12,CN,China 125% in force,0,0,Saturday (non-business day),2.194869259565448,reconstructed,,PIIE_TL2

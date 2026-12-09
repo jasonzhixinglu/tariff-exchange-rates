@@ -10,3 +10,10 @@ OUT = DATA                                 # deliverable CSVs live at the top le
 OUT_DIGITIZED = os.path.join(DATA, "digitized")
 OUT_AUDIT = os.path.join(DATA, "audit")
 OUT_FIG = os.path.join(DATA, "figures")
+VARIANTS = ("author", "corrected")  # author = matches the published sequence; corrected = our preferred construction
+
+
+def variant_dirs(variant):
+    """Return (out, audit, figures) directories for one database variant."""
+    base = os.path.join(DATA, variant)
+    return base, os.path.join(base, "audit"), os.path.join(base, "figures")

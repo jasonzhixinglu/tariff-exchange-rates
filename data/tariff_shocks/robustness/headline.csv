@@ -1,0 +1,309 @@
+configuration,method,avg_h5_25,n_sig90,n_sig90_pos,n_sig90_neg,statistic
+published,published,0.8376411337116717,27.0,27.0,0.0,F3 b1 eff USD
+author,controls,0.7433510170078851,40.0,40.0,0.0,F3 b1 eff USD
+author|lags_only,lags_only,0.9362373465062294,56.0,56.0,0.0,F3 b1 eff USD
+author|news_only_shock,news_only_shock,0.7279133858594571,39.0,39.0,0.0,F3 b1 eff USD
+author|global_zero,global_zero,0.7433510170078851,40.0,40.0,0.0,F3 b1 eff USD
+author+weekend_roll,controls,0.7433510170078851,40.0,40.0,0.0,F3 b1 eff USD
+author+missed_us,controls,0.6407421808381755,42.0,42.0,0.0,F3 b1 eff USD
+author+missed_foreign,controls,0.7433510170078851,40.0,40.0,0.0,F3 b1 eff USD
+author+leg_split,controls,0.7433510170078851,40.0,40.0,0.0,F3 b1 eff USD
+author+eu_usd_den,controls,0.7433510170078851,40.0,40.0,0.0,F3 b1 eff USD
+author+rebuilt_magnitudes,controls,0.7231265431182627,38.0,38.0,0.0,F3 b1 eff USD
+author+own_scope_labels,controls,0.7433510170078851,40.0,40.0,0.0,F3 b1 eff USD
+author+window_rule,controls,0.629617013869848,35.0,35.0,0.0,F3 b1 eff USD
+author+targeted_rule,controls,0.5948434220430716,36.0,36.0,0.0,F3 b1 eff USD
+author+mx_tr,controls,0.7246404865635737,39.0,39.0,0.0,F3 b1 eff USD
+corrected,controls,0.502844470575584,25.0,25.0,0.0,F3 b1 eff USD
+corrected|lags_only,lags_only,0.5708445452761115,44.0,44.0,0.0,F3 b1 eff USD
+corrected|news_only_shock,news_only_shock,0.5119946124520566,26.0,26.0,0.0,F3 b1 eff USD
+corrected|global_zero,global_zero,0.502844470575584,25.0,25.0,0.0,F3 b1 eff USD
+corrected-weekend_roll,controls,0.502844470575584,25.0,25.0,0.0,F3 b1 eff USD
+corrected-missed_us,controls,0.566783723505982,26.0,26.0,0.0,F3 b1 eff USD
+corrected-missed_foreign,controls,0.5045452780381838,26.0,26.0,0.0,F3 b1 eff USD
+corrected-leg_split,controls,0.502844470575584,25.0,25.0,0.0,F3 b1 eff USD
+corrected-eu_usd_den,controls,0.502844470575584,25.0,25.0,0.0,F3 b1 eff USD
+corrected-rebuilt_magnitudes,controls,0.5248123016966227,33.0,33.0,0.0,F3 b1 eff USD
+corrected-own_scope_labels,controls,0.502844470575584,25.0,25.0,0.0,F3 b1 eff USD
+corrected-targeted_rule,controls,0.6223216038757651,42.0,42.0,0.0,F3 b1 eff USD
+corrected+mx_tr,controls,0.48876221159036864,25.0,25.0,0.0,F3 b1 eff USD
+published,published,-0.8056691382047466,14.0,0.0,14.0,F3 b2 eff USD
+author,controls,-0.7471654673518474,25.0,0.0,25.0,F3 b2 eff USD
+author|lags_only,lags_only,-0.728453332065349,22.0,0.0,22.0,F3 b2 eff USD
+author|news_only_shock,news_only_shock,-0.7823853532106005,28.0,0.0,28.0,F3 b2 eff USD
+author|global_zero,global_zero,-0.7471654673518474,25.0,0.0,25.0,F3 b2 eff USD
+author+weekend_roll,controls,-0.7471654673518474,25.0,0.0,25.0,F3 b2 eff USD
+author+missed_us,controls,-0.633275483230066,29.0,0.0,29.0,F3 b2 eff USD
+author+missed_foreign,controls,-0.7471654673518474,25.0,0.0,25.0,F3 b2 eff USD
+author+leg_split,controls,-0.7471654673518474,25.0,0.0,25.0,F3 b2 eff USD
+author+eu_usd_den,controls,-0.7471654673518474,25.0,0.0,25.0,F3 b2 eff USD
+author+rebuilt_magnitudes,controls,-0.729081435802527,19.0,0.0,19.0,F3 b2 eff USD
+author+own_scope_labels,controls,-0.7471654673518474,25.0,0.0,25.0,F3 b2 eff USD
+author+window_rule,controls,-0.6423316636848272,14.0,0.0,14.0,F3 b2 eff USD
+author+targeted_rule,controls,-0.5982749733043095,13.0,0.0,13.0,F3 b2 eff USD
+author+mx_tr,controls,-0.7716425065350262,19.0,0.0,19.0,F3 b2 eff USD
+corrected,controls,-0.4657673425845347,11.0,0.0,11.0,F3 b2 eff USD
+corrected|lags_only,lags_only,-0.3509981290841176,3.0,0.0,3.0,F3 b2 eff USD
+corrected|news_only_shock,news_only_shock,-0.499140899841992,13.0,0.0,13.0,F3 b2 eff USD
+corrected|global_zero,global_zero,-0.4657673425845347,11.0,0.0,11.0,F3 b2 eff USD
+corrected-weekend_roll,controls,-0.4657673425845347,11.0,0.0,11.0,F3 b2 eff USD
+corrected-missed_us,controls,-0.5302341847578694,8.0,0.0,8.0,F3 b2 eff USD
+corrected-missed_foreign,controls,-0.5246655975042889,12.0,0.0,12.0,F3 b2 eff USD
+corrected-leg_split,controls,-0.4657673425845347,11.0,0.0,11.0,F3 b2 eff USD
+corrected-eu_usd_den,controls,-0.4657673425845347,11.0,0.0,11.0,F3 b2 eff USD
+corrected-rebuilt_magnitudes,controls,-0.46762586869364753,11.0,0.0,11.0,F3 b2 eff USD
+corrected-own_scope_labels,controls,-0.4657673425845347,11.0,0.0,11.0,F3 b2 eff USD
+corrected-targeted_rule,controls,-0.6196249807056055,19.0,0.0,19.0,F3 b2 eff USD
+corrected+mx_tr,controls,-0.5159628107251809,12.0,0.0,12.0,F3 b2 eff USD
+published,published,0.9097792359527536,52.0,52.0,0.0,F3 b1 CNY/USD
+author,controls,1.4461236103358115,58.0,58.0,0.0,F3 b1 CNY/USD
+author|lags_only,lags_only,1.6300324483236615,58.0,58.0,0.0,F3 b1 CNY/USD
+author|news_only_shock,news_only_shock,1.52418274542414,58.0,58.0,0.0,F3 b1 CNY/USD
+author|global_zero,global_zero,1.4461236103358115,58.0,58.0,0.0,F3 b1 CNY/USD
+author+weekend_roll,controls,1.4461236103358115,58.0,58.0,0.0,F3 b1 CNY/USD
+author+missed_us,controls,1.2744803517995684,61.0,61.0,0.0,F3 b1 CNY/USD
+author+missed_foreign,controls,1.4461236103358115,58.0,58.0,0.0,F3 b1 CNY/USD
+author+leg_split,controls,1.4461236103358115,58.0,58.0,0.0,F3 b1 CNY/USD
+author+eu_usd_den,controls,1.4461236103358115,58.0,58.0,0.0,F3 b1 CNY/USD
+author+rebuilt_magnitudes,controls,1.5016575314188334,58.0,58.0,0.0,F3 b1 CNY/USD
+author+own_scope_labels,controls,1.4461236103358115,58.0,58.0,0.0,F3 b1 CNY/USD
+author+window_rule,controls,1.0159674323704047,56.0,56.0,0.0,F3 b1 CNY/USD
+author+targeted_rule,controls,1.2046215990007831,58.0,58.0,0.0,F3 b1 CNY/USD
+author+mx_tr,controls,1.4273001628492017,58.0,58.0,0.0,F3 b1 CNY/USD
+corrected,controls,1.1200789041864136,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected|lags_only,lags_only,1.1716535467031413,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected|news_only_shock,news_only_shock,1.140396997887284,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected|global_zero,global_zero,1.1200789041864136,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected-weekend_roll,controls,1.1200789041864136,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected-missed_us,controls,1.2496974775850302,58.0,58.0,0.0,F3 b1 CNY/USD
+corrected-missed_foreign,controls,1.1196825566866544,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected-leg_split,controls,1.1200789041864136,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected-eu_usd_den,controls,1.1200789041864136,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected-rebuilt_magnitudes,controls,1.0887567231726172,60.0,60.0,0.0,F3 b1 CNY/USD
+corrected-own_scope_labels,controls,1.1200789041864136,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected-targeted_rule,controls,1.3122644807676596,61.0,61.0,0.0,F3 b1 CNY/USD
+corrected+mx_tr,controls,1.104382553702841,61.0,61.0,0.0,F3 b1 CNY/USD
+published,published,-0.9638356253427179,45.0,0.0,45.0,F3 b2 CNY/USD
+author,controls,-1.3676288266997514,50.0,0.0,50.0,F3 b2 CNY/USD
+author|lags_only,lags_only,-1.4096948975032109,50.0,0.0,50.0,F3 b2 CNY/USD
+author|news_only_shock,news_only_shock,-1.5654516668930967,52.0,0.0,52.0,F3 b2 CNY/USD
+author|global_zero,global_zero,-1.3676288266997514,50.0,0.0,50.0,F3 b2 CNY/USD
+author+weekend_roll,controls,-1.3676288266997514,50.0,0.0,50.0,F3 b2 CNY/USD
+author+missed_us,controls,-1.0415700845968119,50.0,0.0,50.0,F3 b2 CNY/USD
+author+missed_foreign,controls,-1.3676288266997514,50.0,0.0,50.0,F3 b2 CNY/USD
+author+leg_split,controls,-1.3676288266997514,50.0,0.0,50.0,F3 b2 CNY/USD
+author+eu_usd_den,controls,-1.3676288266997514,50.0,0.0,50.0,F3 b2 CNY/USD
+author+rebuilt_magnitudes,controls,-1.4467080769179568,52.0,0.0,52.0,F3 b2 CNY/USD
+author+own_scope_labels,controls,-1.3676288266997514,50.0,0.0,50.0,F3 b2 CNY/USD
+author+window_rule,controls,-0.9424769897832399,50.0,1.0,49.0,F3 b2 CNY/USD
+author+targeted_rule,controls,-1.195658213712115,51.0,1.0,50.0,F3 b2 CNY/USD
+author+mx_tr,controls,-1.3723040906740163,50.0,0.0,50.0,F3 b2 CNY/USD
+corrected,controls,-0.9728252118285228,50.0,0.0,50.0,F3 b2 CNY/USD
+corrected|lags_only,lags_only,-0.8950179903537536,47.0,0.0,47.0,F3 b2 CNY/USD
+corrected|news_only_shock,news_only_shock,-1.0374801604577581,51.0,0.0,51.0,F3 b2 CNY/USD
+corrected|global_zero,global_zero,-0.9728252118285228,50.0,0.0,50.0,F3 b2 CNY/USD
+corrected-weekend_roll,controls,-0.9728252118285228,50.0,0.0,50.0,F3 b2 CNY/USD
+corrected-missed_us,controls,-1.2155509770631323,52.0,0.0,52.0,F3 b2 CNY/USD
+corrected-missed_foreign,controls,-1.0423343352838212,50.0,0.0,50.0,F3 b2 CNY/USD
+corrected-leg_split,controls,-0.9728252118285228,50.0,0.0,50.0,F3 b2 CNY/USD
+corrected-eu_usd_den,controls,-0.9728252118285228,50.0,0.0,50.0,F3 b2 CNY/USD
+corrected-rebuilt_magnitudes,controls,-0.871254314749533,49.0,0.0,49.0,F3 b2 CNY/USD
+corrected-own_scope_labels,controls,-0.9728252118285228,50.0,0.0,50.0,F3 b2 CNY/USD
+corrected-targeted_rule,controls,-1.1349798301736727,51.0,0.0,51.0,F3 b2 CNY/USD
+corrected+mx_tr,controls,-0.9670381001162286,50.0,0.0,50.0,F3 b2 CNY/USD
+published,published,0.910334848373558,43.0,43.0,0.0,F3 b2 eff CNY
+author,controls,0.9401759498274478,43.0,43.0,0.0,F3 b2 eff CNY
+author|lags_only,lags_only,0.94193676676967,39.0,39.0,0.0,F3 b2 eff CNY
+author|news_only_shock,news_only_shock,1.1795503171076345,51.0,51.0,0.0,F3 b2 eff CNY
+author|global_zero,global_zero,0.9401759498274478,43.0,43.0,0.0,F3 b2 eff CNY
+author+weekend_roll,controls,0.9401759498274478,43.0,43.0,0.0,F3 b2 eff CNY
+author+missed_us,controls,0.6420538358736854,26.0,26.0,0.0,F3 b2 eff CNY
+author+missed_foreign,controls,0.9401759498274478,43.0,43.0,0.0,F3 b2 eff CNY
+author+leg_split,controls,0.9401759498274478,43.0,43.0,0.0,F3 b2 eff CNY
+author+eu_usd_den,controls,0.9401759498274478,43.0,43.0,0.0,F3 b2 eff CNY
+author+rebuilt_magnitudes,controls,1.0582477888060935,47.0,47.0,0.0,F3 b2 eff CNY
+author+own_scope_labels,controls,0.9401759498274478,43.0,43.0,0.0,F3 b2 eff CNY
+author+window_rule,controls,0.620515853350053,14.0,14.0,0.0,F3 b2 eff CNY
+author+targeted_rule,controls,0.9166784457593353,44.0,44.0,0.0,F3 b2 eff CNY
+author+mx_tr,controls,1.0212105276253824,47.0,47.0,0.0,F3 b2 eff CNY
+corrected,controls,0.8247694361569115,46.0,46.0,0.0,F3 b2 eff CNY
+corrected|lags_only,lags_only,0.801507791175539,42.0,42.0,0.0,F3 b2 eff CNY
+corrected|news_only_shock,news_only_shock,0.885149351855811,48.0,48.0,0.0,F3 b2 eff CNY
+corrected|global_zero,global_zero,0.8247694361569115,46.0,46.0,0.0,F3 b2 eff CNY
+corrected-weekend_roll,controls,0.8247694361569115,46.0,46.0,0.0,F3 b2 eff CNY
+corrected-missed_us,controls,1.0898612271475618,52.0,52.0,0.0,F3 b2 eff CNY
+corrected-missed_foreign,controls,0.771441481398697,39.0,39.0,0.0,F3 b2 eff CNY
+corrected-leg_split,controls,0.8247694361569115,46.0,46.0,0.0,F3 b2 eff CNY
+corrected-eu_usd_den,controls,0.8247694361569115,46.0,46.0,0.0,F3 b2 eff CNY
+corrected-rebuilt_magnitudes,controls,0.7055470347690411,33.0,33.0,0.0,F3 b2 eff CNY
+corrected-own_scope_labels,controls,0.8247694361569115,46.0,46.0,0.0,F3 b2 eff CNY
+corrected-targeted_rule,controls,0.770762698570786,38.0,38.0,0.0,F3 b2 eff CNY
+corrected+mx_tr,controls,0.7975214911489132,44.0,44.0,0.0,F3 b2 eff CNY
+published,published,0.43526051878920713,31.0,28.0,3.0,F3 avg eff USD
+author,controls,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+author|lags_only,lags_only,0.6438034843620875,61.0,61.0,0.0,F3 avg eff USD
+author|news_only_shock,news_only_shock,0.39453511490344956,24.0,24.0,0.0,F3 avg eff USD
+author|global_zero,global_zero,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+author+weekend_roll,controls,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+author+missed_us,controls,0.40386064211386696,30.0,30.0,0.0,F3 avg eff USD
+author+missed_foreign,controls,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+author+leg_split,controls,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+author+eu_usd_den,controls,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+author+rebuilt_magnitudes,controls,0.38063513273683797,26.0,26.0,0.0,F3 avg eff USD
+author+own_scope_labels,controls,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+author+window_rule,controls,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+author+targeted_rule,controls,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+author+mx_tr,controls,0.4242683493972242,29.0,29.0,0.0,F3 avg eff USD
+corrected,controls,0.36812062611287905,29.0,29.0,0.0,F3 avg eff USD
+corrected|lags_only,lags_only,0.5197279916206348,58.0,58.0,0.0,F3 avg eff USD
+corrected|news_only_shock,news_only_shock,0.359062126016106,26.0,26.0,0.0,F3 avg eff USD
+corrected|global_zero,global_zero,0.36812062611287905,29.0,29.0,0.0,F3 avg eff USD
+corrected-weekend_roll,controls,0.36812062611287905,29.0,29.0,0.0,F3 avg eff USD
+corrected-missed_us,controls,0.38063513273683797,26.0,26.0,0.0,F3 avg eff USD
+corrected-missed_foreign,controls,0.36812062611287905,29.0,29.0,0.0,F3 avg eff USD
+corrected-leg_split,controls,0.36812062611287905,29.0,29.0,0.0,F3 avg eff USD
+corrected-eu_usd_den,controls,0.36812062611287905,29.0,29.0,0.0,F3 avg eff USD
+corrected-rebuilt_magnitudes,controls,0.40386064211386696,30.0,30.0,0.0,F3 avg eff USD
+corrected-own_scope_labels,controls,0.36812062611287905,29.0,29.0,0.0,F3 avg eff USD
+corrected-targeted_rule,controls,0.36812062611287905,29.0,29.0,0.0,F3 avg eff USD
+corrected+mx_tr,controls,0.36812062611287905,29.0,29.0,0.0,F3 avg eff USD
+published,published,0.7123582883085685,26.0,26.0,0.0,F4 b1 eff USD
+author,controls,0.6720783353631802,43.0,43.0,0.0,F4 b1 eff USD
+author|lags_only,lags_only,0.7740490295045044,52.0,52.0,0.0,F4 b1 eff USD
+author|news_only_shock,news_only_shock,0.702234952857215,41.0,41.0,0.0,F4 b1 eff USD
+author|global_zero,global_zero,0.671778419778408,43.0,43.0,0.0,F4 b1 eff USD
+author+weekend_roll,controls,0.6720783353631802,43.0,43.0,0.0,F4 b1 eff USD
+author+missed_us,controls,0.6721002070387753,43.0,43.0,0.0,F4 b1 eff USD
+author+missed_foreign,controls,0.6720783353631802,43.0,43.0,0.0,F4 b1 eff USD
+author+leg_split,controls,0.6720783353631802,43.0,43.0,0.0,F4 b1 eff USD
+author+eu_usd_den,controls,0.6720783353631802,43.0,43.0,0.0,F4 b1 eff USD
+author+rebuilt_magnitudes,controls,0.6872207896320546,46.0,46.0,0.0,F4 b1 eff USD
+author+own_scope_labels,controls,0.6720783353631802,43.0,43.0,0.0,F4 b1 eff USD
+author+window_rule,controls,0.3863633780157362,8.0,8.0,0.0,F4 b1 eff USD
+author+targeted_rule,controls,0.3863633780157362,8.0,8.0,0.0,F4 b1 eff USD
+author+mx_tr,controls,0.6208426886405507,36.0,36.0,0.0,F4 b1 eff USD
+corrected,controls,0.394246104006261,8.0,8.0,0.0,F4 b1 eff USD
+corrected|lags_only,lags_only,0.5390798865405626,29.0,29.0,0.0,F4 b1 eff USD
+corrected|news_only_shock,news_only_shock,0.4205997410238909,6.0,6.0,0.0,F4 b1 eff USD
+corrected|global_zero,global_zero,0.3913271465446603,8.0,8.0,0.0,F4 b1 eff USD
+corrected-weekend_roll,controls,0.394246104006261,8.0,8.0,0.0,F4 b1 eff USD
+corrected-missed_us,controls,0.39389474567987304,8.0,8.0,0.0,F4 b1 eff USD
+corrected-missed_foreign,controls,0.4002555241505076,9.0,9.0,0.0,F4 b1 eff USD
+corrected-leg_split,controls,0.394246104006261,8.0,8.0,0.0,F4 b1 eff USD
+corrected-eu_usd_den,controls,0.394246104006261,8.0,8.0,0.0,F4 b1 eff USD
+corrected-rebuilt_magnitudes,controls,0.3809279983218296,4.0,4.0,0.0,F4 b1 eff USD
+corrected-own_scope_labels,controls,0.394246104006261,8.0,8.0,0.0,F4 b1 eff USD
+corrected-targeted_rule,controls,0.6872448028896445,46.0,46.0,0.0,F4 b1 eff USD
+corrected+mx_tr,controls,0.3519604347069888,4.0,4.0,0.0,F4 b1 eff USD
+published,published,-5.004846619792145,31.0,3.0,28.0,F4 b2 eff USD
+author,controls,-4.660606591494106,41.0,0.0,41.0,F4 b2 eff USD
+author|lags_only,lags_only,-2.923686887835056,46.0,13.0,33.0,F4 b2 eff USD
+author|news_only_shock,news_only_shock,-4.572441433635062,42.0,0.0,42.0,F4 b2 eff USD
+author|global_zero,global_zero,-4.685470578504759,41.0,0.0,41.0,F4 b2 eff USD
+author+weekend_roll,controls,-4.660606591494106,41.0,0.0,41.0,F4 b2 eff USD
+author+missed_us,controls,-4.668732796424973,41.0,0.0,41.0,F4 b2 eff USD
+author+missed_foreign,controls,-4.660606591494106,41.0,0.0,41.0,F4 b2 eff USD
+author+leg_split,controls,-4.660606591494106,41.0,0.0,41.0,F4 b2 eff USD
+author+eu_usd_den,controls,-4.660606591494106,41.0,0.0,41.0,F4 b2 eff USD
+author+rebuilt_magnitudes,controls,-4.6511194686641595,41.0,0.0,41.0,F4 b2 eff USD
+author+own_scope_labels,controls,-4.660606591494106,41.0,0.0,41.0,F4 b2 eff USD
+author+window_rule,controls,-5.325105181680761,52.0,18.0,34.0,F4 b2 eff USD
+author+targeted_rule,controls,-5.325105181680761,52.0,18.0,34.0,F4 b2 eff USD
+author+mx_tr,controls,-3.663302603555082,35.0,0.0,35.0,F4 b2 eff USD
+corrected,controls,-2.9757108074268337,36.0,17.0,19.0,F4 b2 eff USD
+corrected|lags_only,lags_only,-2.362566234578407,45.0,22.0,23.0,F4 b2 eff USD
+corrected|news_only_shock,news_only_shock,-3.002100905358915,39.0,17.0,22.0,F4 b2 eff USD
+corrected|global_zero,global_zero,-2.9652244846132043,36.0,17.0,19.0,F4 b2 eff USD
+corrected-weekend_roll,controls,-2.9757108074268337,36.0,17.0,19.0,F4 b2 eff USD
+corrected-missed_us,controls,-2.982054382207356,37.0,17.0,20.0,F4 b2 eff USD
+corrected-missed_foreign,controls,-5.257568969089945,51.0,17.0,34.0,F4 b2 eff USD
+corrected-leg_split,controls,-2.9757108074268337,36.0,17.0,19.0,F4 b2 eff USD
+corrected-eu_usd_den,controls,-2.9757108074268337,36.0,17.0,19.0,F4 b2 eff USD
+corrected-rebuilt_magnitudes,controls,-3.0700135208503005,39.0,18.0,21.0,F4 b2 eff USD
+corrected-own_scope_labels,controls,-2.9757108074268337,36.0,17.0,19.0,F4 b2 eff USD
+corrected-targeted_rule,controls,-4.6595112584932155,41.0,0.0,41.0,F4 b2 eff USD
+corrected+mx_tr,controls,-2.0562665300253533,25.0,17.0,8.0,F4 b2 eff USD
+published,published,-4.294845572617507,29.0,4.0,25.0,F4 b1+b2 eff USD
+author,controls,-3.988528256130925,39.0,0.0,39.0,F4 b1+b2 eff USD
+author|lags_only,lags_only,-2.1496378583305518,41.0,15.0,26.0,F4 b1+b2 eff USD
+author|news_only_shock,news_only_shock,-3.8702064807778465,40.0,0.0,40.0,F4 b1+b2 eff USD
+author|global_zero,global_zero,-4.01369215872635,39.0,0.0,39.0,F4 b1+b2 eff USD
+author+weekend_roll,controls,-3.988528256130925,39.0,0.0,39.0,F4 b1+b2 eff USD
+author+missed_us,controls,-3.9966325893861985,39.0,0.0,39.0,F4 b1+b2 eff USD
+author+missed_foreign,controls,-3.988528256130925,39.0,0.0,39.0,F4 b1+b2 eff USD
+author+leg_split,controls,-3.988528256130925,39.0,0.0,39.0,F4 b1+b2 eff USD
+author+eu_usd_den,controls,-3.988528256130925,39.0,0.0,39.0,F4 b1+b2 eff USD
+author+rebuilt_magnitudes,controls,-3.9638986790321047,41.0,0.0,41.0,F4 b1+b2 eff USD
+author+own_scope_labels,controls,-3.988528256130925,39.0,0.0,39.0,F4 b1+b2 eff USD
+author+window_rule,controls,-4.938741803665025,52.0,18.0,34.0,F4 b1+b2 eff USD
+author+targeted_rule,controls,-4.938741803665025,52.0,18.0,34.0,F4 b1+b2 eff USD
+author+mx_tr,controls,-3.042459914914531,31.0,0.0,31.0,F4 b1+b2 eff USD
+corrected,controls,-2.5814647034205715,33.0,18.0,15.0,F4 b1+b2 eff USD
+corrected|lags_only,lags_only,-1.823486348037844,44.0,25.0,19.0,F4 b1+b2 eff USD
+corrected|news_only_shock,news_only_shock,-2.5815011643350245,34.0,17.0,17.0,F4 b1+b2 eff USD
+corrected|global_zero,global_zero,-2.5738973380685444,33.0,18.0,15.0,F4 b1+b2 eff USD
+corrected-weekend_roll,controls,-2.5814647034205715,33.0,18.0,15.0,F4 b1+b2 eff USD
+corrected-missed_us,controls,-2.5881596365274833,33.0,18.0,15.0,F4 b1+b2 eff USD
+corrected-missed_foreign,controls,-4.857313444939438,51.0,17.0,34.0,F4 b1+b2 eff USD
+corrected-leg_split,controls,-2.5814647034205715,33.0,18.0,15.0,F4 b1+b2 eff USD
+corrected-eu_usd_den,controls,-2.5814647034205715,33.0,18.0,15.0,F4 b1+b2 eff USD
+corrected-rebuilt_magnitudes,controls,-2.689085522528471,35.0,19.0,16.0,F4 b1+b2 eff USD
+corrected-own_scope_labels,controls,-2.5814647034205715,33.0,18.0,15.0,F4 b1+b2 eff USD
+corrected-targeted_rule,controls,-3.9722664556035703,41.0,0.0,41.0,F4 b1+b2 eff USD
+corrected+mx_tr,controls,-1.7043060953183649,26.0,17.0,9.0,F4 b1+b2 eff USD
+published,published,-5.410073301073858,13.0,3.0,10.0,F4 b2 EUR/USD
+author,controls,-6.751696544760118,55.0,0.0,55.0,F4 b2 EUR/USD
+author|lags_only,lags_only,-4.399814442075739,41.0,0.0,41.0,F4 b2 EUR/USD
+author|news_only_shock,news_only_shock,-6.637860010996056,55.0,0.0,55.0,F4 b2 EUR/USD
+author|global_zero,global_zero,-6.781741387026848,55.0,0.0,55.0,F4 b2 EUR/USD
+author+weekend_roll,controls,-6.751696544760118,55.0,0.0,55.0,F4 b2 EUR/USD
+author+missed_us,controls,-6.78303317352268,55.0,0.0,55.0,F4 b2 EUR/USD
+author+missed_foreign,controls,-6.751696544760118,55.0,0.0,55.0,F4 b2 EUR/USD
+author+leg_split,controls,-6.751696544760118,55.0,0.0,55.0,F4 b2 EUR/USD
+author+eu_usd_den,controls,-6.751696544760118,55.0,0.0,55.0,F4 b2 EUR/USD
+author+rebuilt_magnitudes,controls,-6.7812987257468285,55.0,0.0,55.0,F4 b2 EUR/USD
+author+own_scope_labels,controls,-6.751696544760118,55.0,0.0,55.0,F4 b2 EUR/USD
+author+window_rule,controls,-8.423465591205577,49.0,6.0,43.0,F4 b2 EUR/USD
+author+targeted_rule,controls,-8.423465591205577,49.0,6.0,43.0,F4 b2 EUR/USD
+author+mx_tr,controls,-3.8502471553758424,23.0,0.0,23.0,F4 b2 EUR/USD
+corrected,controls,-3.258399279191708,18.0,9.0,9.0,F4 b2 EUR/USD
+corrected|lags_only,lags_only,-2.565473293180821,31.0,19.0,12.0,F4 b2 EUR/USD
+corrected|news_only_shock,news_only_shock,-3.3984287483367033,18.0,9.0,9.0,F4 b2 EUR/USD
+corrected|global_zero,global_zero,-3.2503085576319783,18.0,9.0,9.0,F4 b2 EUR/USD
+corrected-weekend_roll,controls,-3.258399279191708,18.0,9.0,9.0,F4 b2 EUR/USD
+corrected-missed_us,controls,-3.247190731457571,18.0,9.0,9.0,F4 b2 EUR/USD
+corrected-missed_foreign,controls,-8.568625581487003,50.0,6.0,44.0,F4 b2 EUR/USD
+corrected-leg_split,controls,-3.258399279191708,18.0,9.0,9.0,F4 b2 EUR/USD
+corrected-eu_usd_den,controls,-3.258399279191708,18.0,9.0,9.0,F4 b2 EUR/USD
+corrected-rebuilt_magnitudes,controls,-3.284063161815413,19.0,10.0,9.0,F4 b2 EUR/USD
+corrected-own_scope_labels,controls,-3.258399279191708,18.0,9.0,9.0,F4 b2 EUR/USD
+corrected-targeted_rule,controls,-6.813663679587294,55.0,0.0,55.0,F4 b2 EUR/USD
+corrected+mx_tr,controls,-3.0067408740881185,20.0,9.0,11.0,F4 b2 EUR/USD
+published,published,0.5915953982234159,33.0,33.0,0.0,B1 avg eff USD
+author,controls,0.3134516163340096,7.0,7.0,0.0,B1 avg eff USD
+author|lags_only,lags_only,0.4565467385601757,26.0,26.0,0.0,B1 avg eff USD
+author|news_only_shock,news_only_shock,0.33488088552362694,7.0,7.0,0.0,B1 avg eff USD
+author|global_zero,global_zero,0.31209955889377644,7.0,7.0,0.0,B1 avg eff USD
+author+weekend_roll,controls,0.3134516163340096,7.0,7.0,0.0,B1 avg eff USD
+author+missed_us,controls,0.3142024937775529,7.0,7.0,0.0,B1 avg eff USD
+author+missed_foreign,controls,0.3134516163340096,7.0,7.0,0.0,B1 avg eff USD
+author+leg_split,controls,0.3134516163340096,7.0,7.0,0.0,B1 avg eff USD
+author+eu_usd_den,controls,0.3134516163340096,7.0,7.0,0.0,B1 avg eff USD
+author+rebuilt_magnitudes,controls,0.32993130542499355,8.0,8.0,0.0,B1 avg eff USD
+author+own_scope_labels,controls,0.3134516163340096,7.0,7.0,0.0,B1 avg eff USD
+author+window_rule,controls,0.3134516163340096,7.0,7.0,0.0,B1 avg eff USD
+author+targeted_rule,controls,0.3134516163340096,7.0,7.0,0.0,B1 avg eff USD
+author+mx_tr,controls,0.3134516163340096,7.0,7.0,0.0,B1 avg eff USD
+corrected,controls,0.3306734641470891,8.0,8.0,0.0,B1 avg eff USD
+corrected|lags_only,lags_only,0.47597986711406925,32.0,32.0,0.0,B1 avg eff USD
+corrected|news_only_shock,news_only_shock,0.3549058257482745,7.0,7.0,0.0,B1 avg eff USD
+corrected|global_zero,global_zero,0.32781462206162965,8.0,8.0,0.0,B1 avg eff USD
+corrected-weekend_roll,controls,0.3306734641470891,8.0,8.0,0.0,B1 avg eff USD
+corrected-missed_us,controls,0.32993130542499355,8.0,8.0,0.0,B1 avg eff USD
+corrected-missed_foreign,controls,0.3306734641470891,8.0,8.0,0.0,B1 avg eff USD
+corrected-leg_split,controls,0.3306734641470891,8.0,8.0,0.0,B1 avg eff USD
+corrected-eu_usd_den,controls,0.3306734641470891,8.0,8.0,0.0,B1 avg eff USD
+corrected-rebuilt_magnitudes,controls,0.3142024937775529,7.0,7.0,0.0,B1 avg eff USD
+corrected-own_scope_labels,controls,0.3306734641470891,8.0,8.0,0.0,B1 avg eff USD
+corrected-targeted_rule,controls,0.3306734641470891,8.0,8.0,0.0,B1 avg eff USD
+corrected+mx_tr,controls,0.3306734641470891,8.0,8.0,0.0,B1 avg eff USD

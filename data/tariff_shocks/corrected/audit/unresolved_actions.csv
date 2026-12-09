@@ -1,0 +1,9 @@
+action_id,event_date,imposing,component,in_baseline,coding_note,source
+U180405,2018-04-05,US,additional $100bn,1,"No rate announced. FIG2 implies $17.0bn of tariff revenue, consistent with no standard rate (17%); left missing in the reconstructed series.",PIIE_TL;FIG2
+CN190823b,2019-08-23,CN,auto tariffs restored,1,PIIE: average tariff on US autos raised 12.6->42.6%; covered value not stated in the sources used.,PIIE_TL
+CN190911,2019-09-11,CN,16 products excluded,1,Pre-exclusion rates not stated; PIIE: less than $2bn. FIG2 implies about $0.10bn (e.g. 5% on $2bn).,PIIE_TL;FIG2
+U250201,2025-02-03,US,executive orders signed,0,Weekend event 1 of 3 in the 2025 sample.,PIIE_TL2
+U250210d,2025-02-10,US,derivatives expansion,1,Derivative coverage not measured.,PIIE_TL2
+U250312d,2025-03-12,US,derivatives,1,,PIIE_TL2
+CA250403,2025-04-03,CA,Canada auto countermeasures,1,Covered value not stated in the sources used.,PIIE_TL2
+CA250409,2025-04-09,CA,Canada auto countermeasures in force,1,,PIIE_TL2

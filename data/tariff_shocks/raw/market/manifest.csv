@@ -1,0 +1,9 @@
+name,url,file,sha256,checked_utc
+bis_neer_US,https://stats.bis.org/api/v1/data/WS_EER/D.N.B.US?startPeriod=2017-06-01&endPeriod=2021-06-30&format=csv,market/bis_neer_US.csv,ced1a6e704968f5e2b49860f42aff58d06a990eb11c949ad185dd9a7e751658c,2026-12-09
+bis_neer_CN,https://stats.bis.org/api/v1/data/WS_EER/D.N.B.CN?startPeriod=2017-06-01&endPeriod=2021-06-30&format=csv,market/bis_neer_CN.csv,b805b19e81e1601088563a6827a395dc93a4d1cbb0682410a9ba212f43eab282,2026-12-09
+bis_neer_XM,https://stats.bis.org/api/v1/data/WS_EER/D.N.B.XM?startPeriod=2017-06-01&endPeriod=2021-06-30&format=csv,market/bis_neer_XM.csv,0e68bed037e09f40302468877c6c9f0a8b613a1e6d65292af06045c2b9fcf1b9,2026-12-09
+fred_DEXCHUS,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS&cosd=2017-06-01&coed=2021-06-30,market/fred_DEXCHUS.csv,dc92ce07254a66ad780ecbb56a987bcc15c9a77979861a487fdc553aa95c9a0c,2026-12-09
+fred_DEXUSEU,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2017-06-01&coed=2021-06-30,market/fred_DEXUSEU.csv,8e9c09385f6ffc1c686e861cd745d7a90eeb1a1383f669160fc9ece930d6cded,2026-12-09
+fred_VIXCLS,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2017-06-01&coed=2021-06-30,market/fred_VIXCLS.csv,ded6972d87bb7d6f242693f2fe96213b41310f40861d4c1db7a460e004045dd1,2026-12-09
+fred_DGS10,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2017-06-01&coed=2021-06-30,market/fred_DGS10.csv,752f855aae215aed9af60d22be8319b03a3dbe75a5a6b3dc93ebcd08ab5f2898,2026-12-09
+ecb_EA_AAA_10Y,https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?startPeriod=2017-06-01&endPeriod=2021-06-30&format=csvdata,market/ecb_EA_AAA_10Y.csv,df05458a41784217d464423f7cfca7526219558dd5d785a83b1bd52e6834917f,2026-12-09

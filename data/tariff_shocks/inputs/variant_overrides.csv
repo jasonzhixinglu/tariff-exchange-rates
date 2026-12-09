@@ -1,0 +1,32 @@
+group,action_id,field,value,reason
+author_sequence_2025,U250409a,in_baseline,0,"The authors' +10.28pp on Apr 9 is positive, so it cannot net the reciprocal pause against the China increase; the pause is dropped to follow their sequence."
+author_sequence_2025,U250410a,in_baseline,0,As U250409a: the authors' Apr 10 value (+10.28pp) excludes the pause.
+author_sequence_2025,U250306a,coverage_share,1,"FIG2 (-4.85pp) implies a near-complete reversal of the Mar 3 Canada tariff, not only the USMCA-compliant share."
+author_sequence_2025,U250306b,coverage_share,1,"As U250306a, for Mexico."
+missed_us,U191213b,in_baseline,1,Phase One: the List 4A halving was announced on Dec 13 2019 together with the List 4B cancellation; omitting it understates the de-escalation.
+missed_us,U200214,in_baseline,1,Implementation of the List 4A halving (the authors' convention codes implementations as events).
+missed_us,U200214,exclusion_reason,,
+missed_foreign,CN190601,in_baseline,1,Saturday implementation of China's increase on $60bn; markets first trade it on Mon Jun 3 2019 (rolled forward).
+missed_foreign,CN190601,exclusion_reason,,
+missed_foreign,CA180701,in_baseline,1,Sunday implementation of Canada's steel/aluminium countermeasures (announced May 31 2018); rolled to Mon Jul 2 2018.
+missed_foreign,CA180701,exclusion_reason,,
+missed_us,U181201,in_baseline,1,G20 Buenos Aires truce (Sat Dec 1 2018): the scheduled List 3 increase to 25% is postponed; rolled to Mon Dec 3 2018.
+missed_us,U181201,exclusion_reason,,
+missed_us,U190224,in_baseline,1,Sunday Feb 24 2019: the List 3 increase is delayed indefinitely; rolled to Mon Feb 25 2019.
+missed_us,U190224,exclusion_reason,,
+missed_us,U190505,in_baseline,1,Sunday May 5 2019 tweet announcing the List 3 increase to 25%; rolled to Mon May 6 2019.
+missed_us,U190505,exclusion_reason,,
+missed_foreign,CA190517,in_baseline,1,"Canada removed its countermeasures on May 17 2019, the day the U.S. lifted Section 232 tariffs on Canada and Mexico; omitted from Table A.1."
+missed_foreign,CA190517,exclusion_reason,,
+missed_foreign,CA250201a,in_baseline,1,"Canada announced its first-wave retaliation on Sat Feb 1 2025; rolled to Mon Feb 3 2025, where it nets against the same-day pause."
+missed_foreign,CA250201a,exclusion_reason,,
+missed_foreign,CA250201b,in_baseline,1,"As CA250201a (second wave, C$125bn)."
+missed_foreign,CA250201b,exclusion_reason,,
+impl_2025,U250405,in_baseline,1,The 10% baseline reciprocal tariff took effect on Sat Apr 5 2025; rolled to Mon Apr 7 2025.
+impl_2025,U250405,exclusion_reason,,
+impl_2025,U250405,allocation,annex1:baseline,10% on every partner except Canada and Mexico (EO 14257 sec. 3).
+impl_2025,U250405,rate_prior_pct,0,
+impl_2025,U250405,rate_new_pct,10,
+impl_2025,U250405,rate_signed_pp,10,
+impl_2025,U250405,magnitude_status,approximate,Annex II and Section 232 goods not netted (as on Apr 2).
+impl_2025,U250405,us_scope,World,
