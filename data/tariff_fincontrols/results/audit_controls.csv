@@ -1,0 +1,6 @@
+control,definition_timing,enters,notes
+own lags,"Delta e_{j,t-k}, k=1..4 (noon-to-noon, H.10)","joint, aggregate (NEER lags), relative",pooled slopes; predetermined (end at noon t-1)
+VIX,level VIX_{t-1} (Cboe close 16:15 ET of day t-1),"joint, aggregate",absorbed by date FE in relative; predetermined
+US-EA 10y spread,"level (DGS10 - ECB AAA 10y)_{t-1}, end of day t-1","joint, aggregate",absorbed by date FE in relative; predetermined
+currency FE,a_j (one episode),"joint, relative",aggregate: constant
+date FE,mu_t,relative,"absorbs every common shock incl. tau_bar, s_bar"

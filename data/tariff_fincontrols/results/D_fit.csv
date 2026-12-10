@@ -1,0 +1,257 @@
+sample,series,r2,n
+D: in-sample (training days),CNY,0.04477686797915803,1663
+D: in-sample (training days),EUR,0.11407688483705902,1663
+D: in-sample (training days),CAD,0.18648919332109248,1663
+D: in-sample (training days),MXN,0.19772746037259614,1663
+D: in-sample (training days),JPY,0.23973652867478246,1663
+D: in-sample (training days),KRW,0.10515269814999473,1663
+D: in-sample (training days),TWD,0.06806184349334565,1663
+D: in-sample (training days),INR,0.07778175207028037,1663
+D: in-sample (training days),GBP,0.14164827709085714,1663
+D: in-sample (training days),CHF,0.05530977171732576,1663
+D: in-sample (training days),BRL,0.07802891663349709,1663
+D: in-sample (training days),AUD,0.1552790618608385,1663
+D: in-sample (training days),THB,0.06826417256503992,1663
+D: in-sample (training days),MYR,0.0988814779650985,1663
+D: in-sample (training days),NEER (avg),0.1778693415546464,1663
+D: in-sample (training days),relative (pooled),0.09982682492376815,1663
+D: event days 2018-20 (diagnostic only),CNY,0.04931909412628588,49
+D: event days 2018-20 (diagnostic only),EUR,-0.38643464919904735,49
+D: event days 2018-20 (diagnostic only),CAD,-0.02492706352285179,49
+D: event days 2018-20 (diagnostic only),MXN,0.06916158243525683,49
+D: event days 2018-20 (diagnostic only),JPY,0.2616535684289708,49
+D: event days 2018-20 (diagnostic only),KRW,0.03428283603686422,49
+D: event days 2018-20 (diagnostic only),TWD,0.04958614964623609,49
+D: event days 2018-20 (diagnostic only),INR,-0.051313098141525515,49
+D: event days 2018-20 (diagnostic only),GBP,-0.08671502477699145,49
+D: event days 2018-20 (diagnostic only),CHF,0.06752934487973483,49
+D: event days 2018-20 (diagnostic only),BRL,0.09470749947162282,49
+D: event days 2018-20 (diagnostic only),AUD,-0.06742616704009086,49
+D: event days 2018-20 (diagnostic only),THB,-0.046212551150960346,49
+D: event days 2018-20 (diagnostic only),MYR,-0.07534467591249028,49
+D: event days 2018-20 (diagnostic only),NEER (avg),-0.13531898761794703,49
+D: event days 2018-20 (diagnostic only),relative (pooled),0.10386379580247118,49
+D_pre: in-sample (training days),CNY,0.010226187459262182,980
+D_pre: in-sample (training days),EUR,0.1393972233330093,980
+D_pre: in-sample (training days),CAD,0.21194224788681082,980
+D_pre: in-sample (training days),MXN,0.12495531343062749,980
+D_pre: in-sample (training days),JPY,0.2833524649393162,980
+D_pre: in-sample (training days),KRW,0.08549806132223836,980
+D_pre: in-sample (training days),TWD,0.0918582403732977,980
+D_pre: in-sample (training days),INR,0.10643235668734319,980
+D_pre: in-sample (training days),GBP,0.12914971941687314,980
+D_pre: in-sample (training days),CHF,0.05395720509653934,980
+D_pre: in-sample (training days),BRL,0.07272491277849435,980
+D_pre: in-sample (training days),AUD,0.11834679656460134,980
+D_pre: in-sample (training days),THB,0.07893818533111274,980
+D_pre: in-sample (training days),MYR,0.10784040457798216,980
+D_pre: in-sample (training days),NEER (avg),0.12746432034000454,980
+D_pre: in-sample (training days),relative (pooled),0.11110202922882573,980
+"D_pre: out-of-sample, 2018-20 non-event days",CNY,0.03655052854668217,434
+"D_pre: out-of-sample, 2018-20 non-event days",EUR,-0.13848139575003682,434
+"D_pre: out-of-sample, 2018-20 non-event days",CAD,0.021854737273053537,434
+"D_pre: out-of-sample, 2018-20 non-event days",MXN,0.26598526808979317,434
+"D_pre: out-of-sample, 2018-20 non-event days",JPY,-0.39154179945108303,434
+"D_pre: out-of-sample, 2018-20 non-event days",KRW,0.11077809514540027,434
+"D_pre: out-of-sample, 2018-20 non-event days",TWD,-0.4276423495714543,434
+"D_pre: out-of-sample, 2018-20 non-event days",INR,-0.09642259849002821,434
+"D_pre: out-of-sample, 2018-20 non-event days",GBP,0.11582106564854833,434
+"D_pre: out-of-sample, 2018-20 non-event days",CHF,-0.17398782531300694,434
+"D_pre: out-of-sample, 2018-20 non-event days",BRL,0.10064366388704027,434
+"D_pre: out-of-sample, 2018-20 non-event days",AUD,0.11951369583663474,434
+"D_pre: out-of-sample, 2018-20 non-event days",THB,0.008259562299336998,434
+"D_pre: out-of-sample, 2018-20 non-event days",MYR,-0.08643337150610542,434
+"D_pre: out-of-sample, 2018-20 non-event days",NEER (avg),0.2945458148670771,434
+"D_pre: out-of-sample, 2018-20 non-event days",relative (pooled),-0.028530122652282053,434
+D_x0: in-sample (training days),CNY,0.03906778961017576,1928
+D_x0: in-sample (training days),EUR,0.10566450084252832,1928
+D_x0: in-sample (training days),CAD,0.1920701079945376,1928
+D_x0: in-sample (training days),MXN,0.18397802397921692,1928
+D_x0: in-sample (training days),JPY,0.23625590726809353,1928
+D_x0: in-sample (training days),KRW,0.1014646609103762,1928
+D_x0: in-sample (training days),TWD,0.06614773613305647,1928
+D_x0: in-sample (training days),INR,0.07130447789501682,1928
+D_x0: in-sample (training days),GBP,0.14258461664579247,1928
+D_x0: in-sample (training days),CHF,0.055351607738755915,1928
+D_x0: in-sample (training days),BRL,0.07494868189510595,1928
+D_x0: in-sample (training days),AUD,0.15545973298540494,1928
+D_x0: in-sample (training days),THB,0.06622560932179777,1928
+D_x0: in-sample (training days),MYR,0.09265450782603524,1928
+D_x0: in-sample (training days),NEER (avg),0.1701139691410236,1928
+D_x0: in-sample (training days),relative (pooled),0.09820664536960266,1928
+D_x2: in-sample (training days),CNY,0.04031991348454533,1822
+D_x2: in-sample (training days),EUR,0.10943228226373258,1822
+D_x2: in-sample (training days),CAD,0.1927849935194632,1822
+D_x2: in-sample (training days),MXN,0.1852059750495305,1822
+D_x2: in-sample (training days),JPY,0.2395702251523163,1822
+D_x2: in-sample (training days),KRW,0.10456673381719717,1822
+D_x2: in-sample (training days),TWD,0.06805143958562498,1822
+D_x2: in-sample (training days),INR,0.073064325477601,1822
+D_x2: in-sample (training days),GBP,0.1422259363172549,1822
+D_x2: in-sample (training days),CHF,0.05592188385277008,1822
+D_x2: in-sample (training days),BRL,0.07442606052551237,1822
+D_x2: in-sample (training days),AUD,0.15648087216034667,1822
+D_x2: in-sample (training days),THB,0.06803356736319899,1822
+D_x2: in-sample (training days),MYR,0.09501919210136511,1822
+D_x2: in-sample (training days),NEER (avg),0.17439857362508981,1822
+D_x2: in-sample (training days),relative (pooled),0.0972091713918719,1822
+D_ex2020: in-sample (training days),CNY,0.027997011424457097,1577
+D_ex2020: in-sample (training days),EUR,0.10844444301013778,1577
+D_ex2020: in-sample (training days),CAD,0.1746935756153808,1577
+D_ex2020: in-sample (training days),MXN,0.1124720077611111,1577
+D_ex2020: in-sample (training days),JPY,0.24242730990836958,1577
+D_ex2020: in-sample (training days),KRW,0.08170882254518363,1577
+D_ex2020: in-sample (training days),TWD,0.06574522154719842,1577
+D_ex2020: in-sample (training days),INR,0.08797548990937842,1577
+D_ex2020: in-sample (training days),GBP,0.11380107637445203,1577
+D_ex2020: in-sample (training days),CHF,0.04423151838584305,1577
+D_ex2020: in-sample (training days),BRL,0.05519103551407356,1577
+D_ex2020: in-sample (training days),AUD,0.11809304341799298,1577
+D_ex2020: in-sample (training days),THB,0.0650844424183542,1577
+D_ex2020: in-sample (training days),MYR,0.0819227711128162,1577
+D_ex2020: in-sample (training days),NEER (avg),0.12299728329772741,1577
+D_ex2020: in-sample (training days),relative (pooled),0.08552356232491498,1577
+D_lag0: in-sample (training days),CNY,0.024694436531009445,1663
+D_lag0: in-sample (training days),EUR,0.08153936513835203,1663
+D_lag0: in-sample (training days),CAD,0.12484561621351487,1663
+D_lag0: in-sample (training days),MXN,0.14729766431484637,1663
+D_lag0: in-sample (training days),JPY,0.20688676051163613,1663
+D_lag0: in-sample (training days),KRW,0.05223165339681468,1663
+D_lag0: in-sample (training days),TWD,0.0456182352428548,1663
+D_lag0: in-sample (training days),INR,0.04974609752107684,1663
+D_lag0: in-sample (training days),GBP,0.10255503356154216,1663
+D_lag0: in-sample (training days),CHF,0.034974609596638784,1663
+D_lag0: in-sample (training days),BRL,0.06224665937430085,1663
+D_lag0: in-sample (training days),AUD,0.09985495111579767,1663
+D_lag0: in-sample (training days),THB,0.039351311443682424,1663
+D_lag0: in-sample (training days),MYR,0.019471016336573443,1663
+D_lag0: in-sample (training days),NEER (avg),0.09445148381529278,1663
+D_lag0: in-sample (training days),relative (pooled),0.08576925889830678,1663
+"D: leave-one-year-out, test 2014",CNY,-0.09819999517355305,229
+"D: leave-one-year-out, test 2014",EUR,0.1529731709580333,229
+"D: leave-one-year-out, test 2014",CAD,0.08605742133650451,229
+"D: leave-one-year-out, test 2014",MXN,-0.009343961465009487,229
+"D: leave-one-year-out, test 2014",JPY,0.28245743165327053,229
+"D: leave-one-year-out, test 2014",KRW,-0.02062172008662455,229
+"D: leave-one-year-out, test 2014",TWD,0.0013863362793821166,229
+"D: leave-one-year-out, test 2014",INR,0.03946560324438719,229
+"D: leave-one-year-out, test 2014",GBP,-0.013428067422627255,229
+"D: leave-one-year-out, test 2014",CHF,0.13841555929494687,229
+"D: leave-one-year-out, test 2014",BRL,0.027383431931217617,229
+"D: leave-one-year-out, test 2014",AUD,0.008981255194552173,229
+"D: leave-one-year-out, test 2014",THB,0.07104453166177294,229
+"D: leave-one-year-out, test 2014",MYR,0.0751156876439909,229
+"D: leave-one-year-out, test 2014",NEER (avg),0.02717345719789488,229
+"D: leave-one-year-out, test 2014",relative (pooled),0.07556807987150105,229
+"D: leave-one-year-out, test 2015",CNY,-0.11752353129475557,251
+"D: leave-one-year-out, test 2015",EUR,0.06126920489581378,251
+"D: leave-one-year-out, test 2015",CAD,0.14909426636444123,251
+"D: leave-one-year-out, test 2015",MXN,0.11069919411527107,251
+"D: leave-one-year-out, test 2015",JPY,0.07977865623389424,251
+"D: leave-one-year-out, test 2015",KRW,0.061431419006730326,251
+"D: leave-one-year-out, test 2015",TWD,0.052694735437991636,251
+"D: leave-one-year-out, test 2015",INR,0.09438055623211106,251
+"D: leave-one-year-out, test 2015",GBP,-0.015116452981079442,251
+"D: leave-one-year-out, test 2015",CHF,-0.017950924189806372,251
+"D: leave-one-year-out, test 2015",BRL,0.06260514304232445,251
+"D: leave-one-year-out, test 2015",AUD,0.02614437371812861,251
+"D: leave-one-year-out, test 2015",THB,-0.01842195430855842,251
+"D: leave-one-year-out, test 2015",MYR,0.07239294573643917,251
+"D: leave-one-year-out, test 2015",NEER (avg),0.02180147969073598,251
+"D: leave-one-year-out, test 2015",relative (pooled),0.05785004740513855,251
+"D: leave-one-year-out, test 2016",CNY,0.05438771049797464,251
+"D: leave-one-year-out, test 2016",EUR,0.1139481160653113,251
+"D: leave-one-year-out, test 2016",CAD,0.17930413395671307,251
+"D: leave-one-year-out, test 2016",MXN,0.14973315518670305,251
+"D: leave-one-year-out, test 2016",JPY,0.22219916659046157,251
+"D: leave-one-year-out, test 2016",KRW,0.12152481173821161,251
+"D: leave-one-year-out, test 2016",TWD,0.09315937729537072,251
+"D: leave-one-year-out, test 2016",INR,0.12614920198972468,251
+"D: leave-one-year-out, test 2016",GBP,0.11028358345248979,251
+"D: leave-one-year-out, test 2016",CHF,0.09056598886497702,251
+"D: leave-one-year-out, test 2016",BRL,0.08961771438803956,251
+"D: leave-one-year-out, test 2016",AUD,0.16674211077034784,251
+"D: leave-one-year-out, test 2016",THB,0.12646489499804026,251
+"D: leave-one-year-out, test 2016",MYR,0.09793765342298766,251
+"D: leave-one-year-out, test 2016",NEER (avg),0.1688837815964933,251
+"D: leave-one-year-out, test 2016",relative (pooled),0.10853193301880282,251
+"D: leave-one-year-out, test 2017",CNY,-0.005883195146093145,249
+"D: leave-one-year-out, test 2017",EUR,0.10104953512253378,249
+"D: leave-one-year-out, test 2017",CAD,0.2729270826068152,249
+"D: leave-one-year-out, test 2017",MXN,-0.004237061374579021,249
+"D: leave-one-year-out, test 2017",JPY,0.28679162619437626,249
+"D: leave-one-year-out, test 2017",KRW,-0.006360574241443873,249
+"D: leave-one-year-out, test 2017",TWD,-0.009075653247711868,249
+"D: leave-one-year-out, test 2017",INR,-0.016271633107350247,249
+"D: leave-one-year-out, test 2017",GBP,0.13893608218820974,249
+"D: leave-one-year-out, test 2017",CHF,0.07763320704788834,249
+"D: leave-one-year-out, test 2017",BRL,-0.0010853152448799808,249
+"D: leave-one-year-out, test 2017",AUD,0.04987631004539328,249
+"D: leave-one-year-out, test 2017",THB,0.06468869134045918,249
+"D: leave-one-year-out, test 2017",MYR,-0.08196090511875664,249
+"D: leave-one-year-out, test 2017",NEER (avg),0.06875222391881064,249
+"D: leave-one-year-out, test 2017",relative (pooled),0.06943475860208581,249
+"D: leave-one-year-out, test 2018",CNY,0.05221192303779876,78
+"D: leave-one-year-out, test 2018",EUR,0.07200368502014887,78
+"D: leave-one-year-out, test 2018",CAD,0.006911612263195477,78
+"D: leave-one-year-out, test 2018",MXN,-0.046086484733713684,78
+"D: leave-one-year-out, test 2018",JPY,-0.12859351090152193,78
+"D: leave-one-year-out, test 2018",KRW,0.11635799219778364,78
+"D: leave-one-year-out, test 2018",TWD,0.13415711465276559,78
+"D: leave-one-year-out, test 2018",INR,-0.01904497146354789,78
+"D: leave-one-year-out, test 2018",GBP,0.09581614238943092,78
+"D: leave-one-year-out, test 2018",CHF,0.07789100018787498,78
+"D: leave-one-year-out, test 2018",BRL,-0.09222224154247738,78
+"D: leave-one-year-out, test 2018",AUD,0.08841664951525863,78
+"D: leave-one-year-out, test 2018",THB,0.08849224111895437,78
+"D: leave-one-year-out, test 2018",MYR,0.1341335768973848,78
+"D: leave-one-year-out, test 2018",NEER (avg),0.11178113763598052,78
+"D: leave-one-year-out, test 2018",relative (pooled),-0.05345842159680014,78
+"D: leave-one-year-out, test 2019",CNY,-0.007088904951957575,141
+"D: leave-one-year-out, test 2019",EUR,-0.027876756990842244,141
+"D: leave-one-year-out, test 2019",CAD,0.194270015227183,141
+"D: leave-one-year-out, test 2019",MXN,-0.085113833188732,141
+"D: leave-one-year-out, test 2019",JPY,0.3592337129515153,141
+"D: leave-one-year-out, test 2019",KRW,0.06543484582135062,141
+"D: leave-one-year-out, test 2019",TWD,-0.050125630348152095,141
+"D: leave-one-year-out, test 2019",INR,0.04949416714724464,141
+"D: leave-one-year-out, test 2019",GBP,0.15225084971171265,141
+"D: leave-one-year-out, test 2019",CHF,0.0928063149658852,141
+"D: leave-one-year-out, test 2019",BRL,0.0020319856850944396,141
+"D: leave-one-year-out, test 2019",AUD,0.25959994194130587,141
+"D: leave-one-year-out, test 2019",THB,0.06438439630858872,141
+"D: leave-one-year-out, test 2019",MYR,-0.15732068406394273,141
+"D: leave-one-year-out, test 2019",NEER (avg),0.11043379777976947,141
+"D: leave-one-year-out, test 2019",relative (pooled),0.053523038811649326,141
+"D: leave-one-year-out, test 2020",CNY,0.08222033522672856,215
+"D: leave-one-year-out, test 2020",EUR,0.0569526288985962,215
+"D: leave-one-year-out, test 2020",CAD,0.2179625647116068,215
+"D: leave-one-year-out, test 2020",MXN,0.31383805381039886,215
+"D: leave-one-year-out, test 2020",JPY,0.011831837315500193,215
+"D: leave-one-year-out, test 2020",KRW,0.16342403450137943,215
+"D: leave-one-year-out, test 2020",TWD,-0.17891363813922023,215
+"D: leave-one-year-out, test 2020",INR,-0.05656685593645183,215
+"D: leave-one-year-out, test 2020",GBP,0.2247721299314317,215
+"D: leave-one-year-out, test 2020",CHF,0.07493319806361498,215
+"D: leave-one-year-out, test 2020",BRL,0.15799313561857153,215
+"D: leave-one-year-out, test 2020",AUD,0.20353319288535654,215
+"D: leave-one-year-out, test 2020",THB,-0.004510038417545381,215
+"D: leave-one-year-out, test 2020",MYR,0.20300408841883544,215
+"D: leave-one-year-out, test 2020",NEER (avg),0.3664551691125022,215
+"D: leave-one-year-out, test 2020",relative (pooled),0.0950401004089435,215
+"D: leave-one-year-out, test 2021",CNY,0.029075180816991564,249
+"D: leave-one-year-out, test 2021",EUR,0.01676263348042939,249
+"D: leave-one-year-out, test 2021",CAD,0.02492999228337589,249
+"D: leave-one-year-out, test 2021",MXN,0.12820220837873586,249
+"D: leave-one-year-out, test 2021",JPY,0.22732266930454237,249
+"D: leave-one-year-out, test 2021",KRW,0.06094687169578805,249
+"D: leave-one-year-out, test 2021",TWD,-0.015379885545424132,249
+"D: leave-one-year-out, test 2021",INR,0.07328422497716436,249
+"D: leave-one-year-out, test 2021",GBP,-0.02779553249903821,249
+"D: leave-one-year-out, test 2021",CHF,0.04208106242848575,249
+"D: leave-one-year-out, test 2021",BRL,0.01079866803444085,249
+"D: leave-one-year-out, test 2021",AUD,0.04831000084609749,249
+"D: leave-one-year-out, test 2021",THB,0.04366492801574273,249
+"D: leave-one-year-out, test 2021",MYR,-0.13234249635149342,249
+"D: leave-one-year-out, test 2021",NEER (avg),0.10712996432221489,249
+"D: leave-one-year-out, test 2021",relative (pooled),0.013080497636455246,249

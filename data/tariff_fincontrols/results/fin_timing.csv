@@ -1,0 +1,12 @@
+series,source,observation_time,offset_vs_noon_ET_hours
+FX (all),"FRB H.10 noon buying rates, New York",12:00 ET,0.0
+U.S. 2y/10y,"FRED DGS2/DGS10 (Treasury par curve, bid quotes near 15:30 ET)",~15:30 ET,3.5
+VIX,"FRED VIXCLS, Cboe close",16:15 ET,4.25
+S&P 500,Yahoo ^GSPC close (= FRED SP500 on overlap),16:00 ET,4.0
+EUR 2y/10y,"ECB AAA euro-area spot curve, end of day",~17:00-18:00 CET = 11:00-12:00 ET,-0.5
+GBP 2y/10y,"Bank of England nominal spot curve (GLC), close of business",~16:15 London = 11:15 ET,-0.75
+CAD 2y/10y,"Bank of Canada benchmark bond yields, end of day",late afternoon ET (source does not state the cut-off),4.0
+JPY 2y/10y,"MoF JGB constant-maturity yields, Tokyo close",~15:00 JST = 01:00-02:00 ET,-10.5
+CHF 2y/10y,"SNB spot rates of Confederation bonds, end of day",~17:30 CET = 11:30 ET,-0.5
+AUD 2y/10y,"RBA table F2, RBA assessment of closing yields",~16:30 Sydney = 01:30-02:30 ET,-10.0
+CNY 2y/10y,"ChinaBond government curve, end of day (2y via eastmoney)",~17:00 Beijing = 04:00-05:00 ET,-7.5
