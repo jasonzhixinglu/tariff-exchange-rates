@@ -1,0 +1,6 @@
+gamma_cat,n_events
+undefined,0
+zero,20
+partial (<0.9),6
+matching (0.9-1.1),2
+more than matching (>1.1),8

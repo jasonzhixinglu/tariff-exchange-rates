@@ -1,0 +1,10 @@
+diagnostic,value
+"R2(g taubar | taubar), U.S. event days",-0.18670139951509568
+share of var(g taubar) not explained by taubar (no constant),0.9036878419048442
+"R2(g tau~ | tau~), pooled",0.18012500620515348
+share of var(g tau~) not explained by tau~ (no constant),0.8198749937948465
+"corr(gamma, taubar) across events",-0.06392960619040229
+"corr(gamma, |taubar|) across events",-0.32872867127822375
+"spearman(gamma, |taubar|)",-0.4659995001548513
+share of sum (g taubar)^2 from top 3 events,0.6206630949650404
+share of sum (g taubar)^2 from gamma > 3 events,0.5850817206645098
