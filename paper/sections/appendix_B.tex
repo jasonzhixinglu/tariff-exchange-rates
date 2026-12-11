@@ -135,36 +135,36 @@ All $N$ countries are symmetric, so \cref{prop:decomposition} applies to tariffs
 
 \paragraph{$A$'s tariffs.} By \cref{prop:decomposition}, $d\nu_k=\lambda_{\mathrm{avg}}(0)\bar t+\lambda_{\mathrm{rel}}(0)\widetilde t_k$.
 
-\paragraph{One retaliatory tariff.} Partner $j$ raises its tariff on $A$ by $s_j$. From $j$'s perspective this is a unilateral tariff on one of its $K$ partners, with average protection $s_j/K$ and relative treatment $s_j(K-1)/K$ for $A$ and $-s_j/K$ for every other partner $k\neq j$. Applying \cref{prop:decomposition} to $j$,
+\paragraph{One retaliatory tariff.} Partner $j$ raises its tariff on $A$ by $s_j$. From $j$'s perspective this is a unilateral tariff on one of its $n$ partners, with average protection $s_j/n$ and relative treatment $s_j(n-1)/n$ for $A$ and $-s_j/n$ for every other partner $k\neq j$. Applying \cref{prop:decomposition} to $j$,
 \begin{equation*}
-d\log e_{jA}=\lambda_{\mathrm{avg}}(0)\frac{s_j}{K}+\lambda_{\mathrm{rel}}(0)\frac{K-1}{K}s_j,\qquad
-d\log e_{jk}=\big[\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)\big]\frac{s_j}{K},\quad k\neq A,j.
+d\log e_{jA}=\lambda_{\mathrm{avg}}(0)\frac{s_j}{n}+\lambda_{\mathrm{rel}}(0)\frac{n-1}{n}s_j,\qquad
+d\log e_{jk}=\big[\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)\big]\frac{s_j}{n},\quad k\neq A,j.
 \end{equation*}
 By the cross-rate identity, $\nu_k=\log e_{Ak}=\log e_{jk}-\log e_{jA}$ and $\nu_j=-\log e_{jA}$. Hence
 \begin{equation*}
 d\nu_k=-\lambda_{\mathrm{rel}}(0)\,s_j\quad(k\neq j),\qquad
-d\nu_j=-\lambda_{\mathrm{rel}}(0)\,s_j-\frac{\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)}{K}\,s_j=-\lambda_{\mathrm{rel}}(0)\,s_j-D\,s_j.
+d\nu_j=-\lambda_{\mathrm{rel}}(0)\,s_j-\frac{\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)}{n}\,s_j=-\lambda_{\mathrm{rel}}(0)\,s_j-D\,s_j.
 \end{equation*}
 
-\paragraph{Exchange-rate responses.} Summing over $j\in\mathcal R$ and adding $A$'s tariffs gives \cref{eq:retal-response}. Averaging over the $K$ partners, with $\sum_k\widetilde t_k=0$ and $\sum_k\gamma_kt_k=K\bar s$, gives $d\nu^E_A=\lambda_{\mathrm{avg}}(0)\bar t-K\lambda_{\mathrm{rel}}(0)\bar s-D\bar s=\lambda_{\mathrm{avg}}(0)\bar t-\kappa\bar s$. Subtracting it from \cref{eq:retal-response} gives the deviations in \cref{eq:retal-neer}: the common term $-\lambda_{\mathrm{rel}}(0)\sum_{k\in\mathcal R}t_k$ cancels.
+\paragraph{Exchange-rate responses.} Summing over $j\in\mathcal R$ and adding $A$'s tariffs gives \cref{eq:retal-response}. Averaging over the $n$ partners, with $\sum_k\widetilde t_k=0$ and $\sum_k\gamma_kt_k=n\bar s$, gives $d\nu^E_A=\lambda_{\mathrm{avg}}(0)\bar t-n\lambda_{\mathrm{rel}}(0)\bar s-D\bar s=\lambda_{\mathrm{avg}}(0)\bar t-\psi\bar s$. Subtracting it from \cref{eq:retal-response} gives the deviations in \cref{eq:retal-neer}: the common term $-\lambda_{\mathrm{rel}}(0)\sum_{k\in\mathcal R}t_k$ cancels.
 
-\paragraph{Part (i).} Divide $d\nu^E_A$ by $\bar t=K^{-1}\sum_kt_k$. Write $r\equiv\sum_{k\in\mathcal R}t_k/\sum_kt_k$, so that $\lambda^{\mathrm{eff}}_{\mathrm{avg}}=\lambda_{\mathrm{avg}}(0)[1-(\kappa/\lambda_{\mathrm{avg}}(0))r]$. If $\kappa/\lambda_{\mathrm{avg}}(0)>0$ and $r>0$, the bracket is below one; it is negative if and only if $r>\lambda_{\mathrm{avg}}(0)/\kappa$. Under uniform tariffs, $r=|\mathcal R|/K$.
+\paragraph{Part (i).} Divide $d\nu^E_A$ by $\bar t=n^{-1}\sum_kt_k$. Write $r\equiv\sum_{k\in\mathcal R}t_k/\sum_kt_k$, so that $\lambda^{\mathrm{eff}}_{\mathrm{avg}}=\lambda_{\mathrm{avg}}(0)[1-(\psi/\lambda_{\mathrm{avg}}(0))r]$. If $\psi/\lambda_{\mathrm{avg}}(0)>0$ and $r>0$, the bracket is below one; it is negative if and only if $r>\lambda_{\mathrm{avg}}(0)/\psi$. Under uniform tariffs, $r=|\mathcal R|/n$.
 
 \paragraph{Part (ii).} Project the deviations on $\widetilde t$. Because $\sum_j\widetilde t_j=0$, the constant $\bar s$ drops out, and
 \begin{equation*}
 \lambda^{\mathrm{eff}}_{\mathrm{rel}}=\lambda_{\mathrm{rel}}(0)-D\,\frac{\sum_j\widetilde t_j\gamma_jt_j}{\sum_j\widetilde t_j^{\,2}}.
 \end{equation*}
-Retaliator $k$ contributes $-D\,t_k\widetilde t_k/\sum_j\widetilde t_j^{\,2}$. If $D/\lambda_{\mathrm{rel}}(0)>0$, this moves $\lambda^{\mathrm{eff}}_{\mathrm{rel}}$ toward zero when $t_k\widetilde t_k>0$, in particular when $t_k>\bar t$ and $t_k>0$, and away from zero when $t_k\widetilde t_k<0$, in particular when $0<t_k<\bar t$. If the two unilateral coefficients share a sign, $D=[\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)]/K$ has the sign of $\lambda_{\mathrm{rel}}(0)$ if and only if $|\lambda_{\mathrm{avg}}(0)|>|\lambda_{\mathrm{rel}}(0)|$.
+Retaliator $k$ contributes $-D\,t_k\widetilde t_k/\sum_j\widetilde t_j^{\,2}$. If $D/\lambda_{\mathrm{rel}}(0)>0$, this moves $\lambda^{\mathrm{eff}}_{\mathrm{rel}}$ toward zero when $t_k\widetilde t_k>0$, in particular when $t_k>\bar t$ and $t_k>0$, and away from zero when $t_k\widetilde t_k<0$, in particular when $0<t_k<\bar t$. If the two unilateral coefficients share a sign, $D=[\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)]/n$ has the sign of $\lambda_{\mathrm{rel}}(0)$ if and only if $|\lambda_{\mathrm{avg}}(0)|>|\lambda_{\mathrm{rel}}(0)|$.
 
-\paragraph{Uniform tariffs.} With $t_k=t$, $\widetilde t=0$ and $\bar s=t|\mathcal R|/K$, so \cref{eq:retal-neer} gives $d\nu_j-d\nu^E_A=-Dt(\gamma_j-|\mathcal R|/K)$.
+\paragraph{Uniform tariffs.} With $t_k=t$, $\widetilde t=0$ and $\bar s=t|\mathcal R|/n$, so \cref{eq:retal-neer} gives $d\nu_j-d\nu^E_A=-Dt(\gamma_j-|\mathcal R|/n)$.
 
-\paragraph{Part (iii).} With $\gamma_j=1$ for all $j$, $\sum_{k}t_k=K\bar t$ and $\gamma_jt_j=\bar t+\widetilde t_j$, so \cref{eq:retal-response} becomes $d\nu_j=[\lambda_{\mathrm{avg}}(0)-K\lambda_{\mathrm{rel}}(0)-D]\bar t+[\lambda_{\mathrm{rel}}(0)-D]\widetilde t_j$. Finally,
+\paragraph{Part (iii).} With $\gamma_j=1$ for all $j$, $\sum_{k}t_k=n\bar t$ and $\gamma_jt_j=\bar t+\widetilde t_j$, so \cref{eq:retal-response} becomes $d\nu_j=[\lambda_{\mathrm{avg}}(0)-n\lambda_{\mathrm{rel}}(0)-D]\bar t+[\lambda_{\mathrm{rel}}(0)-D]\widetilde t_j$. Finally,
 \begin{equation*}
-\lambda_{\mathrm{avg}}(1)+(K-1)\lambda_{\mathrm{rel}}(1)=\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)-KD=0,
+\lambda_{\mathrm{avg}}(1)+(n-1)\lambda_{\mathrm{rel}}(1)=\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)-KD=0,
 \end{equation*}
-and $K-1=N-2$.
+and $n-1=N-2$.
 
-\paragraph{Nested-CES coefficients.} Substituting \cref{eq:lambdas} into \cref{eq:Dkappa} gives $D=(\rho-N\rho_D)/[N(N-1)M_N]$ and $\kappa=-[(N-1)^2-1]\rho/[N(N-1)M_N]-N\rho_D/[N(N-1)M_N]=-[(N-2)\rho+\rho_D]/[(N-1)M_N]$, using $(N-1)^2-1=N(N-2)$. Under MML, $M_N>0$, so $\kappa<0$ and $\lambda_{\mathrm{avg}}(0)<0$, and $\lambda_{\mathrm{avg}}(0)/\kappa=(N-1)\rho_D/[\rho_D+(N-2)\rho]$. With a single target $B$ and $\gamma_B\in\{0,1\}$, \cref{eq:retal-response} reproduces the bilateral responses $d\nu_B=(1-\gamma_B)[\lambda_{\mathrm{avg}}(0)+(N-2)\lambda_{\mathrm{rel}}(0)]/(N-1)$ and $d\nu_c=[\lambda_{\mathrm{avg}}(0)-(1+(N-1)\gamma_B)\lambda_{\mathrm{rel}}(0)]/(N-1)$ against a bystander $c$.
+\paragraph{Nested-CES coefficients.} Substituting \cref{eq:lambdas} into \cref{eq:Dkappa} gives $D=(\rho-N\rho_D)/[N(N-1)M_N]$ and $\psi=-[(N-1)^2-1]\rho/[N(N-1)M_N]-N\rho_D/[N(N-1)M_N]=-[(N-2)\rho+\rho_D]/[(N-1)M_N]$, using $(N-1)^2-1=N(N-2)$. Under MML, $M_N>0$, so $\psi<0$ and $\lambda_{\mathrm{avg}}(0)<0$, and $\lambda_{\mathrm{avg}}(0)/\psi=(N-1)\rho_D/[\rho_D+(N-2)\rho]$. With a single target $B$ and $\gamma_B\in\{0,1\}$, \cref{eq:retal-response} reproduces the bilateral responses $d\nu_B=(1-\gamma_B)[\lambda_{\mathrm{avg}}(0)+(N-2)\lambda_{\mathrm{rel}}(0)]/(N-1)$ and $d\nu_c=[\lambda_{\mathrm{avg}}(0)-(1+(N-1)\gamma_B)\lambda_{\mathrm{rel}}(0)]/(N-1)$ against a bystander $c$.
 
 \subsection{Verification}
 

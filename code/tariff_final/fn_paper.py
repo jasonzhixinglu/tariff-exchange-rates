@@ -64,7 +64,7 @@ def pct(x):
 
 
 def check():
-    tex = " ".join(open(os.path.join(PAPER, "sections", n), encoding="utf-8").read() for n in ("tradewars.tex", "appendix_C.tex", "intro.tex", "abstract.tex"))
+    tex = " ".join(open(os.path.join(PAPER, "sections", n), encoding="utf-8").read() for n in ("tradewars.tex", "appendix_C.tex", "intro.tex", "abstract.tex", "../online_appendix.tex"))
     tex = re.sub(r"\s+", " ", tex)
     P = rd("predictions").set_index(["event", "scenario", "outcome"])
     rc = rd("reference_coefficients").set_index("ref")
@@ -81,17 +81,20 @@ def check():
     obs = ["%+.2f" % P.loc[(k, "none", "eff"), "observed"] for k, _ in EV]
     want += ["$%s$, $%s$ and $%s$ percent, compared with observed movements of $%s$, $%s$ and $%s$ percent" % tuple(x.lstrip("+") if i not in (2, 5) else x for i, x in enumerate(sel + obs))]
     f = lambda c: tuple(round(100 * fit.loc[k, c]) for k in ("selective", "broad"))  # noqa: E731
-    want += ["account for %d and %d percent of the squared movements in the effective dollar, %d and %d percent of the squared deviations"
-             " of bloc rates from the effective dollar, and %d and %d percent of the squared movements in all nine bloc-level bilateral rates"
-             % (f("aggregate") + f("cross") + f("bilateral"))]
+    want += ["account for %d and %d percent of the squared movements in the effective dollar, but for %d and %d percent of the squared"
+             " deviations of bloc rates from the effective dollar" % (f("aggregate") + f("cross")),
+             "all nine bloc-level bilateral rates, from %d to %d percent" % f("bilateral")[::-1]]
+    assert fit.loc["selective", "cross"] < fit.loc["broad", "cross"]  # "entirely through the effective dollar"
     assert fit.loc["none", "aggregate"] < 0 and fit.loc["none", "bilateral"] < 0
     want += ["$%+.1f$ and $%.1f$ percentage points on April~2 and April~9" % (tb.loc["apr2", "E"], tb.loc["apr9", "E"])]
     want += ["appreciates by %.2f percent" % P.loc[("apr2", "none", "eff"), "observed_unadjusted"]] if "observed_unadjusted" in P else []
     l = lambda s, h: paths.loc[(s, h), "est"]  # noqa: E731
     want += ["appreciates the effective dollar by %.2f percent" % co.loc[("base", "1-5", "lam_avg(0)"), "est"],
              "more heavily tariffed blocs by %.2f percent" % co.loc[("base", "1-5", "lam_rel(0)"), "est"],
-             "average protection, to %.2f percent over days 1--5" % co.loc[("base", "1-5", "lam_avg(1)"), "est"],
-             "also attenuated, to %.2f percent over days 1--5" % co.loc[("base", "1-5", "lam_rel(1)"), "est"]]
+             "to %.2f percent for average protection and %.2f percent for relative treatment" % (
+                 co.loc[("base", "1-5", "lam_avg(1)"), "est"], co.loc[("base", "1-5", "lam_rel(1)"), "est"])]
+    fall = [1 - co.loc[("base", "1-5", s + "(1)"), "est"] / co.loc[("base", "1-5", s + "(0)"), "est"] for s in ("lam_avg", "lam_rel")]
+    assert abs(fall[0] - fall[1]) < 0.1, fall  # "fall by broadly similar proportions over days 1--5"
     assert 0.19 <= max(l("lam_rel(0)", h) for h in (8, 9, 10)) <= 0.22
     assert all(l("lam_rel(1)", h) > 0 for h in C_SHOW if h >= 1) and any(l("lam_avg(1)", h) < 0 for h in C_SHOW)
     assert all(co.loc[("base", r, s), "p"] > 0.10 for r in ("day 1", "1-5") for s in ("del_avg", "del_rel"))
