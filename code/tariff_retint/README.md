@@ -10,7 +10,7 @@ The analysis reuses the code of the earlier analyses (`tariff_panel`, `tariff_fo
 cd code/tariff_retint
 set PYTHONIOENCODING=utf-8
 python ri_build.py          # everything, about 15 minutes on 32 cores
-python ri_build.py report   # re-render the report only
+python ri_build.py report   # re-render both reports only
 ```
 
 Rendering uses pandoc and headless Chrome, exactly as in the earlier reports.
@@ -25,6 +25,8 @@ Rendering uses pandoc and headless Chrome, exactly as in the earlier reports.
 | 4 | `ri_results.py` | Paths, horizon-range averages, tests 4.1–4.3, sup-t, implied single-partner responses, fit comparison, diagnostics, influence and robustness, all in `results/*.csv`. |
 | 5 | `ri_figures.py` | `figures/fig1..fig8*.png` |
 | 6 | `ri_report.py` + `ri_report_template.md` | The report (md and pdf). |
+| 7 | `ri_2025.py` | 2025 addendum (episodes never pooled). Builds 2025 γ (`ri_gamma.build` with the 2025 sample; conventions narr and news) and daily LPs on the panel's 2025 window (h = 0..20, jackknife G = 15). It also builds γ for the intraday units, hand-matched in `data/tariff_retint/inputs/y25_unit_matching.csv`, and runs unit regressions in the 3h, 24h and H.10 windows (G = 31). Finally it applies the 2018–20 coefficients out of sample and computes what Liberation Day would need. Outputs: `results/y25_*.csv` and `intermediate/{gamma,smatched,rep}_y25_*.csv`. Runs in about 25 seconds. |
+| 8 | `ri_2025_figures.py`, `ri_2025_report.py` + `ri_2025_template.md` | `figures/y25_fig1..4*.png`; `tariff_shock_RETALIATION_INTENSITY_2025.{md,pdf}`. |
 
 ## Conventions
 

@@ -44,10 +44,10 @@ def database(mx=False):
     return _CACHE[key]
 
 
-def foreign_by_ccy(P):
-    """Foreign actions in 2018-20 with their bilateral retaliation by currency."""
+def foreign_by_ccy(P, sample=SAMPLE):
+    """Foreign actions in the sample (default 2018-20) with their bilateral retaliation by currency."""
     fa = P["foreign"].copy()
-    fa = fa[(fa["date"] >= SAMPLE[0]) & (fa["date"] <= SAMPLE[1])]
+    fa = fa[(fa["date"] >= sample[0]) & (fa["date"] <= sample[1])]
     rows = []
     for _, f in fa.iterrows():
         cc = list(PD.RESPONDER_CCY.get(f["imposing"], []))
@@ -77,14 +77,14 @@ def assign(links, us_dates, conv):
     return q.drop_duplicates("foreign_action_id").set_index("foreign_action_id")["us_date"].to_dict()
 
 
-def build(conv="narr"):
+def build(conv="narr", sample=SAMPLE):
     mx = conv == "mx"
     r, P = database(mx)
-    tau = P["tau"].loc[SAMPLE[0]:SAMPLE[1]]
-    day = P["day"].loc[SAMPLE[0]:SAMPLE[1]]
+    tau = P["tau"].loc[sample[0]:sample[1]]
+    day = P["day"].loc[sample[0]:sample[1]]
     us = day.index[day["us_event"] & ~day["unresolved"]]
     ccy = list(tau.columns)
-    fa = foreign_by_ccy(P)
+    fa = foreign_by_ccy(P, sample)
     acts = r["comp"]
     impl = acts.groupby("action_id")["is_implementation"].first().to_dict()
     if conv == "news":

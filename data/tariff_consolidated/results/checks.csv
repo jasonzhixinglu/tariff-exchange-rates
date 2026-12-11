@@ -1,0 +1,4 @@
+check,n_cols,max_abs_diff
+M1 unadjusted vs retint main,122,0.0
+M2 R=targeted vs retint main,305,0.0
+M1 adjusted vs retint adj,122,0.0

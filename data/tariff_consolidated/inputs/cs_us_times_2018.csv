@@ -1,0 +1,40 @@
+date,time_et,first_fixing,confidence,source,note
+2018-01-22,,2018-01-23,low,,No timestamp verified; reported as a late-afternoon release. Assumed after noon.
+2018-03-01,12:17,2018-03-02,high,https://presidency.ucsb.edu/node/332481,President spoke at 12:17 p.m.: 17 minutes after the fixing.
+2018-03-08,15:39,2018-03-09,high,https://www.govinfo.gov/content/pkg/DCPD-201800146/html/DCPD-201800146.htm,President spoke at 3:39 p.m.
+2018-03-22,12:45,2018-03-23,high,https://www.govinfo.gov/content/pkg/DCPD-201800179/html/DCPD-201800179.htm,President spoke at 12:45 p.m.
+2018-03-23,00:01,2018-03-23,high,,Statutory effective time.
+2018-04-03,17:00,2018-04-04,medium,https://www.freightwaves.com/?p=147484,After the equity close.
+2018-04-05,,2018-04-06,low,,"Evening statement; not verified. Shock unresolved, so not used."
+2018-04-30,,2018-05-01,low,,Evening release hours before the midnight expiry; not verified.
+2018-05-23,,2018-05-24,medium,https://www.steptoe.com/en/news-publications/commerce-initiates-section-232-investigation-of-imports-of-automobiles-and-automotive-parts.html,Investigation announced in the evening (Steptoe). A tweet at 09:18 ET promised 'big news' for autoworkers without naming tariffs.
+2018-05-29,,2018-05-29,medium,https://fortune.com/2018/05/29/trump-china-tariffs-imports/,Fortune story stamped 09:52 ET.
+2018-06-01,10:00,2018-05-31,medium,https://news.bloomberglaw.com/environment-and-energy/ross-announces-us-imposing-steel-tariffs-on-eu-canada-mexico,Announced 31 May 10:00 ET; effective 1 June 00:01. The database dates the effective day.
+2018-06-15,09:00,2018-06-15,medium,https://wjla.com/news/nation-world/tough-us-tariffs-on-china-could-begin-as-early-as-friday-06-15-2018,Leak 06:12 ET; release about 09:00 ET.
+2018-06-18,,2018-06-19,medium,https://www.washingtontimes.com/news/2018/jun/18/donald-trump-threatens-china-with-additional-tarif/,Monday night statement; China replied early Tuesday.
+2018-07-06,00:01,2018-07-06,high,,Statutory effective time.
+2018-07-10,,2018-07-11,medium,https://www.cov.com/-/media/files/corporate/publications/2018/07/ustr_releases_a_third_proposed_list_of_tariffs_on_200_billion_in_chinese_imports.pdf,Released in the evening ('last night' in an 11 July alert).
+2018-07-20,,2018-07-20,low,,CNBC interview aired before the U.S. open; not verified.
+2018-08-01,,2018-08-02,low,https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/august/statement-us-trade-representative,Afternoon statement and press call; clock time not verified.
+2018-08-07,17:21,2018-08-08,medium,https://www.cnbc.com/2018/08/07/us-finalizes-next-china-tariff-list-targeting-16-billion-in-imports.html,"CNBC stamp, upper bound."
+2018-08-10,08:47,2018-08-10,high,https://www.presidency.ucsb.edu/documents/tweets-august-10-2018,Tweet 12:47 UTC. Average tariff change over the 14 partners is zero.
+2018-08-23,00:01,2018-08-23,high,,Statutory effective time.
+2018-09-17,18:57,2018-09-18,medium,https://www.cnbc.com/2018/09/17/stock-futures-drop-in-after-hours-following-new-us-tariffs-on-china.html,"CNBC stamp, upper bound; after the equity close."
+2018-09-24,00:01,2018-09-24,high,,Statutory effective time.
+2018-12-03,,2018-12-03,high,,"Weekend news (G20 dinner, Sat 1 Dec)."
+2019-02-25,17:50,2019-02-25,high,https://www.presidency.ucsb.edu/documents/tweets-february-24-2019,Tweet Sun 24 Feb 22:50 UTC.
+2019-05-06,12:08,2019-05-06,high,https://www.presidency.ucsb.edu/documents/tweets-may-5-2019,Tweet Sun 5 May 16:08 UTC.
+2019-05-10,00:01,2019-05-10,high,https://www.presidency.ucsb.edu/documents/tweets-may-10-2019,"Effective 00:01, announced 5 May."
+2019-05-17,,2019-05-20,low,https://globalnews.ca/news/5288835/trudeau-tariffs-steel-aluminium,"Reported from 12:13 ET: near noon, treated as after it."
+2019-05-30,19:30,2019-05-31,high,https://www.presidency.ucsb.edu/documents/tweets-may-30-2019,Tweet 23:30 UTC.
+2019-06-07,,2019-06-10,medium,https://www.presidency.ucsb.edu/documents/tweets-june-7-2019,Friday evening; at 13:16 ET a tweet still described the deal as pending.
+2019-08-01,13:26,2019-08-02,high,https://www.presidency.ucsb.edu/documents/tweets-august-1-2019,Tweet 17:26 UTC.
+2019-08-13,,2019-08-13,low,,USTR release in the morning; clock time not verified.
+2019-08-23,17:00,2019-08-26,high,https://www.presidency.ucsb.edu/documents/tweets-august-23-2019,Tweet 21:00 UTC. At 10:59 ET a tweet had promised a response that afternoon.
+2019-09-11,19:17,2019-09-12,medium,https://www.cbsnews.com/news/us-china-tariffs-trump-delays-china-tariff-increase-by-2-weeks-as-gesture-of-goodwill/,Tweet time as reported in the press.
+2019-10-11,,2019-10-15,low,,Afternoon Oval Office meeting; clock time not verified. 14 Oct is a U.S. holiday without a fixing.
+2019-12-13,10:25,2019-12-13,high,https://www.presidency.ucsb.edu/documents/tweets-december-13-2019,Tweet 15:25 UTC. Reports of a deal circulated on 12 December.
+2020-01-24,,2020-01-27,low,,"Evening proclamation; not verified. Shock unresolved, so not used."
+2020-02-14,00:01,2020-02-14,high,,Effective time; announced in January.
+2020-08-06,,2020-08-07,medium,https://www.cbc.ca/lite/story/1.5677757,"Afternoon speech in Clyde, Ohio."
+2020-09-15,,2020-09-16,low,https://ustr.gov/about-us/policy-offices/press-office/press-releases/2020/september/ustr-statement-canadian-aluminum,Clock time not verified; reported as early afternoon.
