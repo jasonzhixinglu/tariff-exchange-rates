@@ -1,6 +1,6 @@
 """Figures 5-7 of Section 4.2, in the paper's style, from data/tariff_final/results (code/tariff_final/fn_build.py).
 
-Figure 5  fig5_transmission.pdf  2018-20 bloc-level lambda_avg,h(R) and lambda_rel,h(R), h = 0..20, 90% intervals
+Figure 5  fig5_transmission.pdf  2018-20 bloc-level lambda_avg,h(R) and lambda_rel,h(R), h = 0..15, 90% intervals
 Figure C  figC_transmission_long.pdf  the same paths for h = 0..60 (Appendix C.2)
 Figure 6  fig6_tariffs2025.pdf   announced changes in U.S. tariffs by bloc for the three 2025 announcements
 Figure 7  fig7_fx2025.pdf        observed and predicted 2025 movements at the fixed news shares
@@ -52,7 +52,7 @@ def paths(hmax, name, markers):
 
 
 def fig5():
-    paths(20, "fig5_transmission.pdf", True)
+    paths(15, "fig5_transmission.pdf", True)
     paths(60, "figC_transmission_long.pdf", False)
 
 

@@ -84,11 +84,16 @@ def check():
     for r, (a, b) in (("1-5", ("0.151", "0.097")), ("day 1", ("0.121", "0.070"))):
         assert "%.3f" % rc.loc[r, "lam_avg"] == a and "%.3f" % rc.loc[r, "lam_rel"] == b
         want += [r"\lambda_{\mathrm{avg}}=%s" % a, r"\lambda_{\mathrm{rel}}=%s" % b]
-    sel = ["%+.2f" % P.loc[(k, "selective", "eff"), "model"] for k, _ in EV]
-    obs = ["%+.2f" % P.loc[(k, "none", "eff"), "observed"] for k, _ in EV]
-    want += ["$%s$, $%s$, and $%s$ percent, compared with observed movements of $%s$, $%s$, and $%s$ percent" % tuple(x.lstrip("+") for x in sel + obs)]
+    sg = lambda k, sc, o: np.sign(P.loc[(k, sc, o), "model"]) == np.sign(P.loc[(k, "none", o), "observed"])  # noqa: E731
+    # "Accounting for retaliation is necessary for the model to explain the direction of broad dollar movements across all three"
+    assert not any(sg(k, "none", "eff") for k, _ in EV) and all(sg(k, sc, "eff") for k, _ in EV for sc in ("broad", "selective"))
+    # "correctly predicts the direction of both China-related differentials across all three announcements, even without retaliation"
+    assert all(sg(k, sc, o) for k, _ in EV for sc in K.SCEN for o in ("MC", "CE"))
+    # "underestimates their magnitudes on April 2 and overestimates them on April 9" (selective)
+    mag = lambda k, sc, o: abs(P.loc[(k, sc, o), "model"]) / abs(P.loc[(k, "none", o), "observed"])  # noqa: E731
+    assert all(mag("apr2", "selective", o) < 1 < mag("apr9", "selective", o) for o in ("MC", "CE"))
     f = lambda c: tuple(round(100 * fit.loc[k, c]) for k in ("selective", "broad"))  # noqa: E731
-    want += ["rises from %d to %d percent" % f("aggregate")[::-1]]
+    want += ["rising from %d to %d percent" % f("aggregate")[::-1]]
     assert abs(fit.loc["selective", "cross"] - fit.loc["broad", "cross"]) < 0.03, "deviations from the effective dollar: broadly unchanged"
     assert fit.loc["selective", "cross"] < fit.loc["broad", "cross"]  # "entirely through the effective dollar"
     assert all(abs(100 * fit.loc[k, "cross"] - 54) < 1.5 for k in ("selective", "broad"))
@@ -97,9 +102,9 @@ def check():
     assert tb.loc["apr9", ["M", "C", "E"]].mean() > 0 > tb.loc["may12", ["M", "C", "E"]].mean()  # average protection up in April, down in May
     want += ["appreciates by %.2f percent" % P.loc[("apr2", "none", "eff"), "observed_unadjusted"]] if "observed_unadjusted" in P else []
     l = lambda s, h: paths.loc[(s, h), "est"]  # noqa: E731
-    want += ["appreciates the effective dollar by %.2f percent" % co.loc[("base", "1-5", "lam_avg(0)"), "est"],
-             "relative to the effective dollar, by %.2f percent" % co.loc[("base", "1-5", "lam_rel(0)"), "est"],
-             "falling to %.2f and %.2f, respectively" % (co.loc[("base", "1-5", "lam_avg(1)"), "est"], co.loc[("base", "1-5", "lam_rel(1)"), "est"])]
+    want += ["averaging %.2f and %.2f, respectively, over days 1--5" % (co.loc[("base", "1-5", "lam_avg(0)"), "est"], co.loc[("base", "1-5", "lam_rel(0)"), "est"])]
+    for s_ in ("lam_avg", "lam_rel"):  # "Under retaliation, both coefficients are smaller"
+        assert co.loc[("base", "1-5", s_ + "(1)"), "est"] < co.loc[("base", "1-5", s_ + "(0)"), "est"]
     la, lr = (co.loc[("base", "1-5", s), "est"] for s in ("lam_avg(0)", "lam_rel(0)"))
     D, psi = (la - lr) / 3, 3 * lr + (la - lr) / 3  # N = 4, n = 3
     want += [r"$\psi\simeq %.2f$ and $D\simeq %.2f$" % (psi, D)]
@@ -107,7 +112,8 @@ def check():
     fall = [1 - co.loc[("base", "1-5", s + "(1)"), "est"] / co.loc[("base", "1-5", s + "(0)"), "est"] for s in ("lam_avg", "lam_rel")]
     assert abs(fall[0] - fall[1]) < 0.1, fall  # "fall by broadly similar proportions over days 1--5"
     assert 0.19 <= max(l("lam_rel(0)", h) for h in (8, 9, 10)) <= 0.22
-    assert all(l("lam_rel(1)", h) > 0 for h in C_SHOW if h >= 1) and any(l("lam_avg(1)", h) < 0 for h in C_SHOW)
+    shown = range(1, 16)  # Figure 4 shows h = 0..15: lam_avg(1) "eventually turns negative", lam_rel(1) "remains positive"
+    assert all(l("lam_rel(1)", h) > 0 for h in shown) and any(l("lam_avg(1)", h) < 0 for h in shown)
     assert all(co.loc[("base", r, s), "p"] > 0.10 for r in ("day 1", "1-5") for s in ("del_avg", "del_rel"))
     for r in ("day 1", "1-5"):  # "at the short horizons used in the 2025 application"
         la, lr = (co.loc[("base", r, s), "est"] for s in ("lam_avg(0)", "lam_rel(0)"))
