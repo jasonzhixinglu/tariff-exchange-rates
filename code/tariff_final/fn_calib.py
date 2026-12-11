@@ -91,7 +91,7 @@ REP = S.Rep(*(pd.read_csv(os.path.join(B.INTER, "%s_bloc_trade.csv" % x), index_
 
 def part1():
     rows = []
-    for h in C.SHOW:
+    for h in C.HS:  # every business day 0-60; the paper shows 0-20 and the appendix 0-60
         f = S.stat_fns([h])
         for k in ("M2 lam_avg(0)", "M2 lam_avg(1)", "M2 lam_rel(0)", "M2 lam_rel(1)"):
             rows.append(dict(h=h, stat=k[3:], **S.jkv(REP, f[k])))

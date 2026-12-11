@@ -1,6 +1,7 @@
 """Figures 5-7 of Section 4.2, in the paper's style, from data/tariff_final/results (code/tariff_final/fn_build.py).
 
-Figure 5  fig5_transmission.pdf  2018-20 bloc-level lambda_avg,h(R) and lambda_rel,h(R), 90% intervals
+Figure 5  fig5_transmission.pdf  2018-20 bloc-level lambda_avg,h(R) and lambda_rel,h(R), h = 0..20, 90% intervals
+Figure C  figC_transmission_long.pdf  the same paths for h = 0..60 (Appendix C.2)
 Figure 6  fig6_tariffs2025.pdf   announced changes in U.S. tariffs by bloc for the three 2025 announcements
 Figure 7  fig7_fx2025.pdf        observed and predicted 2025 movements at the fixed news shares
 Exchange rates are foreign currency per dollar: positive = dollar appreciation (the reverse of nu in Sections 2-3).
@@ -11,11 +12,12 @@ import numpy as np
 import pandas as pd
 
 import style
-from style import AQUA, BLUE, GREY, INK, MUTED, ORANGE, plt
+from style import AQUA, BLUE, INK, ORANGE, plt
 
 RES = os.path.join(style.ROOT, "data", "tariff_final", "results")
 EVENTS = [("apr2", "April 2"), ("apr9", "April 9"), ("may12", "May 12")]
 DARK_AQUA = "#12805a"          # label ink for the selective scenario (AQUA is too light for text)
+BLOC_COLORS = [BLUE, ORANGE, AQUA]   # majors, China, EM/commodity: the palette's categorical slots in fixed order
 GENEVA = -115.0                # China's simultaneous cut in its tariff on the United States, May 12
 
 
@@ -28,36 +30,31 @@ def mn(x, f="%+.2f"):
     return "$%s$" % (t[1:] if float(t) == 0 else t)        # math text: a true minus sign in Computer Modern
 
 
-def fig5():
+def paths(hmax, name, markers):
+    """lambda_avg,h(R) and lambda_rel,h(R) at every business day h = 0..hmax, 90% bands."""
     d = rd("paths_2018")
-    fig = plt.figure(figsize=(6.5, 2.75))
-    gs = fig.add_gridspec(1, 5, width_ratios=[2.5, 1.25, 0.42, 2.5, 1.25], wspace=0.32)
-    S, L = list(range(11)), [15, 20, 30, 40, 60]
+    fig, axs = plt.subplots(1, 2, figsize=(6.5, 2.6))
     title = {"avg": r"(a) Average protection, $\lambda_{\mathrm{avg},h}(R)$", "rel": r"(b) Relative treatment, $\lambda_{\mathrm{rel},h}(R)$"}
-    for c0, side in ((0, "avg"), (3, "rel")):
-        for j, hs in enumerate((S, L)):
-            ax = fig.add_subplot(gs[0, c0 + j])
-            for R, c, ls, mk, off, lab in ((0, BLUE, "-", "o", -0.12, "Without retaliation ($R=0$)"), (1, ORANGE, (0, (4, 1.6)), "s", 0.12, "With retaliation ($R=1$)")):
-                z = d[d["stat"] == "lam_%s(%d)" % (side, R)].set_index("h").loc[hs]
-                x = np.arange(len(hs)) + (off if j else 0)
-                if j == 0:
-                    ax.fill_between(x, z["lo90"], z["hi90"], color=c, alpha=0.13, lw=0)
-                else:
-                    ax.vlines(x, z["lo90"], z["hi90"], color=c, lw=1.0, alpha=0.75)
-                ax.plot(x, z["est"], color=c, ls=ls, marker=mk, ms=2.6, lw=1.3, label=lab)
-            style.zero_line(ax)
-            ax.set_xticks(range(len(hs)))
-            ax.set_xticklabels(hs, fontsize=7 if j else 8)
-            ax.set_xlabel("horizon $h$ (days)" if j == 0 else "$h$ (own scale)", fontsize=8)
-            ax.tick_params(axis="y", labelsize=7.5)
-            if j == 0:
-                ax.set_title(title[side], loc="left")
-                if side == "avg":
-                    ax.set_ylabel("% dollar appreciation per pp")
-            else:
-                ax.set_facecolor("#f7f7f7")
-    fig.legend(*fig.axes[0].get_legend_handles_labels(), ncol=2, loc="lower center", bbox_to_anchor=(0.5, -0.17), fontsize=8)
-    style.save(fig, "fig5_transmission.pdf")
+    for ax, side in zip(axs, ("avg", "rel")):
+        for R, c, ls, mk, lab in ((0, BLUE, "-", "o", "Without retaliation ($R=0$)"), (1, ORANGE, (0, (4, 1.6)), "s", "With retaliation ($R=1$)")):
+            z = d[(d["stat"] == "lam_%s(%d)" % (side, R)) & (d["h"] <= hmax)].sort_values("h")
+            ax.fill_between(z["h"], z["lo90"], z["hi90"], color=c, alpha=0.13, lw=0)
+            ax.plot(z["h"], z["est"], color=c, ls=ls, marker=mk if markers else None, ms=2.4, lw=1.3, label=lab)
+        style.zero_line(ax)
+        ax.set_xlim(-0.5, hmax + 0.5)
+        ax.set_xticks(range(0, hmax + 1, 5 if hmax <= 20 else 10))
+        ax.set_xlabel("horizon $h$ (business days)", fontsize=8)
+        ax.tick_params(labelsize=7.5)
+        ax.set_title(title[side], loc="left")
+    axs[0].set_ylabel("% dollar appreciation per pp")
+    fig.tight_layout(w_pad=1.5)
+    fig.legend(*axs[0].get_legend_handles_labels(), ncol=2, loc="lower center", bbox_to_anchor=(0.5, -0.1), fontsize=8)
+    style.save(fig, name)
+
+
+def fig5():
+    paths(20, "fig5_transmission.pdf", True)
+    paths(60, "figC_transmission_long.pdf", False)
 
 
 def fig6():
@@ -67,11 +64,11 @@ def fig6():
     for ax, (k, name), let in zip(axs, EVENTS, "abc"):
         v = [d.loc[k, b] for b in "MCE"]
         lo, hi = lims[k]
-        ax.bar(range(3), v, color=GREY, width=0.55)
+        ax.bar(range(3), v, color=BLOC_COLORS, width=0.55)
         for i, x in enumerate(v):
             ax.text(i, x + 0.02 * (hi - lo) * (1 if x >= 0 else -1), mn(x, "%+.1f") if x else "0", ha="center", va="bottom" if x >= 0 else "top", fontsize=7.5)
         if k == "may12":
-            ax.bar(1.47, GENEVA, width=0.28, facecolor="none", edgecolor=MUTED, hatch="////", lw=0.8)
+            ax.bar(1.47, GENEVA, width=0.28, facecolor="none", edgecolor=ORANGE, hatch="////", lw=0.8)
             ax.text(1.72, GENEVA * 0.55, "China's tariff\non the US:\n$-115$", fontsize=7, va="center", color=INK)
         style.zero_line(ax)
         ax.axhline(d.loc[k, "mean"], color=INK, lw=0.8, ls=(0, (3, 2)))
