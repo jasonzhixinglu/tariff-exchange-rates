@@ -29,10 +29,16 @@
 \renewcommand{\thesection}{S\arabic{section}}
 \numberwithin{equation}{section}
 \counterwithin{figure}{section}
+\counterwithin{table}{section}
 \crefname{section}{Section}{Sections}
 
 \theoremstyle{plain}
 \newtheorem{proposition}{Proposition}[section]
+
+% Expandable input for generated table rows (\input is not expandable inside an alignment).
+\makeatletter
+\newcommand*{\tabinput}[1]{\@@input #1 }
+\makeatother
 
 % Notation
 \newcommand{\bone}{\mathbf{1}}
@@ -233,21 +239,55 @@ The bilateral bystander threshold, above which the dollar depreciates against th
 
 Two features of the US--China configuration push in opposite directions. The rapid reallocation of trade between China and other suppliers in the earlier US--China trade war \citep{fajgelbaum2024,freund2024,alfaro2023} suggests high cross-origin substitutability in trade flows, which pushes toward dollar weakness against bystanders. China's size and import weight push against the depreciation mechanism: a larger and more heavily weighted target raises the bystander threshold and moves the aggregate terms-of-trade condition toward its conventional sign. A quantitative network model is needed to determine the net sign and the magnitudes. As an interpretation outside the static model, markets may price the tariff configuration expected to persist, in which case expected retaliation would push the dollar in the same direction as realized retaliation.
 
-\section{The 2025 tariff chronology and classification details}
+\section{Empirical robustness for Section~4.2}
+\label{sup:empirical}
 
-\paragraph{Data series.} \sloppy The FRED series are DEXUSEU, DEXCHUS, DEXCAUS, DEXMXUS and DTWEXBGS; the index excluding China uses the Federal Reserve H.10 trade weights, with the remaining weights renormalized to sum to one, and the dong is from the BIS. The VND end-of-month comparisons run from end-January to end-March, end-March to end-April and end-July to end-December. The monthly windows do not coincide with the phase dates. Panel~(a) of \cref{M-fig:episode} plots monthly averages at mid-month. Panel~(b) omits Section~232 product tariffs, exclusions and de minimis changes. The US tariff on China reached 145 percent on April~10 and was reduced to 30 percent on May~14, and China's across-the-board tariff on the United States reached 125 percent on April~12; the 10 percent US baseline took effect on April~5.
+This section reports the sensitivity of the estimates in \cref{M-sec:episode} to four choices, each changed one at a time with everything else held at the baseline: equal rather than import weights within blocs, no financial adjustment, dating news at the first noon fixing after the announcement rather than by announcement day, and the reference horizon for April~2. Exchange rates are in units of foreign currency per dollar, so positive values denote dollar appreciation. The data, specification and inference are described in \cref{M-app:episode-data}. Under first-fixing dating, $h=0$ already covers the first fixing after the news, so the 2025 windows use the $h=0$ coefficients for April~9 and May~12 and the average over $h=0$--$4$ for April~2, instead of $h=1$ and $h=1$--$5$. The news shares and retaliation configurations are those of the main text throughout; no alternative calibration is considered.
 
-\paragraph{Tariff chronology.} Statutory headline tariffs above the pre-2025 baseline, by effective date (2025), in percent: US on China 10 (February~4), 20 (March~4), 30 (April~5), 104 (April~9), 145 (April~10), 30 (May~14), 20 (November~10); China on US, across the board, 84 (April~10), 125 (April~12), 10 (May~14), with the product-specific measures of February~10 and March~10 not shown in \cref{M-fig:episode}; US on EU 10 (April~5), 20 (April~9 only), 10 (April~10), 15 inclusive of MFN duties (August~7); US baseline on unlisted partners 10 (April~5); US on Canada 25 (March~4), non-USMCA goods only from March~7, 35 (August~1), with the rate on Mexico at 25 from March~4 to year-end (not shown); Canada on US 25 on covered goods (March~4), with coverage widened on March~13 and April~9 and narrowed to steel, aluminium and autos on September~1.
+\begin{table}[!htb]
+\centering
+\caption{Historical coefficients, 2018--20: baseline and robustness}
+\label{tab:Scoef}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{2}{c}{Baseline} & \multicolumn{2}{c}{Equal weights} & \multicolumn{2}{c}{No fin.\ adjustment} & \multicolumn{2}{c}{First-fixing dating} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+ & Day 1 & Days 1--5 & Day 1 & Days 1--5 & Day 1 & Days 1--5 & $h=0$ & $h=0$--4 \\
+\midrule
+\tabinput{tables/tabS_coef.tex}
+\bottomrule
+\end{tabular}
 
-\paragraph{Product coverage.} China's Phase~1 responses were product-specific tariffs of 10--15 percent, on coal, liquefied natural gas, crude oil and some machinery and vehicles from February~10 and on agricultural products from March~10.
+\vspace{4pt}
+\begin{minipage}{0.95\textwidth}\footnotesize
+\textit{Notes:} Bloc-level estimates of \cref{M-eq:lp-avg,M-eq:lp-rel}; percent dollar appreciation per percentage point of tariff. $\lambda_i(1)=\lambda_i(0)+\delta_i$. Standard errors in parentheses combine the delete-one-event jackknife with the bootstrap variance of the financial loadings (jackknife only without financial adjustment). Multi-day entries average the horizon-specific estimates.
+\end{minipage}
+\end{table}
 
-\paragraph{Canada and Mexico.} The US tariffs on Canada (10 percent on energy) and Mexico took effect on March~4 and from March~7 no longer applied to goods qualifying under the USMCA. Canada retaliated on March~4 with a 25 percent surtax on C\$30 billion of US goods \citep{canadafinance2025} and extended it to a further C\$29.8 billion on March~13; Mexico did not retaliate. Canada and Mexico together carry 27.6 percent of the broad index. In the week of March~3--7 the broad index fell by $1.8$ percent, more than its net change over Phase~1, and the dollar fell by $4.4$ percent against the euro.
+\begin{table}[!htb]
+\centering
+\caption{2025 effective dollar: observed movements and predictions under robustness variants}
+\label{tab:S2025}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+ & Observed & No retaliation & Broad retaliation & Selective retaliation \\
+\midrule
+\tabinput{tables/tabS_2025.tex}
+\bottomrule
+\end{tabular}
 
-\paragraph{Germany's fiscal announcement.} The week of March~3--7 also contained the March~4 announcement by Germany's prospective governing parties of a large defence and infrastructure package and a loosening of the debt brake \citep{ripper2025}.
+\vspace{4pt}
+\begin{minipage}{0.95\textwidth}\footnotesize
+\textit{Notes:} Percent, positive = dollar appreciation. Predictions use \cref{M-eq:retal-response} with the news shares $q=0.50$, $0.75$ and $0.25$. Fit is $1-\sum(\text{observed}-\text{predicted})^2/\sum\text{observed}^2$, relative to predicting no movement, for the effective dollar (aggregate), the deviations of the three bloc rates from the effective dollar (cross; identical to the fit of the three pairwise differentials, which are therefore not counted twice), and the nine bloc-level bilateral movements (bilateral, whose squared error is three times the aggregate plus the cross-sectional error). Observed values differ across variants because of the weights or the financial adjustment.
+\end{minipage}
+\end{table}
 
-\paragraph{Vietnam.} The dollar strengthened against the dong by $3.2$ percent between the January and December averages, all of it by July. Vietnam, however, moved during the year from a bystander-like position to a direct target: a 46 percent rate was announced on April~2 and was in force for one day before the suspension of April~10, and a 20 percent rate applied from August~7. From August~7 to November~10, Vietnam's 20 percent against China's 30 percent was relative treatment in Vietnam's favour; after November~10, when both faced 20 percent, it disappeared. Within Phase~3 the dollar was roughly flat against the dong ($0.0$ percent on monthly averages, $+0.5$ percent between end-of-month rates).
+\paragraph{Historical coefficients.} \Cref{tab:Scoef} shows that equal weights within blocs and the omission of the financial adjustment leave the estimates close to the baseline. Under first-fixing dating, the unretaliated average-protection estimates are smaller and fall below the relative-treatment estimates, and the estimated retaliation interaction for average protection is close to zero; the relative-treatment interaction remains negative. In every variant, the retaliation interactions are imprecisely estimated.
 
-\paragraph{Movements outside the phases.} Between the May~12 and August~6 daily observations, which fall outside the phases, the dollar fell by a further $4.9$ percent against the euro and $2.5$ percent against the broad index. Over the year, the dollar was $7.2$ percent weaker against the broad index and $7.6$ percent weaker against the index excluding China in December than in January, on monthly averages, and $13.1$ percent weaker against the euro.
+\paragraph{2025 predictions.} \Cref{tab:S2025} reports the effective dollar and the fit measures. Three results of the main text are robust across all five variants: without retaliation the predicted effective dollar has the wrong sign in every announcement except April~2 without financial adjustment; retaliation predicts the correct sign of the effective dollar on April~9 and May~12; and the predicted China-related differentials have the observed sign in all three announcements and under all three configurations. The quantitative fit is not robust. Without financial adjustment the effective dollar appreciates on April~2, and both retaliation configurations then predict the wrong sign for that announcement, so all three configurations fit worse than predicting no movement. Under first-fixing dating, the larger relative-treatment coefficients make the retaliation predictions overshoot the observed effective depreciation. Selective retaliation fits the effective dollar better than broad retaliation in every variant except the April~2 reference-horizon variant, where the two are essentially equal (0.956), while broad retaliation fits the cross-sectional deviations slightly better in the baseline.
 
 \section{Sector-specific factors}
 
