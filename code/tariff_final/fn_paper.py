@@ -80,23 +80,24 @@ def check():
     sel = ["%+.2f" % P.loc[(k, "selective", "eff"), "model"] for k, _ in EV]
     obs = ["%+.2f" % P.loc[(k, "none", "eff"), "observed"] for k, _ in EV]
     want += ["$%s$, $%s$ and $%s$ percent, compared with observed movements of $%s$, $%s$ and $%s$ percent" % tuple(x.lstrip("+") if i not in (2, 5) else x for i, x in enumerate(sel + obs))]
-    want += ["accounts for %s of the squared movements in the effective dollar across the three announcements, compared with %s under broad"
-             % (pct(fit.loc["selective", "aggregate"]), pct(fit.loc["broad", "aggregate"]))]
-    want += ["the figures are %.0f and %.0f percent, and for all nine bloc-level bilateral movements %.0f and %.0f percent" % (
-        100 * fit.loc["selective", "cross"], 100 * fit.loc["broad", "cross"], 100 * fit.loc["selective", "bilateral"], 100 * fit.loc["broad", "bilateral"])]
+    f = lambda c: tuple(round(100 * fit.loc[k, c]) for k in ("selective", "broad"))  # noqa: E731
+    want += ["account for %d and %d percent of the squared movements in the effective dollar, %d and %d percent of the squared deviations"
+             " of bloc rates from the effective dollar, and %d and %d percent of the squared movements in all nine bloc-level bilateral rates"
+             % (f("aggregate") + f("cross") + f("bilateral"))]
     assert fit.loc["none", "aggregate"] < 0 and fit.loc["none", "bilateral"] < 0
     want += ["$%+.1f$ and $%.1f$ percentage points on April~2 and April~9" % (tb.loc["apr2", "E"], tb.loc["apr9", "E"])]
     want += ["appreciates by %.2f percent" % P.loc[("apr2", "none", "eff"), "observed_unadjusted"]] if "observed_unadjusted" in P else []
     l = lambda s, h: paths.loc[(s, h), "est"]  # noqa: E731
-    want += ["by %.2f percent per percentage point over days 1--5" % co.loc[("base", "1-5", "lam_avg(0)"), "est"],
-             "by %.2f percent, rising to about 0.2 percent" % co.loc[("base", "1-5", "lam_rel(0)"), "est"],
-             "to %.2f percent over days 1--5" % co.loc[("base", "1-5", "lam_avg(1)"), "est"],
-             "by about %.0f percent over days 1--5" % (100 * (1 - co.loc[("base", "1-5", "lam_rel(1)"), "est"] / co.loc[("base", "1-5", "lam_rel(0)"), "est"]))]
+    want += ["appreciates the effective dollar by %.2f percent" % co.loc[("base", "1-5", "lam_avg(0)"), "est"],
+             "more heavily tariffed blocs by %.2f percent" % co.loc[("base", "1-5", "lam_rel(0)"), "est"],
+             "average protection, to %.2f percent over days 1--5" % co.loc[("base", "1-5", "lam_avg(1)"), "est"],
+             "also attenuated, to %.2f percent over days 1--5" % co.loc[("base", "1-5", "lam_rel(1)"), "est"]]
     assert 0.19 <= max(l("lam_rel(0)", h) for h in (8, 9, 10)) <= 0.22
     assert all(l("lam_rel(1)", h) > 0 for h in C_SHOW if h >= 1) and any(l("lam_avg(1)", h) < 0 for h in C_SHOW)
     assert all(co.loc[("base", r, s), "p"] > 0.10 for r in ("day 1", "1-5") for s in ("del_avg", "del_rel"))
-    la, lr = (co.loc[("base", "1-5", s), "est"] for s in ("lam_avg(0)", "lam_rel(0)"))
-    assert la > lr > 0 and 3 * lr + (la - lr) / 3 > la
+    for r in ("day 1", "1-5"):  # "at the short horizons used in the 2025 application"
+        la, lr = (co.loc[("base", r, s), "est"] for s in ("lam_avg(0)", "lam_rel(0)"))
+        assert la > lr > 0 and 3 * lr + (la - lr) / 3 > la
     want += ["(25-17.55)/(25-5.4)\\approx%.2f" % ns.loc["apr2", "implied_mid"], "implies %.2f--%.2f" % (ns.loc["apr2", "implied_low"], ns.loc["apr2", "implied_high"]),
              "about %.2f--%.2f" % (ns.loc["may12", "implied_low"], ns.loc["may12", "implied_high"])]
     supplement()
