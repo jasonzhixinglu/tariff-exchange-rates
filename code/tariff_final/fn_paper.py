@@ -2,6 +2,7 @@
 
   paper/tables/tabS_coef.tex   historical coefficients under the baseline and three robustness variants
   paper/tables/tabS_2025.tex   2025 effective-dollar predictions and fit measures under each variant
+  paper/tables/tab_tariffs2025.tex   announced 2025 US tariff changes by bloc and average protection (Section 4.3)
 check() recomputes every number quoted in paper/sections/tradewars.tex and appendix_C.tex from data/tariff_final/results
 and fails if the text does not contain it.
 """
@@ -57,6 +58,12 @@ def tables():
         fits = ["%s/%s/%s" % tuple(f(ft.loc[(v, s), x], 2, False) for x in ("aggregate", "cross", "bilateral")) for s in K.SCEN]
         rows.append(r"\quad Fit: aggregate/cross/bilateral & & %s \\[3pt]" % " & ".join(fits))
     write("tabS_2025.tex", "\n".join(rows).replace(" & & ", " & & ") + "\n")
+    tb = rd("tariffs_bloc").set_index("event")
+    avg = tb[["M", "C", "E"]].mean(axis=1)  # equal-weighted average protection, from the unrounded bloc changes
+    assert np.allclose(avg, tb["mean"])
+    rows = ["%s & %s \\\\" % (lab, " & ".join(f(tb.loc[k, g], 1, False) for k, _ in EV)) for g, lab in (("M", "Majors"), ("C", "China"), ("E", "EM/commodity"))]
+    rows += [r"\midrule", "Average protection & %s \\\\" % " & ".join(f(avg[k], 1, False) for k, _ in EV)]
+    write("tab_tariffs2025.tex", "\n".join(rows) + "\n")
 
 
 def pct(x):
@@ -84,6 +91,8 @@ def check():
     want += ["rises from %d to %d percent" % f("aggregate")[::-1]]
     assert abs(fit.loc["selective", "cross"] - fit.loc["broad", "cross"]) < 0.03, "deviations from the effective dollar: broadly unchanged"
     assert fit.loc["selective", "cross"] < fit.loc["broad", "cross"]  # "entirely through the effective dollar"
+    assert all(abs(100 * fit.loc[k, "cross"] - 54) < 1.5 for k in ("selective", "broad"))
+    want += ["at around 54 percent"]
     assert fit.loc["none", "aggregate"] < 0 and fit.loc["none", "bilateral"] < 0
     assert tb.loc["apr9", ["M", "C", "E"]].mean() > 0 > tb.loc["may12", ["M", "C", "E"]].mean()  # average protection up in April, down in May
     want += ["appreciates by %.2f percent" % P.loc[("apr2", "none", "eff"), "observed_unadjusted"]] if "observed_unadjusted" in P else []
