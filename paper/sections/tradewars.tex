@@ -2,14 +2,14 @@
 \section{Tariff Retaliation and Evidence from Recent Episodes}
 \label{sec:tradewars}
 
-The preceding sections consider tariffs imposed by a single country. We now extend the decomposition into average protection and relative treatment to allow for retaliation. We show that retaliation can reverse the effective appreciation associated with an increase in average protection while having a much smaller effect on relative exchange-rate movements. We then examine the empirical relevance of these mechanisms using US tariff announcements in 2018--20 and apply the resulting estimates to interpret exchange-rate movements during the 2025 tariff episode.
+The preceding sections consider tariffs imposed by a single country. We now extend the decomposition into average protection and relative treatment to allow for retaliation. We show that retaliation can reverse the effective appreciation associated with an increase in average protection while preserving the direction of relative exchange-rate movements. We examine the empirical relevance of these mechanisms using US tariff announcements in 2018--20 and apply the resulting estimates to interpret exchange-rate movements during the 2025 tariff episode.
 
 \subsection{Tariff transmission under retaliation}
 \label{sec:retaliation}
 
 Consider $N\geq 3$ symmetric countries, and let $n\equiv N-1$ denote the number of country $A$'s trading partners. As before, country $A$ changes its tariffs by $t=(t_j)_{j\neq A}$, where $t_j\equiv d\tau_{Aj}$, with average protection $\bar t$ and relative treatment $\tilde t_j=t_j-\bar t$. Each partner either matches the tariff change it faces or leaves its tariff on $A$ unchanged, so that $d\tau_{jA}=\gamma_jt_j$, where $\gamma_j\in\{0,1\}$. Matching applies to both tariff increases and reductions.
 
-A retaliatory tariff is itself a discriminatory tariff. When partner $k$ imposes a tariff on $A$, it redirects expenditure away from goods produced in $A$ toward domestic goods and goods produced in third countries. As established in \cref{prop:decomposition}, the resulting change in the exchange rate between $A$ and any third country is governed by the relative-treatment coefficient. From the perspective of $A$, this generates a common movement in its bilateral exchange rates, with an additional adjustment against the retaliating partner itself.
+A retaliatory tariff is itself a discriminatory tariff. When partner $k$ imposes a tariff on $A$, the resulting exchange-rate movements can be characterized using \cref{prop:decomposition}, with $k$ as the tariffing country. From the perspective of $k$, country $A$ is the tariff target and all other countries are bystanders. The exchange-rate response between $A$ and each bystander is therefore governed by the relative-treatment coefficient, while the response between $A$ and $k$ also depends on average protection. From the perspective of $A$, retaliation thus generates a common movement in its bilateral exchange rates, with an additional adjustment against the retaliating partner itself.
 
 Let $\lambda_{\mathrm{avg}}(0)$ and $\lambda_{\mathrm{rel}}(0)$ denote the transmission coefficients in the absence of retaliation, and define
 \begin{equation}
@@ -18,7 +18,7 @@ D\equiv\frac{\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)}{n},
 \psi\equiv n\lambda_{\mathrm{rel}}(0)+D.
 \label{eq:retaliation_coefficients}
 \end{equation}
-Here, $D$ is the response of the tariffing country's currency against an untariffed bystander per unit of a unilateral tariff increase. The following proposition extends the decomposition in \cref{prop:decomposition} to allow for country-specific retaliation.
+Here, $D$ is the response of the tariffing country's currency against an untariffed bystander per unit of a unilateral tariff increase. By combining the effects of tariffs imposed by $A$ and its partners, we obtain the following extension of \cref{prop:decomposition}.
 
 \begin{proposition}[Exchange-rate adjustment under retaliation]
 \label{prop:retaliation}
@@ -55,49 +55,48 @@ where
 and $\lambda_{\mathrm{avg}}(1)=-(N-2)\lambda_{\mathrm{rel}}(1)$.
 \end{proposition}
 
-The proposition shows that retaliation affects the two transmission channels differently. The effective exchange-rate response depends on average protection net of the effects of average retaliation, with the latter governed by $\psi$. Relative exchange-rate movements, by contrast, depend on differences in both tariff treatment and retaliation across partners, with the effect of retaliation governed by $D$.
+Retaliation affects the effective exchange rate through $\psi$ but affects relative exchange-rate movements only through $D$. When the two unilateral transmission coefficients are similar, $D$ is small relative to $\psi$, since the common effect of retaliation depends on the relative-treatment coefficient, whereas its differential effect depends on the difference between the two coefficients. Retaliation can therefore substantially alter the effective exchange-rate response while leaving relative exchange-rate movements largely unchanged. In the limiting case where $\lambda_{\mathrm{avg}}(0)=\lambda_{\mathrm{rel}}(0)$, retaliation has no effect on exchange-rate differentials across partners.
 
-The distinction is particularly important when the unilateral transmission coefficients are similar in magnitude. In this case, $D$ is small, while $\psi$ can be large. Retaliation can therefore substantially weaken or even reverse the effective appreciation while leaving the pattern of relative exchange-rate movements largely unchanged. In the limiting case where $\lambda_{\mathrm{avg}}(0)=\lambda_{\mathrm{rel}}(0)$, retaliation affects the effective exchange rate but has no effect on exchange-rate differentials across partners.
+The identity of the retaliating partners also matters. When $\psi$ and $\lambda_{\mathrm{avg}}(0)$ are both negative, retaliation by more heavily tariffed partners generates a larger offset to the effective appreciation. Moreover, selective retaliation can generate relative exchange-rate movements even under uniform tariffs, provided $D\neq 0$. \Cref{app:retaliation-eff} characterizes the effective transmission coefficients under selective retaliation.
 
-The identity of the retaliating partners also matters. For a given vector of tariff increases, retaliation by more heavily tariffed partners generates a larger offset to the effective appreciation. Moreover, even when country $A$ imposes uniform tariffs, selective retaliation can generate relative exchange-rate movements. The effective transmission coefficients under selective retaliation and their dependence on the configuration of tariffs and retaliation are characterized in \cref{app:retaliation-eff}.
-
-The nested-CES model allows us to characterize when retaliation overturns the conventional appreciation result. Using the expressions in \cref{eq:lambdas}, we obtain
+The nested-CES model allows us to establish when retaliation overturns the conventional appreciation result. Using the expressions in \cref{eq:lambdas}, we obtain
 \begin{equation}
 \psi=-\frac{(N-2)\rho+\rho_D}{(N-1)M_N},
 \qquad
 D=\frac{\rho-N\rho_D}{N(N-1)M_N}.
 \label{eq:retaliation_nested_ces}
 \end{equation}
-Under MML, $\psi$ and $\lambda_{\mathrm{avg}}(0)$ are both negative, so retaliation offsets the effective appreciation associated with an increase in average protection. For a vector of tariff increases, retaliation reverses the effective appreciation if and only if
+Under MML, $\psi$ and $\lambda_{\mathrm{avg}}(0)$ are both negative. For a vector of tariff increases, retaliation therefore offsets the effective appreciation and reverses it if and only if
 \begin{equation}
 \frac{\bar s}{\bar t}>
 \frac{(N-1)\rho_D}{\rho_D+(N-2)\rho}.
 \label{eq:retaliation_threshold}
 \end{equation}
-Under full matching, this condition reduces to $\rho>\rho_D$.
+Under full matching, the transmission coefficients become
+\begin{equation}
+\lambda_{\mathrm{avg}}(1)=\frac{(N-2)(\rho-\rho_D)}{(N-1)M_N},
+\qquad
+\lambda_{\mathrm{rel}}(1)=-\frac{\rho-\rho_D}{(N-1)M_N}.
+\label{eq:retaliation_full_nested}
+\end{equation}
+Hence, if $\rho>\rho_D$, retaliation reverses the effective appreciation while preserving the sign of the relative-treatment coefficient.
 
-Recall that, in the absence of retaliation, country $A$'s currency depreciates against untariffed bystanders only if $\rho>N\rho_D$, and always appreciates in effective terms following an increase in average protection. Thus, for
-\begin{equation*}
-\rho_D<\rho<N\rho_D,
-\end{equation*}
-a unilateral tariff increase appreciates country $A$'s currency against every trading partner, yet full retaliation reverses the effective appreciation. The strength of cross-origin substitution needed to generate effective depreciation under retaliation is therefore considerably lower than that needed to generate even bilateral depreciation in the absence of retaliation.
+Recall that a unilateral tariff depreciates country $A$'s currency against untariffed bystanders only if $\rho>N\rho_D$. Thus, for $\rho_D<\rho<N\rho_D$, a unilateral tariff increase appreciates country $A$'s currency against every trading partner, yet full retaliation reverses the effective appreciation while the currency continues to strengthen, in relative terms, against more heavily tariffed partners. Retaliation can therefore overturn the conventional aggregate appreciation result at considerably lower values of the cross-origin substitution elasticity than those needed to generate bilateral depreciation under unilateral tariffs.
 
-Whether these mechanisms are quantitatively important depends on the magnitudes of the two transmission coefficients. We next estimate these coefficients using the US tariff announcements of 2018--20.
+Whether these mechanisms are quantitatively important depends on the magnitudes of the two transmission coefficients, which we estimate next.
 
 \subsection{Empirical evidence from the 2018--20 tariff episode}
 \label{sec:episode}
 
-The decomposition into average protection and relative treatment provides a natural way to exploit the variation in tariffs across announcements and trading partners. Variation in average protection across announcements identifies the response of the effective dollar, while differences in tariff treatment across trading partners within an announcement identify the relative exchange-rate response. We estimate these two channels separately and examine how they differ between announcements with and without retaliation.
+We estimate the average-protection and relative-treatment coefficients from US tariff announcements in 2018--20 and examine how they differ between announcements with and without retaliation. Throughout the empirical analysis, exchange rates are measured in units of foreign currency per dollar, so that positive values denote dollar appreciation and the empirical coefficients have the opposite sign to their theoretical counterparts.
 
-Throughout the empirical analysis, exchange rates are measured in units of foreign currency per dollar, so that positive values denote dollar appreciation. The empirical transmission coefficients therefore have the opposite sign to their theoretical counterparts.
-
-We approximate the world economy by four regions: the United States and three foreign blocs, comprising the majors (the euro area, Japan, the United Kingdom, and Switzerland), China, and EM/commodity economies (Canada, Mexico, Korea, Taiwan, India, Brazil, Australia, Thailand, and Malaysia). Let $\tau_{j,t}$ denote the change in the US tariff on partner $j$ announced on day $t$, in percentage points, and let $x_{j,t}$ denote the corresponding log exchange rate multiplied by 100. Within each bloc, tariff changes and exchange rates are aggregated using fixed weights $\omega_j$ based on 2017 US goods import shares:
+We approximate the world economy by four regions: the United States and three foreign blocs, comprising the majors (the euro area, Japan, the United Kingdom, and Switzerland), China, and EM/commodity economies (Canada, Mexico, Korea, Taiwan, India, Brazil, Australia, Thailand, and Malaysia). Let $\tau_{j,t}$ denote the change in the US tariff on partner $j$ announced on day $t$, in percentage points, and let $x_{j,t}$ denote the corresponding log exchange rate multiplied by 100. Within each bloc, tariffs and exchange rates are aggregated using fixed weights $\omega_j$ based on 2017 US goods import shares:
 \begin{equation*}
 \tau_{g,t}=\sum_{j\in g}\omega_j\tau_{j,t},
 \qquad
 x_{g,t}=\sum_{j\in g}\omega_jx_{j,t},
 \end{equation*}
-where the weights sum to one within each bloc. Consistent with the symmetric four-region benchmark, the blocs receive equal weights in the construction of average protection and the effective dollar:
+where the weights sum to one within each bloc. Consistent with the symmetric four-region benchmark, the blocs receive equal weights:
 \begin{equation*}
 \bar t_t=\frac{1}{3}\sum_g\tau_{g,t},
 \qquad
@@ -119,11 +118,11 @@ We estimate the two transmission channels using the local projections
 +\theta_h'X_{g,t-1}+\varepsilon_{g,t,h},
 \label{eq:empirical_relative}
 \end{align}
-where $\Delta_h$ denotes the change from $t-1$ to $t+h$, and $X$ contains lagged controls. In the second specification, the date fixed effects $\mu_{t,h}$ absorb the common movement of all bloc exchange rates, so that the relative-treatment coefficient is identified from differences in tariff treatment and exchange-rate movements across blocs within the same announcement.
+where $\Delta_h$ denotes the change from $t-1$ to $t+h$, and $X$ contains lagged controls. The first specification exploits variation in average protection across announcements to estimate the response of the effective dollar. In the second, the date fixed effects $\mu_{t,h}$ absorb common exchange-rate movements, allowing us to estimate the relative-treatment coefficient from differences across blocs within each announcement.
 
-The sample consists of the 37 US tariff announcement days in 2018--20 in the corrected event database of \citet{ostry2025}. The indicator $R_t$ equals one for the 15 announcements classified as involving retaliation. For each channel $i\in\{\mathrm{avg},\mathrm{rel}\}$, we obtain estimates $\lambda_{i,h}$ for announcements without retaliation and $\lambda_{i,h}+\delta_{i,h}$ for announcements with retaliation. The latter provide a reduced-form measure of tariff transmission in the presence of retaliation, rather than an estimate of the structural coefficient under any particular configuration of retaliation.
+The sample consists of the 37 US tariff announcement days in 2018--20 in the corrected event database of \citet{ostry2025}. The indicator $R_t$ equals one for the 15 announcements classified as involving retaliation. For each channel $i\in\{\mathrm{avg},\mathrm{rel}\}$, the coefficients $\lambda_{i,h}$ and $\lambda_{i,h}+\delta_{i,h}$ measure tariff transmission in the absence and presence of retaliation, respectively. The latter is a reduced-form coefficient rather than a structural coefficient associated with a particular retaliation configuration.
 
-To account for movements in exchange rates associated with broader financial developments around tariff announcements, our baseline uses exchange rates adjusted for their normal comovement with yield differentials, the VIX, and US equity prices, as indicated by the superscript $\mathrm{adj}$. This adjustment does not necessarily isolate the trade channel, since these financial variables may themselves respond to tariff news. \Cref{app:episode-data} describes the data, controls, and construction of the confidence intervals.
+Our baseline uses exchange rates adjusted for their normal comovement with yield differentials, the VIX, and US equity prices, as indicated by the superscript $\mathrm{adj}$. Since these variables may themselves respond to tariff news, the adjustment does not necessarily isolate the trade channel. \Cref{app:episode-data} describes the data, controls, and construction of the confidence intervals.
 
 \begin{figure}[!htbp]
 \centering
@@ -133,18 +132,16 @@ To account for movements in exchange rates associated with broader financial dev
 \label{fig:transmission}
 \end{figure}
 
-\Cref{fig:transmission} shows that both transmission channels operate in the directions predicted by the model. In the absence of retaliation, over days 1--5 following an announcement, a one-percentage-point increase in average protection appreciates the effective dollar by 0.15 percent, while a one-percentage-point increase in relative tariff treatment appreciates the dollar against the more heavily tariffed bloc, relative to the effective dollar, by 0.10 percent.
+\Cref{fig:transmission} shows that, in the absence of retaliation, the estimated coefficients have the signs predicted by the model. Over days 1--5 following an announcement, a one-percentage-point increase in average protection appreciates the effective dollar by 0.15 percent, while a one-percentage-point increase in relative tariff treatment appreciates the dollar against the more heavily tariffed bloc, relative to the effective dollar, by 0.10 percent.
 
-In the presence of retaliation, both coefficients are initially smaller, falling to 0.08 and 0.06, respectively. Their subsequent paths, however, differ. The effective appreciation associated with average protection dissipates and reverses at several horizons, whereas the dollar continues to appreciate against more heavily tariffed blocs relative to the other blocs. This is consistent with the possibility established in \cref{prop:retaliation} that retaliation reverses the effective appreciation without reversing the relative-treatment effect. The differences between the estimates with and without retaliation are nevertheless imprecisely estimated and are not statistically significant over days 1--5.
+In the presence of retaliation, both coefficients are initially smaller, falling to 0.08 and 0.06, respectively. Their subsequent paths, however, differ: the effective appreciation associated with average protection dissipates and reverses at several horizons, whereas the relative-treatment coefficient remains positive. This pattern is consistent with the theoretical results in \cref{sec:retaliation}, although the retaliation effects are imprecisely estimated and the differences between the coefficients with and without retaliation are not statistically significant over days 1--5.
 
-The magnitudes of the estimates without retaliation are also informative about the potential effects of retaliation. Applying the restrictions of the symmetric four-region model to the estimates averaged over days 1--5 gives $\psi\simeq 0.31$ and $D\simeq 0.02$, expressed using the appreciation-positive convention. The implied effect of average retaliation on the effective dollar is approximately twice as large as the effect of average US protection, whereas the implied effect of retaliation on relative exchange-rate movements is small compared with that of relative tariff treatment. We use these estimates to examine whether the same mechanisms can help explain exchange-rate movements during the 2025 tariff episode.
+The magnitudes of the estimates without retaliation are also informative. Applying the restrictions of the symmetric four-region model to the estimates averaged over days 1--5 gives $\psi\simeq 0.31$ and $D\simeq 0.02$ under the appreciation-positive convention. The implied effect of average retaliation is approximately twice as large as that of average protection, whereas the effect of differential retaliation is only around one-fifth as large as that of relative tariff treatment. These estimates suggest that the configuration of retaliation may be particularly important for explaining the direction of the effective dollar, but less important for explaining relative exchange-rate movements.
 
 \subsection{Revisiting the 2025 tariff episode}
 \label{sec:episode2025}
 
-The broad depreciation of the dollar during the 2025 tariff escalation appeared at odds with the conventional prediction that an increase in import tariffs appreciates the tariffing country's currency. Our framework suggests two reasons why the exchange-rate response may differ from this prediction. First, when US tariffs are met with retaliation, the dollar can depreciate in effective terms even as average US protection increases. Second, differences in tariff treatment across trading partners can generate substantial bilateral exchange-rate movements independently of the direction of the effective dollar.
-
-We examine these mechanisms using three major tariff announcements in 2025, each of which involved a different configuration of tariff changes. On April~2, the US announced a broad increase in tariffs, with China facing the largest increase. On April~9, the US paused the higher reciprocal tariffs for most trading partners while further increasing tariffs on China. On May~12, the US and China agreed to a substantial bilateral tariff reduction. \Cref{fig:tariffs2025} shows the changes in tariffs faced by each of the three blocs. Despite the reductions in tariffs on most partners on April~9, average US protection increased in both April episodes and decreased in May.
+We apply the historical estimates to three major tariff announcements in 2025, each involving a different configuration of tariff changes. On April~2, the US announced a broad increase in tariffs, with China facing the largest increase. On April~9, the US paused the higher reciprocal tariffs for most trading partners while further increasing tariffs on China. On May~12, the US and China agreed to a substantial bilateral tariff reduction. As shown in \cref{fig:tariffs2025}, average US protection increased following both April announcements and decreased following the May announcement, while relative tariff treatment varied considerably across blocs.
 
 \begin{figure}[!htbp]
 \centering
@@ -154,15 +151,15 @@ We examine these mechanisms using three major tariff announcements in 2025, each
 \label{fig:tariffs2025}
 \end{figure}
 
-We use the transmission coefficients estimated from announcements without retaliation in 2018--20 and apply the restrictions in \cref{prop:retaliation} to construct exchange-rate predictions under alternative configurations of retaliation. We consider three cases: no retaliation, in which none of the blocs matches the changes in US tariffs; broad retaliation, in which all three blocs match the tariff changes they face; and selective retaliation, in which only the majors and China match these changes. The latter two configurations coincide for the May~12 announcement, since the tariff changes were confined to China.
+Using the coefficients estimated from announcements without retaliation in 2018--20 and the restrictions in \cref{prop:retaliation}, we construct exchange-rate predictions under three configurations: no retaliation, broad retaliation in which all three blocs match the tariff changes they face, and selective retaliation in which only the majors and China match these changes. Broad and selective retaliation coincide for the May~12 announcement, since the tariff changes were confined to China.
 
-The exchange-rate movements are measured over the announcement windows described in \cref{app:episode-data} and adjusted for financial developments in the same way as in the historical analysis. We use the transmission coefficients averaged over days 1--5 for the April~2 announcement, $\lambda_{\mathrm{avg}}=0.151$ and $\lambda_{\mathrm{rel}}=0.097$, and the day-1 estimates for the other two announcements, $\lambda_{\mathrm{avg}}=0.121$ and $\lambda_{\mathrm{rel}}=0.070$. No transmission coefficient or retaliation rate is estimated from the 2025 exchange-rate movements.
+Exchange-rate movements are measured over the announcement windows described in \cref{app:episode-data} and adjusted for financial developments as in the historical analysis. We use the coefficients averaged over days 1--5 for April~2, $\lambda_{\mathrm{avg}}=0.151$ and $\lambda_{\mathrm{rel}}=0.097$, and the day-1 estimates for April~9 and May~12, $\lambda_{\mathrm{avg}}=0.121$ and $\lambda_{\mathrm{rel}}=0.070$. Neither the transmission coefficients nor the retaliation configurations are estimated by fitting the 2025 exchange-rate movements.
 
-Consider first the direction of exchange-rate adjustment. The effective dollar, net of its normal comovement with financial variables, depreciated following both April announcements and appreciated following the May announcement. In the absence of retaliation, the estimated average-protection channel predicts the opposite movement in each case. Allowing the main tariff targets to retaliate reverses all three predictions, as the estimated effect of retaliation more than offsets that of average protection.
+Consider first the direction of exchange-rate adjustment. Net of its normal comovement with financial variables, the effective dollar depreciated following both April announcements and appreciated following the May announcement. In the absence of retaliation, the estimated average-protection channel predicts the opposite movement in each case. Allowing the main tariff targets to retaliate reverses all three predictions, because the implied effect of retaliation more than offsets that of average protection.
 
-The relative-treatment channel, meanwhile, helps explain the exchange-rate movements involving China. Since China faced larger tariff increases than the other blocs in April, the model predicts that the dollar should appreciate against the renminbi relative to the other currencies. The opposite is predicted for May, when tariffs on China were reduced. These predictions are consistent with the observed directions of both China-related exchange-rate differentials across all three announcements and hold even in the absence of retaliation. Retaliation is therefore important for explaining the direction of the effective dollar, whereas differences in tariff treatment help explain the direction of relative exchange-rate movements.
+Relative tariff treatment, meanwhile, helps explain the exchange-rate movements involving China. The model predicts that the dollar appreciates against the renminbi relative to the other currencies following both April announcements, and that these relative movements reverse in May. These predictions hold even in the absence of retaliation and match the observed directions of both China-related exchange-rate differentials across all three announcements. Thus, retaliation helps explain the direction of the effective dollar, while relative tariff treatment helps explain the direction of bilateral exchange-rate differentials.
 
-Assessing the magnitudes of these responses is more difficult because announced tariff changes need not be entirely unexpected. For illustration, we scale the announced tariff changes by a common news share within each announcement, including the changes in retaliation that they imply. Based on contemporaneous evidence on tariff expectations, we use news shares of 0.50, 0.75, and 0.25 for the April~2, April~9, and May~12 announcements, respectively \citep{jpmorgan2025,polymarket2025,ing2025}. These values are illustrative calibrations developed after examining the exchange-rate movements, rather than independently identified measures of tariff surprises. The online supplement describes their construction and limitations. The qualitative predictions discussed above do not depend on the particular values of these shares.
+To assess the magnitudes of these responses, we must account for the possibility that some of the announced tariff changes were anticipated. For illustration, we scale tariff changes and the corresponding retaliation by news shares of 0.50, 0.75, and 0.25 for April~2, April~9, and May~12, respectively, based on contemporaneous evidence on tariff expectations \citep{jpmorgan2025,polymarket2025,ing2025}. These shares are common across blocs within each announcement and are illustrative calibrations developed after examining the exchange-rate movements, rather than independently identified tariff surprises. The online supplement documents their construction and limitations. The qualitative predictions above are independent of the particular positive values assigned to these shares.
 
 \begin{figure}[!t]
 \centering
@@ -172,12 +169,10 @@ Assessing the magnitudes of these responses is more difficult because announced 
 \label{fig:fx2025}
 \end{figure}
 
-\Cref{fig:fx2025} compares the observed exchange-rate movements with the predictions under the three retaliation configurations. Under selective retaliation, the predicted effective dollar responses are $-1.25$, $-0.94$, and $1.01$ percent, compared with observed movements of $-1.05$, $-0.92$, and $0.78$ percent. The model is less successful in accounting for the magnitudes of relative exchange-rate movements. The predicted China-related differentials are too small on April~2 and too large on April~9, while the differential between the majors and EM/commodity economies remains poorly explained. In particular, the symmetric benchmark predicts no differential between these two blocs on May~12, since neither experiences a tariff change.
+\Cref{fig:fx2025} compares the observed and predicted exchange-rate movements. Under selective retaliation, the predicted effective dollar responses are $-1.25$, $-0.94$, and $1.01$ percent, compared with observed movements of $-1.05$, $-0.92$, and $0.78$ percent. The model is less successful in accounting for the magnitudes of relative exchange-rate movements: the China-related differentials are underestimated on April~2 and overestimated on April~9, while the differential between the majors and EM/commodity economies remains poorly explained.
 
-Allowing for selective rather than broad retaliation improves the fit of the effective dollar while having little effect on the predicted relative exchange-rate movements. Relative to a benchmark of no exchange-rate movements, the share of squared effective dollar movements accounted for by the model rises from 82 to 97 percent, while the corresponding share for deviations of bloc exchange rates from the effective dollar remains broadly unchanged, at around 54 percent. The improvement in the fit of all nine bilateral exchange-rate movements, from 71 to 78 percent, thus reflects their common component. This is consistent with the mechanism in \cref{prop:retaliation}: changing the retaliation behavior of the EM/commodity bloc affects the effective dollar through $\psi$, but affects relative exchange-rate movements only through $D$, which is small at the historical estimates.
+Selective retaliation improves the fit relative to broad retaliation primarily through the effective dollar. Relative to a benchmark of no exchange-rate movements, the share of squared effective dollar movements accounted for by the model rises from 82 to 97 percent, while the corresponding share for deviations from the effective dollar remains broadly unchanged. This is consistent with the theoretical mechanism: changing the retaliation behavior of the EM/commodity bloc affects the effective dollar through $\psi$ but affects relative exchange-rate movements only through $D$, which is small at the historical estimates.
 
-These quantitative results should be interpreted with caution. The historical coefficients are imprecisely estimated, the tariff surprises are not directly observed, and the symmetric first-order model is a stylized approximation, particularly for tariff changes as large as those of 2025. Moreover, the effective depreciation following the April~2 announcement depends on the financial adjustment: without it, the effective dollar appreciates by 0.26 percent. The improvement in fit under selective retaliation is also modest relative to estimation uncertainty, so the exercise does not strongly distinguish between the two retaliation configurations.
-
-Nevertheless, the historical estimates and their application to the 2025 episode illustrate the distinct roles of retaliation and relative tariff treatment. Retaliation can account for a reversal in the direction of the effective exchange-rate response, while relative treatment continues to account for systematic differences in bilateral exchange-rate movements. Multilateral trade adjustment therefore provides a mechanism through which the dollar can depreciate in effective terms following an increase in US tariffs, without requiring the relative exchange-rate effects of those tariffs to reverse.
+The quantitative results are subject to considerable uncertainty given the imprecision of the historical estimates, the difficulty of measuring tariff surprises, and the use of a symmetric first-order approximation for large tariff changes. Moreover, the effective depreciation following the April~2 announcement depends on the financial adjustment: without it, the effective dollar appreciates by 0.26 percent. The exercise does not strongly distinguish between broad and selective retaliation, nor does it rule out other explanations for the dollar's movements. Rather, it illustrates how the trade adjustment mechanisms developed in this paper can account for effective dollar depreciation alongside heterogeneous bilateral exchange-rate responses.
 
 \FloatBarrier
