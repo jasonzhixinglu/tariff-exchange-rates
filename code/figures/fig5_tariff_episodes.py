@@ -97,20 +97,16 @@ FX_HALF = 0.22   # half-width of the observed marker
 
 
 def fig7():
-    """Observed labels left of the line, selective labels right of it; a selective label close to the observed or the
-    zero line moves above or below its marker, whichever keeps it farther from both lines."""
+    """Observed movements (bars) against predictions under the three retaliation configurations, without value labels."""
     p = rd("predictions").set_index(["event", "scenario", "outcome"])
     q = rd("news_share").set_index("event")["q"]
-    fs_tick, fs_ann = 8.5, 7.5
+    fs_tick = 8.5
     fig, axs = plt.subplots(2, 2, figsize=(FX_W, 5.0))
-    obs, sel = [], []
     for ax, (m, title, (lo, hi)) in zip(axs.flat, MEAS):
         for e, (k, _) in enumerate(EVENTS):
             y = p.loc[(k, "none", m), "observed"]
             ax.plot([e - FX_HALF, e + FX_HALF], [y, y], color=FX_OBS, lw=1.3, solid_capstyle="butt", zorder=3,
                     label="Observed, financially adjusted" if e == 0 else None)
-            obs.append((ax, e, y, ax.annotate(mn(y), (e - FX_HALF, y), (-2, 0), textcoords="offset points", ha="right",
-                                              va="center", fontsize=fs_ann, color=FX_OBS)))
             for j, (n, c, mk, lab) in enumerate(FX_SC):
                 z, u = p.loc[(k, n, m)], e + FX_DX * (j - 1)
                 if z["se"] > 1e-9:
@@ -118,11 +114,6 @@ def fig7():
                     assert lo <= z["lo90"] and z["hi90"] <= hi, (k, n, m)
                 ax.plot(u, z["model"], marker=mk, color=c, mec=c, mew=0, ms=5, ls="", zorder=5,
                         label=lab if e == 0 else None)
-                if n == "selective":
-                    dd = 0.045 * (hi - lo)
-                    dy = max((0, dd, -dd), key=lambda v: (min(abs(z["model"] + v - y), abs(z["model"] + v)), v == 0))
-                    sel.append(ax.annotate(mn(z["model"]), (e + FX_HALF, z["model"]), (2, 7.5 * np.sign(dy)), textcoords="offset points",
-                                ha="left", va="center", fontsize=fs_ann, color=FX_OBS))
         ax.axhline(0.0, color="#9a9a9a", lw=0.5, zorder=0)
         for sp in ax.spines.values():
             sp.set_linewidth(0.6)
@@ -136,21 +127,6 @@ def fig7():
     for ax in axs[:, 0]:
         ax.set_ylabel("% dollar appreciation", fontsize=9)
     fig.tight_layout(h_pad=1.2, w_pad=1.2)
-    # An observed label that would collide with a neighbouring selective label shifts up or down, staying left of its
-    # marker and clear of the confidence intervals.
-    r = fig.canvas.get_renderer()
-    box = lambda t: t.get_window_extent(r).expanded(1.0, 1.1)
-    for ax, e, y, t in obs:
-        others = [o for o in sel if o.axes is ax]
-        for off in ((-2, 0), (-2, 8), (-2, -8)):
-            t.xyann = off
-            if not any(box(t).overlaps(box(o)) for o in others):
-                break
-        else:
-            raise AssertionError((ax.get_title(), e))
-    for ax, e, y, t in obs:  # no label may touch the y axis or another label
-        assert box(t).x0 > ax.get_window_extent(r).x0 + 2, (ax.get_title(), e)
-        assert not any(box(t).overlaps(box(o)) for o in sel + [u[3] for u in obs] if o is not t and o.axes is ax)
     fig.legend(*axs[0, 0].get_legend_handles_labels(), ncol=4, loc="lower center", bbox_to_anchor=(0.5, -0.05),
                fontsize=8.5, handlelength=1.6, columnspacing=1.2, handletextpad=0.4)
     style.save(fig, "fig7_fx2025.pdf")
