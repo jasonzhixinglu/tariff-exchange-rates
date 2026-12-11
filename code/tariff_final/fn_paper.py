@@ -79,20 +79,23 @@ def check():
         want += [r"\lambda_{\mathrm{avg}}=%s" % a, r"\lambda_{\mathrm{rel}}=%s" % b]
     sel = ["%+.2f" % P.loc[(k, "selective", "eff"), "model"] for k, _ in EV]
     obs = ["%+.2f" % P.loc[(k, "none", "eff"), "observed"] for k, _ in EV]
-    want += ["$%s$, $%s$ and $%s$ percent, compared with observed movements of $%s$, $%s$ and $%s$ percent" % tuple(x.lstrip("+") if i not in (2, 5) else x for i, x in enumerate(sel + obs))]
+    want += ["$%s$, $%s$, and $%s$ percent, compared with observed movements of $%s$, $%s$, and $%s$ percent" % tuple(x.lstrip("+") for x in sel + obs)]
     f = lambda c: tuple(round(100 * fit.loc[k, c]) for k in ("selective", "broad"))  # noqa: E731
-    want += ["account for %d and %d percent of the squared movements in the effective dollar, but for %d and %d percent of the squared"
-             " deviations of bloc rates from the effective dollar" % (f("aggregate") + f("cross")),
-             "all nine bloc-level bilateral rates, from %d to %d percent" % f("bilateral")[::-1]]
+    want += ["rises from %d to %d percent" % f("aggregate")[::-1], "all nine bilateral exchange-rate movements, from %d to %d percent" % f("bilateral")[::-1]]
+    assert all(abs(100 * fit.loc[k, "cross"] - 54) < 1.5 for k in ("selective", "broad")), "broadly unchanged, at around 54 percent"
+    want += ["at around 54 percent"]
     assert fit.loc["selective", "cross"] < fit.loc["broad", "cross"]  # "entirely through the effective dollar"
     assert fit.loc["none", "aggregate"] < 0 and fit.loc["none", "bilateral"] < 0
-    want += ["$%+.1f$ and $%.1f$ percentage points on April~2 and April~9" % (tb.loc["apr2", "E"], tb.loc["apr9", "E"])]
+    assert tb.loc["apr9", ["M", "C", "E"]].mean() > 0 > tb.loc["may12", ["M", "C", "E"]].mean()  # average protection up in April, down in May
     want += ["appreciates by %.2f percent" % P.loc[("apr2", "none", "eff"), "observed_unadjusted"]] if "observed_unadjusted" in P else []
     l = lambda s, h: paths.loc[(s, h), "est"]  # noqa: E731
     want += ["appreciates the effective dollar by %.2f percent" % co.loc[("base", "1-5", "lam_avg(0)"), "est"],
-             "more heavily tariffed blocs by %.2f percent" % co.loc[("base", "1-5", "lam_rel(0)"), "est"],
-             "to %.2f percent for average protection and %.2f percent for relative treatment" % (
-                 co.loc[("base", "1-5", "lam_avg(1)"), "est"], co.loc[("base", "1-5", "lam_rel(1)"), "est"])]
+             "relative to the effective dollar, by %.2f percent" % co.loc[("base", "1-5", "lam_rel(0)"), "est"],
+             "falling to %.2f and %.2f, respectively" % (co.loc[("base", "1-5", "lam_avg(1)"), "est"], co.loc[("base", "1-5", "lam_rel(1)"), "est"])]
+    la, lr = (co.loc[("base", "1-5", s), "est"] for s in ("lam_avg(0)", "lam_rel(0)"))
+    D, psi = (la - lr) / 3, 3 * lr + (la - lr) / 3  # N = 4, n = 3
+    want += [r"$\psi\simeq %.2f$ and $D\simeq %.2f$" % (psi, D)]
+    assert 1.8 < psi / la < 2.2 and D / lr < 0.25, (psi / la, D / lr)  # "approximately twice"; D small relative to lambda_rel
     fall = [1 - co.loc[("base", "1-5", s + "(1)"), "est"] / co.loc[("base", "1-5", s + "(0)"), "est"] for s in ("lam_avg", "lam_rel")]
     assert abs(fall[0] - fall[1]) < 0.1, fall  # "fall by broadly similar proportions over days 1--5"
     assert 0.19 <= max(l("lam_rel(0)", h) for h in (8, 9, 10)) <= 0.22

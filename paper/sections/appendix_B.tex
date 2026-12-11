@@ -146,26 +146,51 @@ d\nu_k=-\lambda_{\mathrm{rel}}(0)\,s_j\quad(k\neq j),\qquad
 d\nu_j=-\lambda_{\mathrm{rel}}(0)\,s_j-\frac{\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)}{n}\,s_j=-\lambda_{\mathrm{rel}}(0)\,s_j-D\,s_j.
 \end{equation*}
 
-\paragraph{Exchange-rate responses.} Summing over $j\in\mathcal R$ and adding $A$'s tariffs gives \cref{eq:retal-response}. Averaging over the $n$ partners, with $\sum_k\widetilde t_k=0$ and $\sum_k\gamma_kt_k=n\bar s$, gives $d\nu^E_A=\lambda_{\mathrm{avg}}(0)\bar t-n\lambda_{\mathrm{rel}}(0)\bar s-D\bar s=\lambda_{\mathrm{avg}}(0)\bar t-\psi\bar s$. Subtracting it from \cref{eq:retal-response} gives the deviations in \cref{eq:retal-neer}: the common term $-\lambda_{\mathrm{rel}}(0)\sum_{k\in\mathcal R}t_k$ cancels.
+\paragraph{Exchange-rate responses.} Summing over the retaliating partners and adding $A$'s tariffs gives \cref{eq:retaliation_bilateral}. Averaging over the $n$ partners, with $\sum_k\tilde t_k=0$ and $\sum_k\gamma_kt_k=n\bar s$, gives $d\nu^E_A=\lambda_{\mathrm{avg}}(0)\bar t-n\lambda_{\mathrm{rel}}(0)\bar s-D\bar s=\lambda_{\mathrm{avg}}(0)\bar t-\psi\bar s$, which is \cref{eq:retaliation_average}. Subtracting it from \cref{eq:retaliation_bilateral} gives \cref{eq:retaliation_relative}: the common term $-\lambda_{\mathrm{rel}}(0)\sum_{k\neq A}\gamma_kt_k$ cancels.
 
-\paragraph{Part (i).} Divide $d\nu^E_A$ by $\bar t=n^{-1}\sum_kt_k$. Write $r\equiv\sum_{k\in\mathcal R}t_k/\sum_kt_k$, so that $\lambda^{\mathrm{eff}}_{\mathrm{avg}}=\lambda_{\mathrm{avg}}(0)[1-(\psi/\lambda_{\mathrm{avg}}(0))r]$. If $\psi/\lambda_{\mathrm{avg}}(0)>0$ and $r>0$, the bracket is below one; it is negative if and only if $r>\lambda_{\mathrm{avg}}(0)/\psi$. Under uniform tariffs, $r=|\mathcal R|/n$.
-
-\paragraph{Part (ii).} Project the deviations on $\widetilde t$. Because $\sum_j\widetilde t_j=0$, the constant $\bar s$ drops out, and
+\paragraph{Full matching.} With $\gamma_j=1$ for all $j$, $\sum_{k}t_k=n\bar t$ and $\gamma_jt_j=\bar t+\tilde t_j$, so \cref{eq:retaliation_bilateral} becomes $d\nu_j=[\lambda_{\mathrm{avg}}(0)-n\lambda_{\mathrm{rel}}(0)-D]\bar t+[\lambda_{\mathrm{rel}}(0)-D]\tilde t_j$, which gives \cref{eq:retaliation_full}. Finally,
 \begin{equation*}
-\lambda^{\mathrm{eff}}_{\mathrm{rel}}=\lambda_{\mathrm{rel}}(0)-D\,\frac{\sum_j\widetilde t_j\gamma_jt_j}{\sum_j\widetilde t_j^{\,2}}.
-\end{equation*}
-Retaliator $k$ contributes $-D\,t_k\widetilde t_k/\sum_j\widetilde t_j^{\,2}$. If $D/\lambda_{\mathrm{rel}}(0)>0$, this moves $\lambda^{\mathrm{eff}}_{\mathrm{rel}}$ toward zero when $t_k\widetilde t_k>0$, in particular when $t_k>\bar t$ and $t_k>0$, and away from zero when $t_k\widetilde t_k<0$, in particular when $0<t_k<\bar t$. If the two unilateral coefficients share a sign, $D=[\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)]/n$ has the sign of $\lambda_{\mathrm{rel}}(0)$ if and only if $|\lambda_{\mathrm{avg}}(0)|>|\lambda_{\mathrm{rel}}(0)|$.
-
-\paragraph{Uniform tariffs.} With $t_k=t$, $\widetilde t=0$ and $\bar s=t|\mathcal R|/n$, so \cref{eq:retal-neer} gives $d\nu_j-d\nu^E_A=-Dt(\gamma_j-|\mathcal R|/n)$.
-
-\paragraph{Part (iii).} With $\gamma_j=1$ for all $j$, $\sum_{k}t_k=n\bar t$ and $\gamma_jt_j=\bar t+\widetilde t_j$, so \cref{eq:retal-response} becomes $d\nu_j=[\lambda_{\mathrm{avg}}(0)-n\lambda_{\mathrm{rel}}(0)-D]\bar t+[\lambda_{\mathrm{rel}}(0)-D]\widetilde t_j$. Finally,
-\begin{equation*}
-\lambda_{\mathrm{avg}}(1)+(n-1)\lambda_{\mathrm{rel}}(1)=\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)-KD=0,
+\lambda_{\mathrm{avg}}(1)+(n-1)\lambda_{\mathrm{rel}}(1)=\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)-nD=0,
 \end{equation*}
 and $n-1=N-2$.
 
-\paragraph{Nested-CES coefficients.} Substituting \cref{eq:lambdas} into \cref{eq:Dkappa} gives $D=(\rho-N\rho_D)/[N(N-1)M_N]$ and $\psi=-[(N-1)^2-1]\rho/[N(N-1)M_N]-N\rho_D/[N(N-1)M_N]=-[(N-2)\rho+\rho_D]/[(N-1)M_N]$, using $(N-1)^2-1=N(N-2)$. Under MML, $M_N>0$, so $\psi<0$ and $\lambda_{\mathrm{avg}}(0)<0$, and $\lambda_{\mathrm{avg}}(0)/\psi=(N-1)\rho_D/[\rho_D+(N-2)\rho]$. With a single target $B$ and $\gamma_B\in\{0,1\}$, \cref{eq:retal-response} reproduces the bilateral responses $d\nu_B=(1-\gamma_B)[\lambda_{\mathrm{avg}}(0)+(N-2)\lambda_{\mathrm{rel}}(0)]/(N-1)$ and $d\nu_c=[\lambda_{\mathrm{avg}}(0)-(1+(N-1)\gamma_B)\lambda_{\mathrm{rel}}(0)]/(N-1)$ against a bystander $c$.
+\paragraph{Nested-CES coefficients.} Substituting \cref{eq:lambdas} into \cref{eq:retaliation_coefficients} gives $D=(\rho-N\rho_D)/[N(N-1)M_N]$ and $\psi=-[(N-1)^2-1]\rho/[N(N-1)M_N]-N\rho_D/[N(N-1)M_N]=-[(N-2)\rho+\rho_D]/[(N-1)M_N]$, using $(N-1)^2-1=N(N-2)$, which is \cref{eq:retaliation_nested_ces}. Under MML, $M_N>0$, so $\psi<0$ and $\lambda_{\mathrm{avg}}(0)<0$, and $\lambda_{\mathrm{avg}}(0)/\psi=(N-1)\rho_D/[\rho_D+(N-2)\rho]$. By \cref{eq:retaliation_average}, $d\nu^E_A=\bar t[\lambda_{\mathrm{avg}}(0)-\psi\,\bar s/\bar t]$; for tariff increases, $\bar t>0$, so $A$'s currency depreciates in effective terms if and only if $\bar s/\bar t>\lambda_{\mathrm{avg}}(0)/\psi$, which is \cref{eq:retaliation_threshold}. Under full matching $\bar s=\bar t$, and the condition becomes $\rho_D+(N-2)\rho>(N-1)\rho_D$, that is, $\rho>\rho_D$. For tariff increases without retaliation, $d\nu_j=nD\bar t+\lambda_{\mathrm{rel}}(0)t_j$ with $\lambda_{\mathrm{rel}}(0)=-\rho/(NM_N)<0$, so $A$'s currency appreciates against every partner when $D<0$, that is, when $\rho<N\rho_D$. With a single target $B$ and $\gamma_B\in\{0,1\}$, \cref{eq:retaliation_bilateral} reproduces the bilateral responses $d\nu_B=(1-\gamma_B)[\lambda_{\mathrm{avg}}(0)+(N-2)\lambda_{\mathrm{rel}}(0)]/(N-1)$ and $d\nu_c=[\lambda_{\mathrm{avg}}(0)-(1+(N-1)\gamma_B)\lambda_{\mathrm{rel}}(0)]/(N-1)$ against a bystander $c$.
+
+\subsection{Effective transmission coefficients under selective retaliation}
+\label{app:retaliation-eff}
+
+Under heterogeneous retaliation the responses in \cref{prop:retaliation} are no longer described by two coefficients. Let $\mathcal R\equiv\{j:\gamma_j=1\}$ denote the set of retaliating partners. For $\bar t\neq0$, define the \emph{effective average-protection coefficient} $\lambda^{\mathrm{eff}}_{\mathrm{avg}}\equiv d\nu^E_A/\bar t$, and for $\tilde t\neq0$ the \emph{effective relative-treatment coefficient} $\lambda^{\mathrm{eff}}_{\mathrm{rel}}\equiv\sum_j\tilde t_j(d\nu_j-d\nu^E_A)/\sum_j\tilde t_j^{\,2}$, the coefficient from projecting the deviations from the NEER on relative treatment. Retaliation \emph{attenuates} a coefficient if it shifts the coefficient from its unilateral value toward zero; a sufficiently large shift reverses its sign, in which case its absolute value need not fall.
+
+\begin{proposition}[Effective coefficients]
+\label{prop:retaliation-eff}
+Under the assumptions of \cref{prop:retaliation}:
+\begin{enumerate}[label=(\roman*)]
+\item If $\bar t\neq0$,
+\begin{equation}
+\lambda^{\mathrm{eff}}_{\mathrm{avg}}=\lambda_{\mathrm{avg}}(0)-\psi\,\frac{\sum_{k\in\mathcal R}t_k}{\sum_k t_k}.
+\label{eq:eff-avg}
+\end{equation}
+If $\psi$ has the same sign as $\lambda_{\mathrm{avg}}(0)$ and $\sum_{k\in\mathcal R}t_k/\sum_kt_k>0$, retaliation attenuates average protection, and $\lambda^{\mathrm{eff}}_{\mathrm{avg}}$ has the opposite sign to $\lambda_{\mathrm{avg}}(0)$ if and only if $\sum_{k\in\mathcal R}t_k/\sum_kt_k>\lambda_{\mathrm{avg}}(0)/\psi$. Under uniform tariffs, the ratio equals $|\mathcal R|/n$.
+\item If $\tilde t\neq0$,
+\begin{equation}
+\lambda^{\mathrm{eff}}_{\mathrm{rel}}=\lambda_{\mathrm{rel}}(0)-D\,\frac{\sum_{k\in\mathcal R}t_k\tilde t_k}{\sum_k\tilde t_k^{\,2}}.
+\label{eq:eff-rel}
+\end{equation}
+If $D$ has the same sign as $\lambda_{\mathrm{rel}}(0)$, as when the two unilateral coefficients share a sign and $|\lambda_{\mathrm{avg}}(0)|>|\lambda_{\mathrm{rel}}(0)|$, retaliation by a partner facing an above-average tariff increase ($t_k>\bar t$, $t_k>0$) attenuates relative treatment, whereas retaliation by a partner facing a below-average tariff increase ($0<t_k<\bar t$) amplifies it. The roles reverse if $D$ and $\lambda_{\mathrm{rel}}(0)$ have opposite signs.
+\item Under uniform tariffs, $t_k=t$ for all $k$, $d\nu_j-d\nu^E_A=-D\,t\,(\gamma_j-|\mathcal R|/n)$ although relative treatment is zero.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Divide $d\nu^E_A$ in \cref{eq:retaliation_average} by $\bar t=n^{-1}\sum_kt_k$. Write $r\equiv\sum_{k\in\mathcal R}t_k/\sum_kt_k$, so that $\lambda^{\mathrm{eff}}_{\mathrm{avg}}=\lambda_{\mathrm{avg}}(0)[1-(\psi/\lambda_{\mathrm{avg}}(0))r]$. If $\psi/\lambda_{\mathrm{avg}}(0)>0$ and $r>0$, the bracket is below one; it is negative if and only if $r>\lambda_{\mathrm{avg}}(0)/\psi$. Under uniform tariffs, $r=|\mathcal R|/n$.
+
+(ii) Project the deviations in \cref{eq:retaliation_relative} on $\tilde t$. Because $\sum_j\tilde t_j=0$, the constant $\bar s$ drops out, which gives \cref{eq:eff-rel}. Retaliator $k$ contributes $-D\,t_k\tilde t_k/\sum_j\tilde t_j^{\,2}$. If $D/\lambda_{\mathrm{rel}}(0)>0$, this moves $\lambda^{\mathrm{eff}}_{\mathrm{rel}}$ toward zero when $t_k\tilde t_k>0$, in particular when $t_k>\bar t$ and $t_k>0$, and away from zero when $t_k\tilde t_k<0$, in particular when $0<t_k<\bar t$. If the two unilateral coefficients share a sign, $D=[\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)]/n$ has the sign of $\lambda_{\mathrm{rel}}(0)$ if and only if $|\lambda_{\mathrm{avg}}(0)|>|\lambda_{\mathrm{rel}}(0)|$.
+
+(iii) With $t_k=t$, $\tilde t=0$ and $\bar s=t|\mathcal R|/n$, so \cref{eq:retaliation_relative} gives the result.
+\end{proof}
+
+The effective coefficients are not structural. Under $\boldsymbol\gamma=\mathbf 0$ or $\boldsymbol\gamma=\bone$, the coefficients $\lambda_i(0)$ or $\lambda_i(1)$ describe every bilateral response for any tariff vector. Under heterogeneous retaliation, $\lambda^{\mathrm{eff}}_{\mathrm{avg}}$ and $\lambda^{\mathrm{eff}}_{\mathrm{rel}}$ depend on the tariff vector and do not reproduce each bilateral response, because $\gamma_jt_j-\bar s$ is generally not proportional to $\tilde t_j$. $\lambda^{\mathrm{eff}}_{\mathrm{avg}}$ is undefined when $\bar t=0$, and $\lambda^{\mathrm{eff}}_{\mathrm{rel}}$ under uniform tariffs, although \cref{eq:retaliation_average,eq:retaliation_relative} remain valid. When tariff increases and reductions are mixed, the ratios in \cref{eq:eff-avg,eq:eff-rel} are not shares, and \cref{eq:retaliation_average,eq:retaliation_relative} apply directly.
 
 \subsection{Verification}
 
-The analytical Jacobians and tariff disturbances were checked against centered finite differences of the nonlinear model at symmetric and asymmetric baselines. Closed-form responses were also checked against direct solutions of the linear system, with MML verified at every reported threshold. The expressions in \cref{prop:retaliation} were checked against a direct superposition of tariffs and retaliatory tariffs through cross rates for random coefficients, tariff vectors and retaliation sets with $N$ between 3 and 20, and against the exact linear system of the nested-CES model.
+The analytical Jacobians and tariff disturbances were checked against centered finite differences of the nonlinear model at symmetric and asymmetric baselines. Closed-form responses were also checked against direct solutions of the linear system, with MML verified at every reported threshold. The expressions in \cref{prop:retaliation,prop:retaliation-eff} were checked against a direct superposition of tariffs and retaliatory tariffs through cross rates for random coefficients, tariff vectors and retaliation sets with $N$ between 3 and 20, and against the exact linear system of the nested-CES model.

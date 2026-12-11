@@ -239,10 +239,10 @@ The bilateral bystander threshold, above which the dollar depreciates against th
 
 Two features of the US--China configuration push in opposite directions. The rapid reallocation of trade between China and other suppliers in the earlier US--China trade war \citep{fajgelbaum2024,freund2024,alfaro2023} suggests high cross-origin substitutability in trade flows, which pushes toward dollar weakness against bystanders. China's size and import weight push against the depreciation mechanism: a larger and more heavily weighted target raises the bystander threshold and moves the aggregate terms-of-trade condition toward its conventional sign. A quantitative network model is needed to determine the net sign and the magnitudes. As an interpretation outside the static model, markets may price the tariff configuration expected to persist, in which case expected retaliation would push the dollar in the same direction as realized retaliation.
 
-\section{Empirical robustness for Section~4.2}
+\section{Empirical robustness for Sections~4.2 and~4.3}
 \label{sup:empirical}
 
-This section documents the news-share calibrations of \cref{M-sec:episode} and reports the sensitivity of its estimates to four choices, each changed one at a time with everything else held at the baseline: equal rather than import weights within blocs, no financial adjustment, dating news at the first noon fixing after the announcement rather than by announcement day, and the reference horizon for April~2. Exchange rates are in units of foreign currency per dollar, so positive values denote dollar appreciation. The data, specification and inference are described in \cref{M-app:episode-data}. Under first-fixing dating, $h=0$ already covers the first fixing after the news, so the 2025 windows use the $h=0$ coefficients for April~9 and May~12 and the average over $h=0$--$4$ for April~2, instead of $h=1$ and $h=1$--$5$. The news shares and retaliation configurations are those of the main text throughout; no alternative calibration is considered.
+This section documents the news-share calibrations of \cref{M-sec:episode2025} and reports the sensitivity of the estimates in \cref{M-sec:episode,M-sec:episode2025} to four choices, each changed one at a time with everything else held at the baseline: equal rather than import weights within blocs, no financial adjustment, dating news at the first noon fixing after the announcement rather than by announcement day, and the reference horizon for April~2. Exchange rates are in units of foreign currency per dollar, so positive values denote dollar appreciation. The data, specification and inference are described in \cref{M-app:episode-data}. Under first-fixing dating, $h=0$ already covers the first fixing after the news, so the 2025 windows use the $h=0$ coefficients for April~9 and May~12 and the average over $h=0$--$4$ for April~2, instead of $h=1$ and $h=1$--$5$. The news shares and retaliation configurations are those of the main text throughout; no alternative calibration is considered.
 
 \begin{table}[!htb]
 \centering
@@ -262,7 +262,7 @@ This section documents the news-share calibrations of \cref{M-sec:episode} and r
 
 \vspace{4pt}
 \begin{minipage}{0.95\textwidth}\footnotesize
-\textit{Notes:} Bloc-level estimates of \cref{M-eq:lp-avg,M-eq:lp-rel}; percent dollar appreciation per percentage point of tariff. $\lambda_i(1)=\lambda_i(0)+\delta_i$. Standard errors in parentheses combine the delete-one-event jackknife with the bootstrap variance of the financial loadings (jackknife only without financial adjustment). Multi-day entries average the horizon-specific estimates.
+\textit{Notes:} Bloc-level estimates of \cref{M-eq:empirical_average,M-eq:empirical_relative}; percent dollar appreciation per percentage point of tariff. $\lambda_i(1)=\lambda_i(0)+\delta_i$. Standard errors in parentheses combine the delete-one-event jackknife with the bootstrap variance of the financial loadings (jackknife only without financial adjustment). Multi-day entries average the horizon-specific estimates.
 \end{minipage}
 \end{table}
 
@@ -281,7 +281,7 @@ This section documents the news-share calibrations of \cref{M-sec:episode} and r
 
 \vspace{4pt}
 \begin{minipage}{0.95\textwidth}\footnotesize
-\textit{Notes:} Percent, positive = dollar appreciation. Predictions use \cref{M-eq:retal-response} with the news shares $q=0.50$, $0.75$ and $0.25$. Fit is $1-\sum(\text{observed}-\text{predicted})^2/\sum\text{observed}^2$, relative to predicting no movement, for the effective dollar (aggregate), the deviations of the three bloc rates from the effective dollar (cross; identical to the fit of the three pairwise differentials, which are therefore not counted twice), and the nine bloc-level bilateral movements (bilateral, whose squared error is three times the aggregate plus the cross-sectional error). Observed values differ across variants because of the weights or the financial adjustment.
+\textit{Notes:} Percent, positive = dollar appreciation. Predictions use \cref{M-eq:retaliation_bilateral} with the news shares $q=0.50$, $0.75$ and $0.25$. Fit is $1-\sum(\text{observed}-\text{predicted})^2/\sum\text{observed}^2$, relative to predicting no movement, for the effective dollar (aggregate), the deviations of the three bloc rates from the effective dollar (cross; identical to the fit of the three pairwise differentials, which are therefore not counted twice), and the nine bloc-level bilateral movements (bilateral, whose squared error is three times the aggregate plus the cross-sectional error). Observed values differ across variants because of the weights or the financial adjustment.
 \end{minipage}
 \end{table}
 
