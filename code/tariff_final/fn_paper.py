@@ -83,6 +83,8 @@ def check():
     la, lr = (co.loc[("base", "1-5", s), "est"] for s in ("lam_avg(0)", "lam_rel(0)"))
     D, psi = (la - lr) / 3, 3 * lr + (la - lr) / 3  # N = 4, n = 3
     want += [r"$\psi\simeq %.2f$ and $D\simeq %.2f$" % (psi, D)]
+    want += [r"$\rho/\rho_D\approx %.1f$" % (4 * lr / la)]  # nested CES, N = 4: lam_rel/lam_avg = rho/(N rho_D)
+    assert 1 < 4 * lr / la < 4  # intermediate region rho_D < rho < N rho_D
     assert 1.8 < psi / la < 2.2 and 0.15 < D / lr < 0.25, (psi / la, D / lr)  # "approximately twice"; "around one-fifth"
     fall = [1 - co.loc[("base", "1-5", s + "(1)"), "est"] / co.loc[("base", "1-5", s + "(0)"), "est"] for s in ("lam_avg", "lam_rel")]
     assert abs(fall[0] - fall[1]) < 0.1, fall  # "fall by broadly similar proportions over days 1--5"
