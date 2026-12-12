@@ -1,13 +1,33 @@
-\section{The Linearized System}
+\section{Theoretical Derivations and Proofs}
+\label{app:proofs}
+
+Notation and sign conventions are those of the main text. Unless stated otherwise, derivatives are first order and evaluated at a balanced free-trade baseline.
+
+\subsection{Multilateral adjustment and symmetry}
+\label{app:mml}
+
+\begin{proof}[Proof of \cref{lem:gs}]
+By homogeneity of degree one and Euler's theorem, $\sum_{l\in\mathcal I}\widetilde J_{il}=\TB_i=0$ at the balanced baseline. Since $\chi_A$ is fixed, $J$ is $\widetilde J$ with row and column $A$ deleted. By gross substitutability, $-J$ is a Z-matrix, and for each $i\in\mathcal I_{-A}$
+\begin{equation*}
+(-J)_{ii}-\sum_{l\in\mathcal I_{-A},\,l\neq i}|(-J)_{il}|=\widetilde J_{iA}\geq0,
+\end{equation*}
+with strict inequality for at least one $i$. The diagonal of $-J$ is positive: for $N=2$, $(-J)_{BB}=\widetilde J_{BA}>0$; for $N\geq3$, $(-J)_{ii}=0$ would force the off-diagonal entries of row $i$ to vanish, contradicting irreducibility. Hence $-J$ is an irreducibly diagonally dominant Z-matrix with positive diagonal, and therefore a nonsingular M-matrix whose inverse is entrywise positive \citep[Ch.~6]{berman1994}. In particular, MML holds.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:decomposition}]
+No demand system, free-trade baseline, or stability condition is used. If $PMP'=M$ for every $(N-1)\times(N-1)$ permutation matrix $P$, all diagonal entries of $M$ are equal and all off-diagonal entries are equal, so $M=aI+b\bone\bone'$, with eigenvalue $a+(N-1)b$ on $\operatorname{span}\{\bone\}$ and $a$ on the zero-sum subspace. Writing $-J=a_JI+b_J\bone\bone'$, so that $j_S=a_J+(N-1)b_J$ and $j_D=a_J$, nonsingularity gives
+\begin{equation*}
+(-J)^{-1}=\frac{1}{j_D}I+\frac{1}{N-1}\Big(\frac{1}{j_S}-\frac{1}{j_D}\Big)\bone\bone'.
+\end{equation*}
+Thus $(-J)^{-1}$ and $G^{(A)}$ share the two eigenspaces, and applying them to $t=\bar t\bone+\widetilde t$ gives \cref{eq:decomp}. Since $\omega_{Aj}=1/(N-1)$ and $\bone'\widetilde t=0$, $d\nu^E_A=\lambda_{\mathrm{avg}}\bar t$, and Eqs.~(\ref{eq:decompdev})--(\ref{eq:decompparts}) follow.
+
+For the MML characterization, the off-diagonal entry of $J$ is $-b_J=(j_D-j_S)/(N-1)$, so the sign pattern holds if and only if $j_D\geq j_S$. If $j_D\geq j_S>0$, every entry of $(-J)^{-1}$ above is nonnegative, so MML holds. Conversely, under MML the sign pattern gives $j_D\geq j_S$, nonsingularity gives $j_S\neq0$, and $(-J)^{-1}\bone=\bone/j_S\geq0$ gives $j_S>0$.
+\end{proof}
+
+\subsection{Linearization of the nested-CES model}
 \label{app:linear}
 
-This appendix derives the linear system \cref{eq:JG} of the nested-CES model of \cref{sec:model} and evaluates it at the symmetric benchmark.
-
-\subsection{General linearization}
-
-All derivatives are first-order and evaluated at a balanced free-trade baseline, $\tau_{ij}=0$ and $\TB_i=0$ for every $i\in\mathcal I$. Values are in the common unit of account of \cref{sec:bilateral}, with $v_A=1$. Write $\chi_l=\log v_l$ for $l\in\mathcal I$; then $\nu_j=\log e_{Aj}=\chi_j-\chi_A$, $\nu_A\equiv0$, and $d\log e_{ij}=d\nu_j-d\nu_i$.
-
-The baseline is described by origin shares $b_{ij}$ within $i$'s import bundle ($b_{ii}=0$, $\sum_{j\neq i}b_{ij}=1$), domestic shares of tradable expenditure $h_i$, and incomes $y_i\equiv\tilde I_i$ in the common unit. The share of $i$'s income spent on $j$'s good is $s_{ij}=\alpha_{T,i}(1-h_i)b_{ij}$, and the border value of $i$'s imports from $j$ is $f_{ij}=s_{ij}y_i$; $\eta_i$, $\rho_i$ and $\alpha_{T,i}$ may differ by country. Log-differentiating the price indices of \cref{sec:model}, the demand system \cref{eq:prefs}, income \cref{eq:income} and the trade balance \cref{eq:tb} gives
+Write $\chi_l=\log v_l$ for the log value of currency $l$ in the common unit of account, with $v_A=1$, so that $\nu_j=\chi_j-\chi_A$ and $d\log e_{ij}=d\nu_j-d\nu_i$. The baseline is described by origin shares $b_{ij}$ within $i$'s import bundle ($b_{ii}=0$, $\sum_{j\neq i}b_{ij}=1$), domestic shares of tradable expenditure $h_i$, and incomes $y_i\equiv\tilde I_i$. The share of $i$'s income spent on $j$'s good is $s_{ij}=\alpha_{T,i}(1-h_i)b_{ij}$, and the border value of the corresponding imports is $f_{ij}=s_{ij}y_i$; the parameters $\eta_i$, $\rho_i$ and $\alpha_{T,i}$ may differ across countries. Log-differentiating the price indices, the demand system \cref{eq:prefs}, income \cref{eq:income}, and the trade balance \cref{eq:tb} at $\tau_{ij}=0$ gives
 \begin{equation}
 \begin{aligned}
 dp_{ij}&=d\nu_j-d\nu_i+d\tau_{ij},\qquad dp_{ii}=0,\\
@@ -19,84 +39,167 @@ d\TB_i&=\textstyle\sum_{k\neq i}f_{ki}(d\log s_{ki}+d\log\tilde I_k-d\tau_{ki})-
 \end{aligned}
 \label{eq:linear}
 \end{equation}
-where $dp_{ij}$ is the log change in $i$'s consumer price of $j$'s good in $i$'s currency. At free trade, only the direct revenue term survives in $d\log\tilde I_i$, and $d\log f_{ij}=d\log s_{ij}+d\log\tilde I_i-d\tau_{ij}$. Stacking the trade-balance equations gives the matrices $J$ and $G$ in \cref{eq:JG}.
+where $dp_{ij}$ is the log change in $i$'s consumer price of $j$'s good in $i$'s currency. Stacking the trade-balance equations gives $J$ and $G$ in \cref{eq:JG}. All nested-CES results below are derived from \cref{eq:linear}.
 
-\subsection{The symmetric benchmark}
+\subsection{Exchange-rate adjustment under symmetry}
+\label{app:symmetry}
 
-At the symmetric benchmark the country subscripts on $\eta$, $\rho$ and $\alpha_T$ are dropped; $b_{ij}=1/(N-1)$, $h_i=\alpha_D$, $y_i=1$, and $f_{ij}=s_{ij}=m/(N-1)$ with $m=\alpha_T(1-\alpha_D)$.
+At the symmetric benchmark, $b_{ij}=1/(N-1)$, $h_i=\alpha_D$, $y_i=1$, and $f_{ij}=s_{ij}=m/(N-1)$.
 
-\begin{lemma}[Jacobian at the symmetric baseline]
-\label{lem:jacobian}
-At the symmetric balanced baseline, $\widetilde J_{il}=mM_N/(N-1)$ for $i,l\in\mathcal I$ with $l\neq i$, and $\widetilde J_{ii}=-mM_N$. The reduced matrix $J=(\widetilde J_{il})_{i,l\in\mathcal I_{-A}}$ satisfies
-\begin{equation}
--J=j_S\,(NI-\bone\bone'),\qquad j_S=\frac{mM_N}{N-1},\qquad j_D=Nj_S.
-\label{eq:Jsym}
-\end{equation}
-\end{lemma}
-
-\begin{proof}
-Set $d\tau=0$ in the $\widetilde J$ version of \cref{eq:linear}, so $dp_{ij}=d\chi_j-d\chi_i$ and $d\log\tilde I_i=d\chi_i$. With equal weights and $l\neq i$,
+\begin{proof}[Proof of \cref{thm:main}]
+\emph{Jacobian.} Set $d\tau=0$ in \cref{eq:linear}, so $dp_{ij}=d\chi_j-d\chi_i$ and $d\log\tilde I_i=d\chi_i$. With equal weights and $l\neq i$,
 \begin{gather*}
 \frac{\partial\log P_{Mk}}{\partial\chi_l}=\frac{1-N\delta_{kl}}{N-1},\qquad
-\sum_{j\neq i}d\log s_{ij}=(N-1)(1-\eta)\alpha_D\,d\log P_{Mi},\\
 \frac{\partial}{\partial\chi_l}\sum_{k\neq i}\log s_{ki}=-(1-\rho)\frac{N-2}{N-1}-\frac{(1-\eta)\alpha_D}{N-1},\\
 d\TB_i=\frac{m}{N-1}\Big[\sum_{k\neq i}(d\log s_{ki}+d\chi_k)-(N-1)(1-\eta)\alpha_D\,d\log P_{Mi}-(N-1)\,d\chi_i\Big],
 \end{gather*}
-so that
+using $\sum_{j\neq i}d\log s_{ij}=(N-1)(1-\eta)\alpha_D\,d\log P_{Mi}$. Hence
 \begin{equation*}
-\widetilde J_{il}=\frac{m}{(N-1)^2}\Big[(N-1)-(1-\rho)(N-2)+N\alpha_D(\eta-1)\Big]=\frac{mM_N}{N-1}.
+\widetilde J_{il}=\frac{m}{(N-1)^2}\Big[(N-1)-(1-\rho)(N-2)+N\alpha_D(\eta-1)\Big]=\frac{mM_N}{N-1},\qquad l\neq i,
 \end{equation*}
-Homogeneity of degree one and $\TB_i=0$ give zero row sums, so $\widetilde J_{ii}=-mM_N$. Deleting the numeraire row and column $A$ gives \cref{eq:Jsym}, with eigenvalue $j_S$ on $\operatorname{span}\{\bone\}$ and $Nj_S$ on the zero-sum subspace.
-\end{proof}
-
-The corresponding tariff disturbance follows from \cref{eq:linear} at $d\nu=0$, giving \cref{eq:disturbance} and the eigenvalues in \cref{eq:geigen}. At $d\nu=0$, a change $t=(t_j)_{j\in\mathcal I_{-A}}$, $t_j=d\tau_{Aj}$, in $A$'s tariffs moves only $A$'s import prices and income, so among $A$'s partners only $i$'s exports to $A$ change:
+and zero row sums give $\widetilde J_{ii}=-mM_N$. Deleting row and column $A$,
 \begin{equation}
-d\TB_i\bigg|_{\nu}=f_{Ai}\big(d\log s_{Ai}+d\log\tilde I_A-t_i\big)=\frac{m}{N-1}\Big[-\rho_D\,\bar t-\rho\,(t_i-\bar t)\Big],
+-J=j_S\,(NI-\bone\bone'),\qquad j_S=\frac{mM_N}{N-1},
+\label{eq:Jsym}
+\end{equation}
+with eigenvalue $j_S$ on $\operatorname{span}\{\bone\}$ and $j_D=Nj_S$ on the zero-sum subspace.
+
+\emph{Tariff disturbance.} At $d\nu=0$, a change $t$ in $A$'s tariffs moves only $A$'s import prices and income, so among $A$'s partners only $i$'s exports to $A$ change. Using $d\log P_{MA}=\bar t$, $d\log s_{Ai}=(1-\rho)(t_i-\bar t)+(1-\eta)\alpha_D\bar t$, $d\log\tilde I_A=m\bar t$, and $1-(1-\eta)\alpha_D-m=\rho_D$,
+\begin{equation}
+F_i=f_{Ai}\big(d\log s_{Ai}+d\log\tilde I_A-t_i\big)=\frac{m}{N-1}\Big[-\rho_D\,\bar t-\rho\,(t_i-\bar t)\Big].
 \label{eq:disturbance}
 \end{equation}
-using $d\log P_{MA}=\bar t$, $d\log s_{Ai}=(1-\rho)(t_i-\bar t)+(1-\eta)\alpha_D\bar t$, $d\log\tilde I_A=m\bar t$ and $1-(1-\eta)\alpha_D-m=\rho_D$. Equivalently, $G^{(A)}=\frac{m}{N-1}\big[-\rho I+\frac{\rho-\rho_D}{N-1}\bone\bone'\big]$, with eigenvalues
+Equivalently, $G^{(A)}=\frac{m}{N-1}\big[-\rho I+\frac{\rho-\rho_D}{N-1}\bone\bone'\big]$, with eigenvalues $g_S=-m\rho_D/(N-1)$ and $g_D=-m\rho/(N-1)$, which completes \cref{eq:eigenvalues}.
+
+\emph{MML and coefficients.} The benchmark is invariant to relabeling $A$'s partners, so \cref{prop:decomposition} applies. Since $m>0$, $j_S>0$ if and only if $M_N>0$, in which case $j_D=Nj_S>j_S$; by \cref{prop:decomposition}, MML is therefore equivalent to $M_N>0$. If $\eta\geq1$, every term in the numerator of $M_N$ is nonnegative and the constant is positive, so $M_N>0$. Under MML, $\lambda_{\mathrm{avg}}=g_S/j_S=-\rho_D/M_N$ and $\lambda_{\mathrm{rel}}=g_D/j_D=-\rho/(NM_N)$, which is \cref{eq:lambdas}.
+
+\emph{Two countries.} For $N=2$ the cross-origin margin is inactive, $d\log s_{AB}=(1-\eta)\alpha_D(d\nu_B+d\tau)$, $d\log s_{BA}=-(1-\eta)\alpha_D\,d\nu_B$, $d\log\tilde I_A=m\,d\tau$ and $d\log\tilde I_B=d\nu_B$. Substituting into $\TB_A=f_{BA}-f_{AB}$ gives $d\TB_A=mM_2\,d\nu_B+m\rho_D\,d\tau$, with $M_2=1+2\alpha_D(\eta-1)=\varepsilon_X+\varepsilon_M-1$. Since $J=-\partial\TB_A/\partial\nu_B=-mM_2$, MML is the bilateral Marshall--Lerner condition $M_2>0$, and setting $d\TB_A=0$ gives \cref{eq:twocountry}.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:unilateral}]
+For $t=d\tau\,e_B$, $\bar t=d\tau/(N-1)$, $\widetilde t_B=\frac{N-2}{N-1}d\tau$, and $\widetilde t_c=-\frac{d\tau}{N-1}$. By \cref{eq:lambdas}, $d\nu^E_A=\lambda_{\mathrm{avg}}\bar t$, $d\nu_B=[\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}]\,d\tau/(N-1)$, and $d\nu_c=(\lambda_{\mathrm{avg}}-\lambda_{\mathrm{rel}})\,d\tau/(N-1)$, which is \cref{eq:unilateral}. Under MML, $M_N>0$, and $\rho_D>0$ since $\alpha_D\eta>0$, which gives (i); (ii) follows from the sign of $\rho-N\rho_D$. For (iii), \cref{eq:lambdas} gives $d\nu_j=-[\rho_D\bar t+(\rho/N)(t_j-\bar t)]/M_N$, so for $\bar t>0$
 \begin{equation}
-g_S=-\frac{m\rho_D}{N-1},\qquad g_D=-\frac{m\rho}{N-1},
-\label{eq:geigen}
-\end{equation}
-on $\operatorname{span}\{\bone\}$ and on the zero-sum subspace.
-
-\subsection{The two-country case}
-\label{app:linear-twocountry}
-
-At $N=2$ the margin $(1-\rho)$ is inactive, $dp_{AB}=d\log P_{MA}=d\nu_B+d\tau$ and $dp_{BA}=d\log P_{MB}=-d\nu_B$, so
-\begin{equation*}
-\begin{aligned}
-d\log s_{AB}&=(1-\eta)\alpha_D(d\nu_B+d\tau),&\qquad d\log s_{BA}&=-(1-\eta)\alpha_D\,d\nu_B,\\
-d\log\tilde I_A&=m\,d\tau,&\qquad d\log\tilde I_B&=d\nu_B.
-\end{aligned}
-\end{equation*}
-Substituting into $\TB_A=f_{BA}-f_{AB}$,
-\begin{equation*}
-d\TB_A=m\Big[\big(1+2\alpha_D(\eta-1)\big)d\nu_B+\big(1-m+\alpha_D(\eta-1)\big)d\tau\Big]=mM_2\,d\nu_B+m\rho_D\,d\tau,
-\end{equation*}
-with $M_2=1+2\alpha_D(\eta-1)$ and $\rho_D=1-m+\alpha_D(\eta-1)=\alpha_D\eta+(1-\alpha_D)(1-\alpha_T)$. Setting $d\TB_A=0$ gives \cref{eq:twocountry}.
-
-At the balanced free-trade baseline, the corresponding import and export elasticities satisfy $\varepsilon_X+\varepsilon_M-1=M_2$, so $M_2>0$ is the Marshall--Lerner condition used in \cref{sec:theorem}.
-
-\subsection{Unilateral tariffs}
-\label{app:linear-unilateral}
-
-Here $N\geq3$, the baseline is the symmetric benchmark, and $M_N>0$. For a unilateral tariff, $t=d\tau\,e_B$, and an individual bystander $c$, $\bar t=d\tau/(N-1)$, $\widetilde t_B=\frac{N-2}{N-1}d\tau$ and $\widetilde t_c=-\frac{d\tau}{N-1}$. By \cref{eq:lambdas},
-\begin{equation*}
-\begin{aligned}
-d\nu_B&=\frac{\lambda_{\mathrm{avg}}+(N-2)\lambda_{\mathrm{rel}}}{N-1}\,d\tau=-\frac{N\rho_D+(N-2)\rho}{N(N-1)M_N}\,d\tau,\\
-d\nu_c&=\frac{\lambda_{\mathrm{avg}}-\lambda_{\mathrm{rel}}}{N-1}\,d\tau=\frac{\rho-N\rho_D}{N(N-1)M_N}\,d\tau,\qquad
-d\nu^E_A=\frac{\lambda_{\mathrm{avg}}}{N-1}\,d\tau=-\frac{\rho_D}{(N-1)M_N}\,d\tau,
-\end{aligned}
-\end{equation*}
-which is \cref{eq:unilateral}; $d\nu_c>0$ if and only if $\rho>N\rho_D$. By \cref{eq:disturbance}, the target's and each bystander's disturbances per unit $d\tau$ are
-\begin{equation*}
-F_B=-\frac{m[\rho_D+(N-2)\rho]}{(N-1)^2}<0,\qquad F_c=\frac{m(\rho-\rho_D)}{(N-1)^2},
-\end{equation*}
-the second of which is positive if and only if $\rho>\rho_D$. For a general tariff vector with $\bar t>0$, substituting $\lambda_{\mathrm{avg}}$ and $\lambda_{\mathrm{rel}}$ into $d\nu_j=\lambda_{\mathrm{avg}}\bar t+\lambda_{\mathrm{rel}}(t_j-\bar t)$ shows that $A$ depreciates against partner $j$ if and only if
-\begin{equation}
-\frac{\rho}{N}(\bar t-t_j)>\rho_D\,\bar t\qquad\Longleftrightarrow\qquad\frac{t_j}{\bar t}<1-\frac{N\rho_D}{\rho}.
+d\nu_j>0\qquad\Longleftrightarrow\qquad\frac{\rho}{N}(\bar t-t_j)>\rho_D\,\bar t\qquad\Longleftrightarrow\qquad\frac{t_j}{\bar t}<1-\frac{N\rho_D}{\rho}.
 \label{eq:reltreat}
 \end{equation}
-For any untariffed bystander $c$, $t_c=0$. \Cref{eq:lambdas} therefore gives $d\nu_c=(\lambda_{\mathrm{avg}}-\lambda_{\mathrm{rel}})\bar t$. Under MML and for $\bar t>0$, this response is positive if and only if $\rho>N\rho_D$, for any distribution of tariff increases across the targeted partners.
+For an untariffed bystander, $t_c=0$, and the condition reduces to $\rho>N\rho_D$ for any distribution of tariff increases across the targeted partners.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cor:single}]
+\Cref{eq:single} follows from $\rho_D=1+\alpha_D(\eta-1)-\alpha_T(1-\alpha_D)$. For $\alpha_D\geq1/N$ both terms on its right side are nonnegative, so $N\rho_D\geq\eta$, and bystander depreciation, which requires $\rho>N\rho_D$, requires $\rho>\eta$. With $\rho=\eta=\sigma$, $\rho-N\rho_D=-[\sigma(N\alpha_D-1)+N(1-\alpha_D)(1-\alpha_T)]\leq0$, so $d\nu_c/d\tau\leq0$ under MML by \cref{eq:unilateral}. Since $\sigma>0$ and $\alpha_D<1$, the bracket vanishes if and only if $\alpha_D=1/N$ and $\alpha_T=1$, in which case $M_N=\sigma>0$, so MML holds and $d\nu_c=0$ for every $\sigma>0$.
+\end{proof}
+
+\subsection{Three-region representation}
+\label{app:composite}
+
+The composite bystander $C$ has income $y_C=N-2$, domestic share of tradable expenditure $h_C$ with $(N-1)h_C=N-3+2\alpha_D$, weight $\tfrac12$ on each of $A$ and $B$ in its import nest, tradable share $\alpha_T$, cross-origin elasticity $\rho$, and domestic--import elasticity $\eta_C$; $A$ and $B$ place import weight $\frac{1}{N-1}$ on each other and $\frac{N-2}{N-1}$ on $C$. The composite's tariffs are the common bystander values. The argument compares the two linearized systems at the benchmark; it does not establish that the nonlinear economies coincide at finite tariffs.
+
+\begin{proof}[Proof of \cref{prop:composite}]
+\emph{Step 1: common bystander response.} By \cref{eq:Jsym}, $-J$ has eigenvalues $j_S$ and $Nj_S$, both nonzero when $M_N\neq0$, so \cref{eq:JG} has a unique solution. The baseline and the shock are invariant to permutations of the bystanders, hence so is the solution: $d\nu_c=d\nu_C$ for every bystander $c$. The equilibrium is then determined by $d\TB_B=0$ and $\sum_cd\TB_c=0$ in $(d\nu_B,d\nu_C)$.
+
+\emph{Step 2: aggregation of trade flows.} Summing \cref{eq:tb} over bystanders, intra-bloc flows cancel, so $\sum_c\TB_c$ has the form of $\TB_C=f_{AC}+f_{BC}-f_{CA}-f_{CB}$. At the baseline, $\sum_cf_{Ac}=\sum_cf_{cA}=m\frac{N-2}{N-1}$. In the composite economy, $f_{AC}=m\frac{N-2}{N-1}$ and, since $1-h_C=2(1-\alpha_D)/(N-1)$, $f_{CA}=\alpha_T(1-h_C)\tfrac12(N-2)=m\frac{N-2}{N-1}$, and likewise for $B$; $f_{AB}=f_{BA}=m/(N-1)$ in both economies, and $s_{CA}=s_{cA}=s_{CB}=s_{cB}=m/(N-1)$.
+
+\emph{Step 3: linearized demand and trade balances.} All bystander goods face the common price change $d\nu_C+d\tau_{Ac}$ in $A$, so $A$'s import price index, its common share change $d\log s_{Ac}$, and its income response coincide with those for the composite, and $\sum_cdf_{Ac}=df_{AC}$; the same holds for $B$. Bystander incomes match the composite's because the shares and tariffs coincide. For the bystanders' demand for $A$'s good, measure prices in bystander currency, so other bystanders' goods have $dp=0$, and write $S\equiv dp_{cA}+dp_{cB}$ and $\Delta\equiv dp_{cA}-dp_{cB}$. A bystander's import index moves by $S/(N-1)$ and the composite's by $S/2$, so by \cref{eq:linear}
+\begin{equation*}
+\begin{aligned}
+d\log s_{cA}&=(1-\rho)\frac\Delta2+\Big[(1-\rho)\frac{N-3}{2(N-1)}+(1-\eta)\frac{\alpha_D}{N-1}\Big]S,\\
+d\log s_{CA}&=(1-\rho)\frac\Delta2+(1-\eta_C)h_C\frac S2.
+\end{aligned}
+\end{equation*}
+The $\Delta$ terms coincide, and the $S$ terms coincide if and only if $(1-\eta_C)(N-1)h_C=(1-\rho)(N-3)+2\alpha_D(1-\eta)$, which is \cref{eq:etaC}; the argument for $B$'s good replaces $\Delta$ by $-\Delta$. Hence $\sum_cdf_{cA}=df_{CA}$ and $\sum_cdf_{cB}=df_{CB}$, and the composite economy's linearized conditions coincide with those of Step~1. Imposing $d\nu_c=d\nu_C$ on row $B$ and on the sum of the bystander rows of \cref{eq:Jsym},
+\begin{equation*}
+-J\big|_{(B,C)}=j_S\begin{pmatrix}N-1&-(N-2)\\-(N-2)&2(N-2)\end{pmatrix},\qquad \det=j_S^2N(N-2)\neq0,
+\end{equation*}
+so both systems have the same unique solution for $(d\nu_B,d\nu_C)$. The composite trade weights $\frac{1}{N-1}$ and $\frac{N-2}{N-1}$ reproduce $A$'s NEER. For $N=3$, $C$ is the single bystander.
+\end{proof}
+
+\subsection{Asymmetry and welfare}
+\label{app:asymmetry}
+
+\paragraph{Welfare.} Indirect utility is proportional to $I_A/(P_{TA}^{\alpha_T}P_{NA}^{1-\alpha_T})$, so the welfare change in units of income is $d\log I_A-\alpha_T\,d\log P_{TA}-(1-\alpha_T)\,d\log P_{NA}$. By Shephard's lemma, $\alpha_T\,d\log P_{TA}=\sum_js_{Aj}\,d\log p_{Aj}$; $P_{NA}$ and the domestic tradable's price are fixed in $A$'s currency, and at free trade $d\log p_{Aj}=d\nu_j+d\tau_{Aj}$. By \cref{eq:income}, at free trade $d\log I_A=\sum_js_{Aj}\,d\tau_{Aj}$. Hence
+\begin{equation*}
+\frac{dU_A}{U_A'\,I_A}=\sum_js_{Aj}\,d\tau_{Aj}-\sum_js_{Aj}(d\nu_j+d\tau_{Aj})=-m_A\sum_{j\neq A}b_{Aj}\,d\nu_j,
+\end{equation*}
+with $m_A=\sum_js_{Aj}$ and $b_{Aj}=s_{Aj}/m_A$, which is \cref{eq:welfare}. The cancellation of the tariff terms is first order. Other countries' tariffs affect $A$'s prices and income only through $d\nu$, so \cref{eq:welfare} holds for any tariff vector.
+
+\paragraph{Tariff disturbance under asymmetry.} Let $A$ change its tariffs by $t$, with $\bar t_b=\sum_{j\neq A}b_{Aj}t_j$ and $m_A=\alpha_{T,A}(1-h_A)$. At $d\nu=0$ only $A$'s import prices and income change, so $F_j=f_{Aj}(d\log s_{Aj}+d\log\tilde I_A-t_j)$. By \cref{eq:linear}, $d\log P_{MA}=\bar t_b$, $d\log s_{Aj}=(1-\rho_A)(t_j-\bar t_b)+(1-\eta_A)h_A\bar t_b$, and $d\log\tilde I_A=m_A\bar t_b$. Using $f_{Aj}=M_Ab_{Aj}$,
+\begin{equation}
+F_j=-M_Ab_{Aj}\big[\rho_{D,A}\,\bar t_b+\rho_A(t_j-\bar t_b)\big],\qquad \rho_{D,A}=\eta_Ah_A+(1-h_A)(1-\alpha_{T,A})>0.
+\label{eq:asymdist}
+\end{equation}
+
+\begin{proof}[Proof of \cref{prop:uniform}]
+For $t_j=dt$, \cref{eq:asymdist} gives $F_j=-f_{Aj}\rho_{D,A}\,dt\leq0$, strictly if $f_{Aj}>0$. Under MML, \cref{eq:signrule} gives $d\nu_i\leq0$ for every $i$. If $A$ imports from every partner, $F<0$ and each row of the nonsingular nonnegative matrix $(-J)^{-1}$ has a positive entry, so $d\nu_i<0$ for every $i$; if $J$ is irreducible, $(-J)^{-1}>0$ entrywise, so $d\nu_i<0$ for every $i$ whenever $F\neq0$. By \cref{eq:welfare}, the aggregate terms of trade improve and welfare rises.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:reversal}]
+By \cref{eq:response}, $d\nu=KF$ with $K=(-J)^{-1}$. Premultiplying by $b'$, using $\kappa_j=b'K\mathbf e_j$ and \cref{eq:asymdist},
+\begin{equation}
+b'd\nu=\sum_{j\neq A}\kappa_jF_j
+=-M_A\Big[\rho_{D,A}\bar t_b\sum_{j\neq A}b_{Aj}\kappa_j+\rho_A\sum_{j\neq A}b_{Aj}\kappa_j(t_j-\bar t_b)\Big]
+=-M_A\big[\rho_{D,A}\bar\kappa_A\bar t_b+\rho_A\operatorname{Cov}_b(\kappa_j,t_j)\big],
+\label{eq:bdnu}
+\end{equation}
+which is \cref{eq:asymmetric_decomposition}. For a marginal tariff on $B$, $\bar t_b=b_{AB}\,d\tau$ and $\operatorname{Cov}_b(\kappa_j,t_j)=b_{AB}(\kappa_B-\bar\kappa_A)\,d\tau$, so
+\begin{equation*}
+R_{A|B}=M_Ab_{AB}\big[-\rho_{D,A}\bar\kappa_A+\rho_A(\bar\kappa_A-\kappa_B)\big].
+\end{equation*}
+Under MML, $K$ is nonnegative and nonsingular, so $Kb\geq0$ is nonzero and $\bar\kappa_A=b'Kb>0$ for interior import shares. Since $M_Ab_{AB}>0$, $R_{A|B}>0$ if and only if \cref{eq:aggregate_reversal} holds, and by \cref{eq:welfare} this is necessary and sufficient for a first-order welfare loss.
+\end{proof}
+
+\subsection{Tariff retaliation}
+\label{app:retaliation-eff}
+
+\begin{proof}[Proof of \cref{prop:retaliation}]
+All countries are symmetric, so \cref{prop:decomposition} applies to tariffs imposed by any country with the same coefficients $\lambda_{\mathrm{avg}}(0)$ and $\lambda_{\mathrm{rel}}(0)$. By linearity, $d\nu$ is the sum of the response to $A$'s tariffs, $d\nu_k=\lambda_{\mathrm{avg}}(0)\bar t+\lambda_{\mathrm{rel}}(0)\widetilde t_k$, and the responses to the retaliatory tariffs $s_j\equiv d\tau_{jA}=\gamma_jt_j$.
+
+\emph{One retaliatory tariff.} From $j$'s perspective, $s_j$ is a tariff on one of its $n$ partners, with average protection $s_j/n$ and relative treatment $s_j(n-1)/n$ for $A$ and $-s_j/n$ for every other partner. By \cref{prop:decomposition},
+\begin{equation*}
+d\log e_{jA}=\lambda_{\mathrm{avg}}(0)\frac{s_j}{n}+\lambda_{\mathrm{rel}}(0)\frac{n-1}{n}s_j,\qquad
+d\log e_{jk}=\big[\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)\big]\frac{s_j}{n},\quad k\neq A,j.
+\end{equation*}
+By the cross-rate identity, $\nu_k=\log e_{jk}-\log e_{jA}$ and $\nu_j=-\log e_{jA}$, so $d\nu_k=-\lambda_{\mathrm{rel}}(0)s_j$ for $k\neq j$ and $d\nu_j=-\lambda_{\mathrm{rel}}(0)s_j-Ds_j$.
+
+\emph{Superposition.} Summing over retaliating partners and adding $A$'s tariffs gives \cref{eq:retaliation_bilateral}. Averaging over the $n$ partners, with $\sum_k\widetilde t_k=0$ and $\sum_k\gamma_kt_k=n\bar s$, gives $d\nu^E_A=\lambda_{\mathrm{avg}}(0)\bar t-[n\lambda_{\mathrm{rel}}(0)+D]\bar s$, which is \cref{eq:retaliation_average}. Subtracting it from \cref{eq:retaliation_bilateral} gives \cref{eq:retaliation_relative}, since the common term $-\lambda_{\mathrm{rel}}(0)\sum_k\gamma_kt_k$ cancels.
+
+\emph{Full matching.} With $\gamma_j=1$, $\sum_kt_k=n\bar t$ and $\gamma_jt_j=\bar t+\widetilde t_j$, so \cref{eq:retaliation_bilateral} becomes $d\nu_j=[\lambda_{\mathrm{avg}}(0)-\psi]\bar t+[\lambda_{\mathrm{rel}}(0)-D]\widetilde t_j$, which is \cref{eq:retaliation_full}. Finally, $\lambda_{\mathrm{avg}}(1)+(n-1)\lambda_{\mathrm{rel}}(1)=\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)-nD=0$, which is \cref{eq:retaliation_restriction} since $n-1=N-2$.
+\end{proof}
+
+Substituting \cref{eq:lambdas} into \cref{eq:retaliation_coefficients,eq:retaliation_full}, using $(N-1)^2-1=N(N-2)$, gives \cref{eq:retaliation_nested_ces,eq:retaliation_full_nested}. Under MML, $\lambda_{\mathrm{avg}}(0)<0$ and $\psi<0$, so for $\bar t>0$ \cref{eq:retaliation_average} implies effective depreciation if and only if $\bar s/\bar t>\lambda_{\mathrm{avg}}(0)/\psi$, which is \cref{eq:retaliation_threshold}.
+
+\paragraph{Selective retaliation.} Let $\mathcal R\equiv\{j:\gamma_j=1\}$. Dividing \cref{eq:retaliation_average} by $\bar t\neq0$, and projecting the deviations in \cref{eq:retaliation_relative} on $\widetilde t\neq0$, where $\bar s$ drops out because $\sum_j\widetilde t_j=0$, gives the effective average-protection and relative-treatment coefficients
+\begin{align}
+\lambda^{\mathrm{eff}}_{\mathrm{avg}}&\equiv\frac{d\nu^E_A}{\bar t}=\lambda_{\mathrm{avg}}(0)-\psi\,\frac{\sum_{k\in\mathcal R}t_k}{\sum_k t_k},
+\label{eq:eff-avg}\\
+\lambda^{\mathrm{eff}}_{\mathrm{rel}}&\equiv\frac{\sum_j\widetilde t_j(d\nu_j-d\nu^E_A)}{\sum_j\widetilde t_j^{\,2}}=\lambda_{\mathrm{rel}}(0)-D\,\frac{\sum_{k\in\mathcal R}t_k\widetilde t_k}{\sum_k\widetilde t_k^{\,2}}.
+\label{eq:eff-rel}
+\end{align}
+These coefficients reduce to $\lambda_i(0)$ without retaliation and to $\lambda_i(1)$ under full matching, but under selective retaliation they depend on the tariff vector and on the retaliation configuration. They are therefore not structural transmission coefficients: they do not reproduce each bilateral response, because $\gamma_jt_j-\bar s$ is generally not proportional to $\widetilde t_j$, and \cref{eq:retaliation_relative} shows that selective retaliation moves relative exchange rates by $-D\,t(\gamma_j-|\mathcal R|/n)$ even under uniform tariffs $t_j=t$, when relative treatment is zero.
+
+The analytical expressions in this appendix were verified against numerical derivatives and direct solutions of the model.
+
+\subsection{Real exchange rates}
+\label{sec:real}
+
+Let $P_i=P_{Ti}^{\alpha_T}P_{Ni}^{1-\alpha_T}$ and $q_{Aj}\equiv e_{Aj}P_j/P_A$, so that a rise is a real depreciation of $A$, and let $d\log q^E_A\equiv\frac{1}{N-1}\sum_{j\neq A}d\log q_{Aj}$ at the symmetric benchmark. With $P_{Ni}$ fixed, $d\log P_i=m\,d\log P_{Mi}$, so $d\log q_{Aj}=d\nu_j+m\,(d\log P_{Mj}-d\log P_{MA})$. If $A$ imposes $t$ and its partners impose none, $d\log P_{MA}=d\nu^E_A+\bar t$ and $d\log P_{Mj}=d\nu^E_A-\frac{N}{N-1}d\nu_j$, so
+\begin{equation}
+d\log q_{Aj}=\Big(1-\frac{mN}{N-1}\Big)d\nu_j-m\bar t,
+\label{eq:realapp}
+\end{equation}
+where $-m\bar t$ is the direct effect of the tariff on $A$'s consumer price index. For a unilateral tariff, averaging with \cref{eq:unilateral} gives the real effective response
+\begin{equation}
+\frac{d\log q^E_A}{d\tau}=-\Big(1-\frac{mN}{N-1}\Big)\frac{\rho_D}{(N-1)M_N}-\frac{m}{N-1},
+\label{eq:reer}
+\end{equation}
+which is negative under MML whenever $m\leq(N-1)/N$; this holds under weak home bias, since then $m=\alpha_T(1-\alpha_D)\leq1-\alpha_D\leq(N-1)/N$.
+
+For an untariffed bystander, substituting \cref{eq:unilateral} into \cref{eq:realapp} gives
+\begin{equation*}
+\frac{d\log q_{Ac}}{d\tau}=\frac{H_N(\rho)}{N(N-1)M_N},\qquad
+H_N(\rho)\equiv\Big(1-\frac{mN}{N-1}\Big)(\rho-N\rho_D)-mN\,M_N,
+\end{equation*}
+so under MML the real bilateral response has the sign of $H_N$. Since $M_N$ has slope $(N-2)/(N-1)$ in $\rho$ and $\rho_D$ does not depend on $\rho$, $dH_N/d\rho=1-mN$. In the relevant case $m<1/N$, $H_N$ is increasing with the unique root
+\begin{equation*}
+\rho^*_q(N)=\frac{[(N-1)-mN]N\rho_D+mN[N\alpha_D(\eta-1)+1]}{(N-1)(1-mN)},
+\end{equation*}
+so where MML holds, $A$ depreciates in real terms against an untariffed bystander if and only if $\rho>\rho^*_q(N)$. At the root, $[(N-1)-mN](\rho^*_q-N\rho_D)=mN(N-1)M_N(\rho^*_q)$, so if MML holds at $\rho^*_q$, then $\rho^*_q>N\rho_D$. At the calibration of \cref{fig:geometry}, $m=0.08<1/3$ and $\rho^*_q=4.93$, against the nominal threshold $3\rho_D=3.96$.

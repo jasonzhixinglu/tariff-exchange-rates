@@ -1,196 +1,35 @@
-\section{Proofs}
-\label{app:proofs}
+\section{Empirical Implementation}
+\label{app:episode-data}
 
-Notation and the sign convention are those of the main text; $m\equiv\alpha_T(1-\alpha_D)>0$ at the symmetric benchmark. Unless stated otherwise, derivatives are first-order and evaluated at a balanced free-trade baseline, using the linear system of \cref{app:linear}.
+\subsection{Data and tariff announcements}
+\label{app:data2018}
 
-\subsection{Multilateral adjustment and symmetric partners}
+\paragraph{Exchange rates and blocs.} The panel contains 14 currencies: the euro, yen, pound sterling, Swiss franc, renminbi, Canadian dollar, Mexican peso, Korean won, New Taiwan dollar, Indian rupee, Brazilian real, Australian dollar, Thai baht and Malaysian ringgit. Rates are Federal Reserve H.10 noon buying rates in New York \citep{frbh10}, measured as $x_j=100\log$ of units of currency $j$ per dollar. Within blocs, tariffs and exchange rates are weighted by shares in US goods imports in 2017, the year before the sample, from the IMF's International Merchandise Trade Statistics \citep{imfimts}, with the euro area represented by the EU27. The weights are 0.63 (euro), 0.22 (yen), 0.09 (sterling) and 0.06 (Swiss franc) for the majors, and 0.35 (peso), 0.34 (Canadian dollar), 0.08 (won), 0.06 (rupee), 0.05 (New Taiwan dollar), 0.04 (ringgit), 0.04 (baht), 0.03 (real) and 0.01 (Australian dollar) for EM/commodity economies.
 
-\begin{proof}[Proof of \cref{lem:gs}]
-Free trade is not required. By homogeneity and Euler's theorem, $\sum_{l\in\mathcal I}\widetilde J_{il}=\TB_i=0$ at the balanced baseline. Since $\nu_l=\chi_l-\chi_A$ with $\chi_A$ fixed, $J$ is $\widetilde J$ with row and column $A$ deleted. Its off-diagonal entries are nonnegative, and for each $i\in\mathcal I_{-A}$
-\begin{equation*}
-|J_{ii}|-\sum_{l\in\mathcal I_{-A},\,l\neq i}J_{il}=\widetilde J_{iA}\geq0,
-\end{equation*}
-strictly in at least one row. The diagonal of $-J$ is strictly positive: for $N=2$, $|J_{BB}|=\widetilde J_{BA}>0$; for $N\geq3$, $J_{ii}=0$ would force the nonnegative off-diagonal entries of row $i$ to vanish, contradicting irreducibility. Write $-J=D-H$ with $D=\operatorname{diag}(-J)>0$ and $H\geq0$. The matrix $D^{-1}H$ is nonnegative and irreducible, with every row sum at most one and at least one strictly below one. The spectral radius of an irreducible nonnegative matrix is at most its largest row sum, with equality only if all row sums are equal (Perron--Frobenius), so the spectral radius of $D^{-1}H$ is below one and
-\begin{equation*}
-(-J)^{-1}=(I-D^{-1}H)^{-1}D^{-1}=\sum_{k\geq0}(D^{-1}H)^kD^{-1}\geq0 .
-\end{equation*}
-Hence MML holds. Because $D^{-1}H$ is irreducible, the series is entrywise positive, and $\det(-J)=\det D\cdot\det(I-D^{-1}H)>0$.
-\end{proof}
+\paragraph{Tariff announcements.} Tariff changes $\tau_{j,t}$ are the changes in the average US tariff on goods from partner $j$ implied by each announcement in the corrected event database of \citet{ostry2025}, which contains 39 US event days in 2018--20, 37 with a resolved partner allocation. $R_t$ is the authors' binary retaliation classification, taken from their markers where available and otherwise set to one if China, the European Union or Canada announced a tariff action within seven calendar days.
 
-\begin{proof}[Proof of \cref{prop:decomposition}]
-No demand system, free-trade baseline, or stability condition is used. If $PMP'=M$ for every $(N-1)\times(N-1)$ permutation matrix $P$, conjugating by permutations shows that all diagonal entries are equal and all off-diagonal entries are equal, so $M=aI+b\bone\bone'$, with eigenvalue $a+(N-1)b$ on $\operatorname{span}\{\bone\}$ and $a$ on the zero-sum subspace. For $-J=a_JI+b_J\bone\bone'$ and $G^{(A)}=a_GI+b_G\bone\bone'$ this gives $j_S=a_J+(N-1)b_J$, $j_D=a_J$, $g_S=a_G+(N-1)b_G$ and $g_D=a_G$, and for $j_S,j_D\neq0$
-\begin{equation*}
-(-J)^{-1}=\frac{1}{j_D}I+\frac{1}{N-1}\Big(\frac{1}{j_S}-\frac{1}{j_D}\Big)\bone\bone'.
-\end{equation*}
-Thus $(-J)^{-1}$ and $G^{(A)}$ share the two eigenspaces, and applying them to $t=\bar t\bone+\widetilde t$ gives \cref{eq:decomp}. Partner symmetry makes the baseline flows $f_{Aj}+f_{jA}$ equal across $j$, so $\omega_{Aj}=1/(N-1)$; since $\widetilde t$ sums to zero, $d\nu^E_A=\lambda_{\mathrm{avg}}\bar t$, and Eqs.~(\ref{eq:decompdev})--(\ref{eq:decompparts}) follow directly.
+\paragraph{Timing and controls.} News is dated by announcement day, so the window for $h=0$ runs from the previous day's noon fixing to the announcement day's fixing; for 21 of the 37 announcements this window closes before the news. The control vector $X$ in \cref{eq:empirical_average,eq:empirical_relative} contains four own lags of the dependent variable and, for the effective dollar, the lagged VIX and the lagged US--euro area 10-year yield spread; the bloc regression also includes bloc and date effects.
 
-For the MML characterization, the off-diagonal entry of $J$ is $-b_J=(j_D-j_S)/(N-1)$, so the sign pattern holds if and only if $j_D\geq j_S$. If $j_D\geq j_S>0$, $-J$ is nonsingular and every entry of $(-J)^{-1}$ above is nonnegative, so MML holds. Conversely, under MML the sign pattern gives $j_D\geq j_S$, nonsingularity gives $j_S\neq0$, and $(-J)^{-1}\bone=\bone/j_S\geq0$ gives $j_S>0$.
-\end{proof}
+\subsection{Financial adjustment and inference}
+\label{app:inference}
 
-\subsection{The symmetric nested-CES model}
+\paragraph{Financial adjustment.} For each currency, daily changes are regressed on current and lagged daily changes in two- and ten-year government yield differentials against the United States, the VIX and the S\&P~500, on 2014--21 business days excluding the days around tariff announcements. Partner yields are available for seven of the 14 partners (euro area, Japan, United Kingdom, Switzerland, China, Canada and Australia); the other currencies load on US yields only. The fitted comovement is subtracted from each currency before aggregation. Own-lag controls use unadjusted bloc rates.
 
-The baseline is the symmetric benchmark of \cref{sec:model} with $N\geq3$; for $N=2$, \cref{thm:main} reduces to \cref{eq:twocountry}.
+\paragraph{Inference.} Standard errors combine two variances. The first is the delete-one-event jackknife variance $\frac{G-1}{G}\sum_g(\hat\theta_{(g)}-\bar\theta)^2$ over the $G=49$ event days, which comprise the US announcement days and the days of foreign tariff announcements in the database. The second is the variance of the estimates across 200 block-bootstrap draws of the financial loadings. Confidence intervals at the 90 percent level are $\hat\theta\pm t_{0.95,G-1}\,\mathrm{se}$. Averages over horizons, such as the days 1--5 coefficients, are computed on the full sample and on every replicate and draw.
 
-\begin{proof}[Proof of \cref{thm:main}]
-The benchmark is invariant to relabeling $A$'s partners, so \cref{prop:decomposition} applies, and the eigenvalues \cref{eq:eigenvalues} are those of \cref{lem:jacobian} and \cref{eq:geigen}. Since $m>0$, $j_S=mM_N/(N-1)>0$ if and only if $M_N>0$, and then $j_D=Nj_S>j_S$. By \cref{prop:decomposition}, MML is therefore equivalent to $M_N>0$; if $M_N\leq0$, then $j_S\leq0$ and MML fails. If $\eta\geq1$, then $N\alpha_D(\eta-1)\geq0$ and $(N-2)\rho\geq0$. The constant term in $M_N$ is strictly positive, so $M_N>0$. Given $M_N>0$, dividing \cref{eq:geigen} by the eigenvalues of $-J$ gives $\lambda_{\mathrm{avg}}=-\rho_D/M_N$ and $\lambda_{\mathrm{rel}}=-\rho/(NM_N)$, and \cref{eq:lambdas} is \cref{eq:decomp}.
-\end{proof}
+\Cref{fig:transmission-long} extends \cref{fig:transmission} to 60 business days. At longer horizons the response windows increasingly overlap with later tariff announcements and other news, so these estimates are less informative about the response to a given announcement.
 
-\begin{proof}[Proof of \cref{prop:unilateral}]
-\Cref{eq:unilateral} follows from \cref{eq:lambdas} (\cref{app:linear-unilateral}). Under MML $M_N>0$, and $\rho_D>0$ since $\alpha_D\eta>0$; hence $d\nu^E_A/d\tau<0$ and, since $N\rho_D+(N-2)\rho>0$, $d\nu_B/d\tau<0$. The denominator of $d\nu_c/d\tau$ is positive, so $d\nu_c/d\tau>0$ if and only if $\rho>N\rho_D$, with $d\nu_c=0$ at $\rho=N\rho_D$. For part (iii), \cref{app:linear-unilateral} establishes the bystander result for any
-distribution of tariff increases across the targeted partners. For a general tariff vector with $\bar t>0$, \cref{eq:reltreat} gives the stated condition; when $t_j\geq0$ its left side is nonnegative, so it can hold only if $1-N\rho_D/\rho>0$, that is, $\rho>N\rho_D$, and it then implies $t_j<\bar t$.
-\end{proof}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figC_transmission_long.pdf}
+\caption{Tariff transmission with and without retaliation, 2018--20, up to 60 business days.
+\textit{Notes:} See \cref{fig:transmission}.}
+\label{fig:transmission-long}
+\end{figure}
 
-\begin{proof}[Proof of \cref{cor:single}]
-Since $N\rho_D=N[1+\alpha_D(\eta-1)-\alpha_T(1-\alpha_D)]$, \cref{eq:single} is an identity; under $\alpha_D\geq1/N$ both terms on its right are nonnegative, so $N\rho_D\geq\eta$, and since a bystander depreciation requires $\rho>N\rho_D$ (\cref{prop:unilateral}), it requires $\rho>\eta$. With $\rho=\eta=\sigma$, \cref{eq:unilateral} gives $d\nu_c/d\tau=(\sigma-N\rho_D)/[N(N-1)M_N]$ with $\sigma-N\rho_D=-[\sigma(N\alpha_D-1)+N(1-\alpha_D)(1-\alpha_T)]\leq0$; MML is used only to give $M_N>0$, so $d\nu_c/d\tau\leq0$. Since $\sigma>0$ and $\alpha_D<1$, the bracket vanishes if and only if $\alpha_D=1/N$ and $\alpha_T=1$. At $\alpha_D=1/N$, $N\rho_D-\sigma=(N-1)(1-\alpha_T)$ and $M_N=\sigma>0$, so MML holds for every $\sigma>0$, and $d\nu_c/d\tau=-(1-\alpha_T)/(N\sigma)$, which is negative and tends to zero as $\sigma\to\infty$ if $\alpha_T<1$ and is identically zero if $\alpha_T=1$.
-\end{proof}
+\subsection{The 2025 tariff episode}
+\label{app:data2025}
 
-\Cref{prop:composite} applies to any marginal tariff change that is invariant to permutations of the $N-2$ bystanders and leaves tariffs among bystanders unchanged; the composite's tariffs are the common bystander values. In the three-region economy, $C$ has income $y_C=N-2$, domestic share of tradable expenditure $h_C$ with $(N-1)h_C=N-3+2\alpha_D$, weight $\tfrac12$ on each of $A$ and $B$ in its import nest, tradable share $\alpha_T$, cross-origin elasticity $\rho$, and domestic--import substitution elasticity $\eta_C$; $A$ and $B$ place import weight $\frac{1}{N-1}$ on each other and $\frac{N-2}{N-1}$ on $C$.
+\paragraph{Tariff changes and windows.} Bloc tariff changes aggregate the announced changes in headline US tariff rates with the 2017 import weights. April~2: the announced reciprocal rates, with Canada and Mexico unchanged. April~9: the reduction of reciprocal rates above 10 percent to the 10 percent baseline, and the increase on China from 84 to 125 percent. May~12: the reduction of the US tariff on China from 145 to 30 percent and of China's tariff on the United States from 125 to 10 percent, both $-115$ percentage points. Windows run from the last noon fixing before the announcement to the fixing on April~8, April~10 and May~12, respectively; the April~2 announcement came after that day's fixing, and the May~12 announcement before that day's fixing. The 2025 exchange rates are financially adjusted with the loadings estimated on 2014--21, applied to the 2025 financial data. Prediction intervals apply \cref{eq:retaliation_bilateral} to every jackknife replicate and bootstrap draw of the historical coefficients, holding the news shares fixed.
 
-\begin{proof}[Proof of \cref{prop:composite}]
-The argument compares the two linearized systems at the benchmark; it does not claim that the nonlinear economies coincide at finite tariffs.
-
-\emph{Common bystander response.} By \cref{lem:jacobian}, $-J=j_S(NI-\bone\bone')$ with $j_S=mM_N/(N-1)\neq0$, so \cref{eq:JG} has a unique solution. Baseline and shock are invariant to permutations of the bystanders, hence so is the solution: $d\nu_c=d\nu_C$ for all $c$. The equilibrium is then given by $d\TB_B=0$ and $\sum_cd\TB_c=0$ in $(d\nu_B,d\nu_C)$.
-
-\emph{Composite structure.} Summing \cref{eq:tb} over bystanders, intra-bloc flows cancel, so $\sum_c\TB_c$ has the form of $\TB_C=f_{AC}+f_{BC}-f_{CA}-f_{CB}$. Since all bystander goods face a common price change in $A$ and in $B$, $A$'s and $B$'s demand for the bloc's goods responds as their demand for $C$'s good. It remains to match the bloc's demand for $A$'s and $B$'s goods.
-
-\emph{Flows.} In the $N$-country economy $\sum_cf_{Ac}=\sum_cf_{cA}=m\frac{N-2}{N-1}$; in the composite $f_{AC}=m\frac{N-2}{N-1}$ and, since $1-h_C=2(1-\alpha_D)/(N-1)$, $f_{CA}=\alpha_T(1-h_C)\tfrac12(N-2)=m\frac{N-2}{N-1}$; likewise for $B$, and $f_{AB}=f_{BA}=m/(N-1)$ in both, so $s_{CA}=s_{cA}=m/(N-1)$. All bystander goods face the common price change $d\nu_C+d\tau_{Ac}$ in $A$, so $A$'s import price index, its common share change $d\log s_{Ac}$ and its income response coincide with the composite's, and $\sum_cdf_{Ac}=df_{AC}$; the same holds for $B$. Since $d\log f_{cA}=d\log s_{cA}+d\log\tilde I_c-d\tau_{cA}$ is common across $c$, $\sum_cdf_{cA}=f_{CA}\,d\log f_{cA}$, which fixes $y_C=N-2$. Incomes match because $s_{CA}=s_{cA}$ and $s_{CB}=s_{cB}$, and $d\tau_{cA}=d\tau_{CA}$. The residual share matches because shares sum to one.
-
-\emph{Internal elasticity.} Measure prices in bystander currency, so other bystanders' goods have $dp=0$, and write $S\equiv dp_{cA}+dp_{cB}$ and $D\equiv dp_{cA}-dp_{cB}$. A bystander's import index moves by $S/(N-1)$ and the composite's by $S/2$, so
-\begin{equation*}
-\begin{aligned}
-d\log s_{cA}&=(1-\rho)\frac D2+\Big[(1-\rho)\frac{N-3}{2(N-1)}+(1-\eta)\frac{\alpha_D}{N-1}\Big]S,\\
-d\log s_{CA}&=(1-\rho)\frac D2+(1-\eta_C)h_C\frac S2.
-\end{aligned}
-\end{equation*}
-The $D$ terms coincide; the $S$ terms coincide if and only if $(1-\eta_C)(N-1)h_C=(1-\rho)(N-3)+2\alpha_D(1-\eta)$, which, with $(N-1)h_C=N-3+2\alpha_D$, is \cref{eq:etaC}. The argument for $B$'s good replaces $D$ by $-D$.
-
-\emph{Restricted system.} Imposing $d\nu_c=d\nu_C$ on row $B$ and on the sum of the bystander rows of $-J$,
-\begin{equation*}
--J=j_S\begin{pmatrix}N-1&-(N-2)\\-(N-2)&2(N-2)\end{pmatrix},\qquad \det(-J)=j_S^2N(N-2),
-\end{equation*}
-which for $N\geq3$ is nonsingular if and only if $j_S\neq0$, whatever its sign. With disturbances $F_B$, $F_c$ and $F_C=(N-2)F_c$,
-\begin{equation}
-d\nu_C=\frac{F_B+(N-1)F_c}{Nj_S},\qquad d\nu_B=\frac{2F_B+(N-2)F_c}{Nj_S},
-\label{eq:reducedsol}
-\end{equation}
-the unique solution of both systems. For the unilateral tariff, $F_B+(N-1)F_c=m(\rho-N\rho_D)/(N-1)^2$, so \cref{eq:reducedsol} reproduces the threshold of \cref{prop:unilateral}.
-
-\emph{Equivalence.} The mapped baseline flows and demand responses therefore reproduce the two independent equilibrium conditions for $(d\nu_B,d\nu_C)$. Nonsingularity gives the same unique solution in the original and composite economies, and the composite trade weights reproduce $A$'s NEER. For $N=3$, $C$ is the single bystander.
-\end{proof}
-
-\subsection{Asymmetry and welfare}
-
-\paragraph{Derivation of \cref{eq:welfare}.}
-Indirect utility is proportional to $I_A/(P_{TA}^{\alpha_T}P_{NA}^{1-\alpha_T})$, so the welfare change in units of income is $d\log I_A-\alpha_T\,d\log P_{TA}-(1-\alpha_T)\,d\log P_{NA}$. By Shephard's lemma, $\alpha_T\,d\log P_{TA}=\sum_js_{Aj}\,d\log p_{Aj}$. Under the producer-price normalization $P_{NA}$ and the domestic tradable's price are fixed in $A$'s currency, and at free trade $d\log p_{Aj}=d\nu_j+d\tau_{Aj}$. Income is $I_A=w_AL_A/(1-\sum_j\theta_{Aj}s_{Aj})$ with $\theta_{Aj}=\tau_{Aj}/(1+\tau_{Aj})$; at free trade $\theta_{Aj}=0$ and $d\theta_{Aj}=d\tau_{Aj}$, so share changes drop out and $d\log I_A=\sum_js_{Aj}\,d\tau_{Aj}$. Combining,
-\begin{equation*}
-\frac{dU_A}{U_A'\,I_A}=\sum_js_{Aj}\,d\tau_{Aj}-\sum_js_{Aj}(d\nu_j+d\tau_{Aj})=-m_A\sum_{j\neq A}b_{Aj}\,d\nu_j,
-\end{equation*}
-with $m_A=\sum_js_{Aj}$ and $b_{Aj}=s_{Aj}/m_A$. The tariff terms cancel because $\tau_{Aj}=0$ at the baseline; the cancellation is first order only. Other countries' tariffs enter $A$'s prices and income only through $d\nu$, so the formula holds for any tariff vector.
-
-\begin{proof}[Proof of \cref{prop:uniform}]
-Use \cref{eq:linear} with country-specific $\eta_i$, $\rho_i$ and $\alpha_{T,i}$, so $s_{Aj}=\alpha_{T,A}(1-h_A)b_{Aj}$ and $m_A=\alpha_{T,A}(1-h_A)$. At $d\nu=0$, no country other than $A$ faces a price change, so $F_j=f_{Aj}(d\log s_{Aj}+d\log\tilde I_A-dt)$. In $A$, $dp_{Aj}=dt$ for every $j$, so $d\log P_{MA}=dt$, the cross-origin term vanishes, $d\log s_{Aj}=(1-\eta_A)h_A\,dt$ and $d\log\tilde I_A=m_A\,dt$. Hence
-\begin{equation*}
-F_j=f_{Aj}\big[(1-\eta_A)h_A+\alpha_{T,A}(1-h_A)-1\big]dt=-f_{Aj}\,\rho_{D,A}\,dt,\qquad \rho_{D,A}\equiv\eta_Ah_A+(1-h_A)(1-\alpha_{T,A})>0,
-\end{equation*}
-so $F_j\leq0$, strictly if $f_{Aj}>0$. Under MML, \cref{eq:signrule} gives $d\nu_i\leq0$ for every $i$. If $A$ imports from every partner, $F<0$, and each row of the nonsingular nonnegative $(-J)^{-1}$ has a positive entry, so $d\nu_i<0$ for every $i$; if $J$ is irreducible, $(-J)^{-1}>0$ entrywise (\cref{lem:gs}), so $d\nu_i<0$ for every $i$ whenever $F\neq0$. By \cref{eq:welfare}, the welfare change $-m_A\sum_jb_{Aj}d\nu_j$ is positive, and the aggregate terms of trade improve for the same reason.
-\end{proof}
-
-\begin{proof}[Proof of \cref{prop:reversal}]
-At the balanced free-trade baseline, the change in the log import price index of country $A$ at unchanged exchange rates is $\bar t_b=\sum_{j\neq A}b_{Aj}t_j$. The corresponding change in import expenditure at border prices from partner $j$ is
-\begin{equation}
-d\log f_{Aj}=-\rho_{D,A}\bar t_b-\rho_A(t_j-\bar t_b).
-\end{equation}
-The first term captures expenditure diversion toward domestic goods, while the second captures expenditure switching across foreign suppliers. Since $f_{Aj}=M_A b_{Aj}$, the tariff-induced trade-balance disturbance in country $j$ is
-\begin{equation}
-F_j=-M_A b_{Aj}\left[\rho_{D,A}\bar t_b+\rho_A(t_j-\bar t_b)\right].
-\end{equation}
-
-Let $F=(F_j)_{j\neq A}$. The equilibrium exchange-rate adjustment is given by $d\nu=KF$, where $K=(-J)^{-1}$. Premultiplying by $b'$ and using $\kappa_j=b'K\mathbf e_j$ yields
-\begin{align}
-b'd\nu
-&=\sum_{j\neq A}\kappa_j F_j \\
-&=-M_A\left[\rho_{D,A}\bar t_b\sum_{j\neq A}b_{Aj}\kappa_j+\rho_A\sum_{j\neq A}b_{Aj}\kappa_j(t_j-\bar t_b)\right] \\
-&=-M_A\left[\rho_{D,A}\bar\kappa_A\bar t_b+\rho_A\operatorname{Cov}_b(\kappa_j,t_j)\right],\label{eq:bdnu}
-\end{align}
-which establishes \cref{eq:asymmetric_decomposition}.
-
-For a marginal tariff on a single partner $B$, we have $\bar t_b=b_{AB}\,d\tau$ and
-\begin{equation}
-\operatorname{Cov}_b(\kappa_j,t_j)=b_{AB}(\kappa_B-\bar\kappa_A)\,d\tau.
-\end{equation}
-Dividing \cref{eq:bdnu} by $d\tau$ gives the response per unit tariff increase.
-\begin{equation}
-R_{A|B}=M_A b_{AB}\left[-\rho_{D,A}\bar\kappa_A+\rho_A(\bar\kappa_A-\kappa_B)\right].
-\end{equation}
-Under MML, $K$ is nonnegative and nonsingular, so $\bar\kappa_A=b'Kb>0$ given interior import shares. Since $M_A b_{AB}>0$, it follows that $R_{A|B}>0$ if and only if
-\begin{equation}
-\rho_A\left(1-\frac{\kappa_B}{\bar\kappa_A}\right)>\rho_{D,A}.
-\end{equation}
-By \cref{eq:welfare}, this condition is necessary and sufficient for a first-order welfare loss, completing the proof.
-\end{proof}
-
-\subsection{Proof of \texorpdfstring{\cref{prop:retaliation}}{Proposition 4.1}}
-
-All $N$ countries are symmetric, so \cref{prop:decomposition} applies to tariffs imposed by any country, with the same coefficients $\lambda_{\mathrm{avg}}(0)$ and $\lambda_{\mathrm{rel}}(0)$. By linearity, $d\nu$ is the sum of the response to $A$'s tariffs $t$ and the responses to the retaliatory tariffs $s_j\equiv d\tau_{jA}=\gamma_jt_j$.
-
-\paragraph{$A$'s tariffs.} By \cref{prop:decomposition}, $d\nu_k=\lambda_{\mathrm{avg}}(0)\bar t+\lambda_{\mathrm{rel}}(0)\widetilde t_k$.
-
-\paragraph{One retaliatory tariff.} Partner $j$ raises its tariff on $A$ by $s_j$. From $j$'s perspective this is a unilateral tariff on one of its $n$ partners, with average protection $s_j/n$ and relative treatment $s_j(n-1)/n$ for $A$ and $-s_j/n$ for every other partner $k\neq j$. Applying \cref{prop:decomposition} to $j$,
-\begin{equation*}
-d\log e_{jA}=\lambda_{\mathrm{avg}}(0)\frac{s_j}{n}+\lambda_{\mathrm{rel}}(0)\frac{n-1}{n}s_j,\qquad
-d\log e_{jk}=\big[\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)\big]\frac{s_j}{n},\quad k\neq A,j.
-\end{equation*}
-By the cross-rate identity, $\nu_k=\log e_{Ak}=\log e_{jk}-\log e_{jA}$ and $\nu_j=-\log e_{jA}$. Hence
-\begin{equation*}
-d\nu_k=-\lambda_{\mathrm{rel}}(0)\,s_j\quad(k\neq j),\qquad
-d\nu_j=-\lambda_{\mathrm{rel}}(0)\,s_j-\frac{\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)}{n}\,s_j=-\lambda_{\mathrm{rel}}(0)\,s_j-D\,s_j.
-\end{equation*}
-
-\paragraph{Exchange-rate responses.} Summing over the retaliating partners and adding $A$'s tariffs gives \cref{eq:retaliation_bilateral}. Averaging over the $n$ partners, with $\sum_k\tilde t_k=0$ and $\sum_k\gamma_kt_k=n\bar s$, gives $d\nu^E_A=\lambda_{\mathrm{avg}}(0)\bar t-n\lambda_{\mathrm{rel}}(0)\bar s-D\bar s=\lambda_{\mathrm{avg}}(0)\bar t-\psi\bar s$, which is \cref{eq:retaliation_average}. Subtracting it from \cref{eq:retaliation_bilateral} gives \cref{eq:retaliation_relative}: the common term $-\lambda_{\mathrm{rel}}(0)\sum_{k\neq A}\gamma_kt_k$ cancels.
-
-\paragraph{Full matching.} With $\gamma_j=1$ for all $j$, $\sum_{k}t_k=n\bar t$ and $\gamma_jt_j=\bar t+\tilde t_j$, so \cref{eq:retaliation_bilateral} becomes $d\nu_j=[\lambda_{\mathrm{avg}}(0)-n\lambda_{\mathrm{rel}}(0)-D]\bar t+[\lambda_{\mathrm{rel}}(0)-D]\tilde t_j$, which gives \cref{eq:retaliation_full}. Finally,
-\begin{equation*}
-\lambda_{\mathrm{avg}}(1)+(n-1)\lambda_{\mathrm{rel}}(1)=\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)-nD=0,
-\end{equation*}
-and $n-1=N-2$.
-
-\paragraph{Nested-CES coefficients.} Substituting \cref{eq:lambdas} into \cref{eq:retaliation_coefficients} gives $D=(\rho-N\rho_D)/[N(N-1)M_N]$ and $\psi=-[(N-1)^2-1]\rho/[N(N-1)M_N]-N\rho_D/[N(N-1)M_N]=-[(N-2)\rho+\rho_D]/[(N-1)M_N]$, using $(N-1)^2-1=N(N-2)$, which is \cref{eq:retaliation_nested_ces}. Under MML, $M_N>0$, so $\psi<0$ and $\lambda_{\mathrm{avg}}(0)<0$, and $\lambda_{\mathrm{avg}}(0)/\psi=(N-1)\rho_D/[\rho_D+(N-2)\rho]$. By \cref{eq:retaliation_average}, $d\nu^E_A=\bar t[\lambda_{\mathrm{avg}}(0)-\psi\,\bar s/\bar t]$; for tariff increases, $\bar t>0$, so $A$'s currency depreciates in effective terms if and only if $\bar s/\bar t>\lambda_{\mathrm{avg}}(0)/\psi$, which is \cref{eq:retaliation_threshold}. Under full matching $\bar s=\bar t$, and the condition becomes $\rho_D+(N-2)\rho>(N-1)\rho_D$, that is, $\rho>\rho_D$. Substituting into \cref{eq:retaliation_full}, $\lambda_{\mathrm{avg}}(1)=-\rho_D/M_N+[(N-2)\rho+\rho_D]/[(N-1)M_N]=(N-2)(\rho-\rho_D)/[(N-1)M_N]$ and $\lambda_{\mathrm{rel}}(1)=-\rho/(NM_N)-(\rho-N\rho_D)/[N(N-1)M_N]=-(\rho-\rho_D)/[(N-1)M_N]$, which is \cref{eq:retaliation_full_nested}. For tariff increases without retaliation, $d\nu_j=nD\bar t+\lambda_{\mathrm{rel}}(0)t_j$ with $\lambda_{\mathrm{rel}}(0)=-\rho/(NM_N)<0$, so $A$'s currency appreciates against every partner when $D<0$, that is, when $\rho<N\rho_D$. With a single target $B$ and $\gamma_B\in\{0,1\}$, \cref{eq:retaliation_bilateral} reproduces the bilateral responses $d\nu_B=(1-\gamma_B)[\lambda_{\mathrm{avg}}(0)+(N-2)\lambda_{\mathrm{rel}}(0)]/(N-1)$ and $d\nu_c=[\lambda_{\mathrm{avg}}(0)-(1+(N-1)\gamma_B)\lambda_{\mathrm{rel}}(0)]/(N-1)$ against a bystander $c$.
-
-\subsection{Effective transmission coefficients under selective retaliation}
-\label{app:retaliation-eff}
-
-Under heterogeneous retaliation the responses in \cref{prop:retaliation} are no longer described by two coefficients. Let $\mathcal R\equiv\{j:\gamma_j=1\}$ denote the set of retaliating partners. For $\bar t\neq0$, define the \emph{effective average-protection coefficient} $\lambda^{\mathrm{eff}}_{\mathrm{avg}}\equiv d\nu^E_A/\bar t$, and for $\tilde t\neq0$ the \emph{effective relative-treatment coefficient} $\lambda^{\mathrm{eff}}_{\mathrm{rel}}\equiv\sum_j\tilde t_j(d\nu_j-d\nu^E_A)/\sum_j\tilde t_j^{\,2}$, the coefficient from projecting the deviations from the NEER on relative treatment. Retaliation \emph{attenuates} a coefficient if it shifts the coefficient from its unilateral value toward zero; a sufficiently large shift reverses its sign, in which case its absolute value need not fall.
-
-\begin{proposition}[Effective coefficients]
-\label{prop:retaliation-eff}
-Under the assumptions of \cref{prop:retaliation}:
-\begin{enumerate}[label=(\roman*)]
-\item If $\bar t\neq0$,
-\begin{equation}
-\lambda^{\mathrm{eff}}_{\mathrm{avg}}=\lambda_{\mathrm{avg}}(0)-\psi\,\frac{\sum_{k\in\mathcal R}t_k}{\sum_k t_k}.
-\label{eq:eff-avg}
-\end{equation}
-If $\psi$ has the same sign as $\lambda_{\mathrm{avg}}(0)$ and $\sum_{k\in\mathcal R}t_k/\sum_kt_k>0$, retaliation attenuates average protection, and $\lambda^{\mathrm{eff}}_{\mathrm{avg}}$ has the opposite sign to $\lambda_{\mathrm{avg}}(0)$ if and only if $\sum_{k\in\mathcal R}t_k/\sum_kt_k>\lambda_{\mathrm{avg}}(0)/\psi$. Under uniform tariffs, the ratio equals $|\mathcal R|/n$.
-\item If $\tilde t\neq0$,
-\begin{equation}
-\lambda^{\mathrm{eff}}_{\mathrm{rel}}=\lambda_{\mathrm{rel}}(0)-D\,\frac{\sum_{k\in\mathcal R}t_k\tilde t_k}{\sum_k\tilde t_k^{\,2}}.
-\label{eq:eff-rel}
-\end{equation}
-If $D$ has the same sign as $\lambda_{\mathrm{rel}}(0)$, as when the two unilateral coefficients share a sign and $|\lambda_{\mathrm{avg}}(0)|>|\lambda_{\mathrm{rel}}(0)|$, retaliation by a partner facing an above-average tariff increase ($t_k>\bar t$, $t_k>0$) attenuates relative treatment, whereas retaliation by a partner facing a below-average tariff increase ($0<t_k<\bar t$) amplifies it. The roles reverse if $D$ and $\lambda_{\mathrm{rel}}(0)$ have opposite signs.
-\item Under uniform tariffs, $t_k=t$ for all $k$, $d\nu_j-d\nu^E_A=-D\,t\,(\gamma_j-|\mathcal R|/n)$ although relative treatment is zero.
-\end{enumerate}
-\end{proposition}
-
-\begin{proof}
-(i) Divide $d\nu^E_A$ in \cref{eq:retaliation_average} by $\bar t=n^{-1}\sum_kt_k$. Write $r\equiv\sum_{k\in\mathcal R}t_k/\sum_kt_k$, so that $\lambda^{\mathrm{eff}}_{\mathrm{avg}}=\lambda_{\mathrm{avg}}(0)[1-(\psi/\lambda_{\mathrm{avg}}(0))r]$. If $\psi/\lambda_{\mathrm{avg}}(0)>0$ and $r>0$, the bracket is below one; it is negative if and only if $r>\lambda_{\mathrm{avg}}(0)/\psi$. Under uniform tariffs, $r=|\mathcal R|/n$.
-
-(ii) Project the deviations in \cref{eq:retaliation_relative} on $\tilde t$. Because $\sum_j\tilde t_j=0$, the constant $\bar s$ drops out, which gives \cref{eq:eff-rel}. Retaliator $k$ contributes $-D\,t_k\tilde t_k/\sum_j\tilde t_j^{\,2}$. If $D/\lambda_{\mathrm{rel}}(0)>0$, this moves $\lambda^{\mathrm{eff}}_{\mathrm{rel}}$ toward zero when $t_k\tilde t_k>0$, in particular when $t_k>\bar t$ and $t_k>0$, and away from zero when $t_k\tilde t_k<0$, in particular when $0<t_k<\bar t$. If the two unilateral coefficients share a sign, $D=[\lambda_{\mathrm{avg}}(0)-\lambda_{\mathrm{rel}}(0)]/n$ has the sign of $\lambda_{\mathrm{rel}}(0)$ if and only if $|\lambda_{\mathrm{avg}}(0)|>|\lambda_{\mathrm{rel}}(0)|$.
-
-(iii) With $t_k=t$, $\tilde t=0$ and $\bar s=t|\mathcal R|/n$, so \cref{eq:retaliation_relative} gives the result.
-\end{proof}
-
-The effective coefficients are not structural. Under $\boldsymbol\gamma=\mathbf 0$ or $\boldsymbol\gamma=\bone$, the coefficients $\lambda_i(0)$ or $\lambda_i(1)$ describe every bilateral response for any tariff vector. Under heterogeneous retaliation, $\lambda^{\mathrm{eff}}_{\mathrm{avg}}$ and $\lambda^{\mathrm{eff}}_{\mathrm{rel}}$ depend on the tariff vector and do not reproduce each bilateral response, because $\gamma_jt_j-\bar s$ is generally not proportional to $\tilde t_j$. $\lambda^{\mathrm{eff}}_{\mathrm{avg}}$ is undefined when $\bar t=0$, and $\lambda^{\mathrm{eff}}_{\mathrm{rel}}$ under uniform tariffs, although \cref{eq:retaliation_average,eq:retaliation_relative} remain valid. When tariff increases and reductions are mixed, the ratios in \cref{eq:eff-avg,eq:eff-rel} are not shares, and \cref{eq:retaliation_average,eq:retaliation_relative} apply directly.
-
-\subsection{Verification}
-
-The analytical Jacobians and tariff disturbances were checked against centered finite differences of the nonlinear model at symmetric and asymmetric baselines. Closed-form responses were also checked against direct solutions of the linear system, with MML verified at every reported threshold. The expressions in \cref{prop:retaliation,prop:retaliation-eff} were checked against a direct superposition of tariffs and retaliatory tariffs through cross rates for random coefficients, tariff vectors and retaliation sets with $N$ between 3 and 20, and against the exact linear system of the nested-CES model.
+\paragraph{News shares.} The news share is the unexpected tariff change divided by the announced change; it scales both the US tariff changes and the corresponding retaliation. For April~2, \citet{jpmorgan2025} reports a US effective tariff rate of 5.4 percent before the announcement, pre-announcement estimates of 12.6--22.5 percent for the rate after it, and about 25 percent after it. The midpoint implies $(25-17.55)/(25-5.4)\approx0.38$, and the range implies 0.13--0.63. We use 0.50 because a Goldman Sachs investor survey discussed in the same report found that only 65 percent of investors expected reciprocal tariffs to be imposed, and only 10--15 percent of those an increase of 15 percentage points or more. For April~9, a Polymarket newsletter of April~8 reported a 25 percent probability that any of the new tariffs would be paused that day \citep{polymarket2025}, which implies 0.75 in a binary pause/no-pause model. This evidence is less direct: the contract concerns an earlier deadline than the actual announcement and does not capture the simultaneous escalation against China. For May~12, \citet{ing2025} report that many market participants expected US tariffs on China to fall from 145 percent to around 50--60 percent rather than the announced 30 percent, which implies $(50-30)/115$ to $(60-30)/115$, about 0.17--0.26, and we use 0.25. The three sources refer to different tariff measures: the aggregate effective rate, the probability of a pause, and the headline rate on China. The values are illustrative calibrations based on this evidence about tariff expectations, not formally identified tariff surprises.

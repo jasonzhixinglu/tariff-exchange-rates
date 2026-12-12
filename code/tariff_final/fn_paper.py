@@ -1,9 +1,7 @@
-"""Paper outputs of the final empirical analysis: online-supplement tables and a check of the numbers quoted in Section 4.
+"""Paper outputs of the final empirical analysis: the 2025 tariff table and a check of the numbers quoted in Section 4.
 
-  paper/tables/tabS_coef.tex   historical coefficients under the baseline and three robustness variants
-  paper/tables/tabS_2025.tex   2025 effective-dollar predictions and fit measures under each variant
   paper/tables/tab_tariffs2025.tex   announced 2025 US tariff changes by bloc and average protection (Section 4.3)
-check() recomputes every number quoted in paper/sections/tradewars.tex and appendix_C.tex from data/tariff_final/results
+check() recomputes every number quoted in paper/sections/tradewars.tex and appendix_B.tex from data/tariff_final/results
 and fails if the text does not contain it.
 """
 import os
@@ -15,8 +13,6 @@ import pandas as pd
 import fn_calib as K
 
 PAPER = os.path.join(K.C.ROOT, "paper")
-VAR = [("base", "Baseline"), ("equal", "Equal weights within blocs"), ("unadj", "No financial adjustment"),
-       ("fix", "Dated by first fixing"), ("ref1", "Day-1 coefficients for April~2")]
 EV = [("apr2", "April 2"), ("apr9", "April 9"), ("may12", "May 12")]
 
 
@@ -37,27 +33,6 @@ def write(name, text):
 
 
 def tables():
-    c = rd("robust_coef").set_index(["variant", "ref", "stat"])
-    st = [("lam_avg(0)", r"$\lambda_{\mathrm{avg}}(0)$"), ("lam_avg(1)", r"$\lambda_{\mathrm{avg}}(1)$"), ("del_avg", r"$\delta_{\mathrm{avg}}$"),
-          ("lam_rel(0)", r"$\lambda_{\mathrm{rel}}(0)$"), ("lam_rel(1)", r"$\lambda_{\mathrm{rel}}(1)$"), ("del_rel", r"$\delta_{\mathrm{rel}}$")]
-    rows = []
-    for k, lab in st:
-        e = [f(c.loc[(v, r, k), "est"], 3) for v, _ in VAR[:4] for r in ("day 1", "1-5")]
-        s = ["(%.3f)" % c.loc[(v, r, k), "se"] for v, _ in VAR[:4] for r in ("day 1", "1-5")]
-        rows += [lab + " & " + " & ".join(e) + r" \\", " & " + " & ".join(s) + r" \\[2pt]"]
-    write("tabS_coef.tex", "\n".join(rows) + "\n")
-    p, ft = rd("robust_2025"), rd("robust_fit").set_index(["variant", "scenario"])
-    p = p[p["outcome"] == "eff"].set_index(["variant", "event", "scenario"])
-    rows = []
-    for v, lab in VAR:
-        rows.append(r"\multicolumn{5}{l}{\textit{%s}} \\" % lab)
-        for k, nm in EV:
-            o = p.loc[(v, k, "none"), "observed"]
-            m = [f(p.loc[(v, k, s), "model"]) for s in K.SCEN]
-            rows.append(r"\quad %s & %s & %s \\" % (nm, f(o), " & ".join(m)) + "")
-        fits = ["%s/%s/%s" % tuple(f(ft.loc[(v, s), x], 2, False) for x in ("aggregate", "cross", "bilateral")) for s in K.SCEN]
-        rows.append(r"\quad Fit: aggregate/cross/bilateral & & %s \\[3pt]" % " & ".join(fits))
-    write("tabS_2025.tex", "\n".join(rows).replace(" & & ", " & & ") + "\n")
     tb = rd("tariffs_bloc").set_index("event")
     avg = tb[["M", "C", "E"]].mean(axis=1)  # equal-weighted average protection, from the unrounded bloc changes
     assert np.allclose(avg, tb["mean"])
@@ -71,7 +46,7 @@ def pct(x):
 
 
 def check():
-    tex = " ".join(open(os.path.join(PAPER, "sections", n), encoding="utf-8").read() for n in ("tradewars.tex", "appendix_C.tex", "intro.tex", "abstract.tex", "../online_appendix.tex"))
+    tex = " ".join(open(os.path.join(PAPER, "sections", n), encoding="utf-8").read() for n in ("tradewars.tex", "appendix_B.tex", "intro.tex", "abstract.tex"))
     tex = re.sub(r"\s+", " ", tex)
     P = rd("predictions").set_index(["event", "scenario", "outcome"])
     rc = rd("reference_coefficients").set_index("ref")
@@ -120,32 +95,9 @@ def check():
         assert la > lr > 0 and 3 * lr + (la - lr) / 3 > la
     want += ["(25-17.55)/(25-5.4)\\approx%.2f" % ns.loc["apr2", "implied_mid"], "implies %.2f--%.2f" % (ns.loc["apr2", "implied_low"], ns.loc["apr2", "implied_high"]),
              "about %.2f--%.2f" % (ns.loc["may12", "implied_low"], ns.loc["may12", "implied_high"])]
-    supplement()
     missing = [w for w in want if w not in tex]
     assert not missing, missing
     print("paper check: %d quoted numbers found in the text" % len(want))
-
-
-def supplement():
-    """statements in the text of the online supplement, section sup:empirical"""
-    p, ft, co = rd("robust_2025"), rd("robust_fit").set_index(["variant", "scenario"]), rd("robust_coef").set_index(["variant", "ref", "stat"])
-    ok = np.sign(p["model"]) == np.sign(p["observed"])
-    eff, china, ret = p["outcome"] == "eff", p["outcome"].isin(["MC", "CE"]), p["scenario"] != "none"
-    exc = (p["variant"] == "unadj") & (p["event"] == "apr2")
-    assert not ok[eff & ~ret & ~exc].any() and ok[eff & ~ret & exc].all()
-    assert ok[eff & ret & p["event"].isin(["apr9", "may12"])].all() and ok[china].all()
-    assert not ok[eff & ret & exc].any() and (ft.loc["unadj", ["aggregate", "bilateral"]] < 0).all().all()
-    fx = p[(p["variant"] == "fix") & eff & ret]
-    assert ((fx["model"] / fx["observed"]) > 1).all()
-    for v in ("base", "equal", "unadj", "fix"):
-        assert ft.loc[(v, "selective"), "aggregate"] > ft.loc[(v, "broad"), "aggregate"]
-    assert abs(ft.loc[("ref1", "selective"), "aggregate"] - ft.loc[("ref1", "broad"), "aggregate"]) < 0.005
-    assert ft.loc[("base", "broad"), "cross"] > ft.loc[("base", "selective"), "cross"]
-    for r in ("day 1", "1-5"):
-        assert co.loc[("fix", r, "lam_avg(0)"), "est"] < co.loc[("fix", r, "lam_rel(0)"), "est"] < co.loc[("base", r, "lam_rel(0)"), "est"] + 0.05
-        assert co.loc[("fix", r, "lam_avg(0)"), "est"] < co.loc[("base", r, "lam_avg(0)"), "est"]
-        assert abs(co.loc[("fix", r, "del_avg"), "est"]) < 0.03 and co.loc[("fix", r, "del_rel"), "est"] < 0
-        assert all(co.loc[(v, r, s), "p"] > 0.10 for v in ("base", "equal", "unadj", "fix") for s in ("del_avg", "del_rel"))
 
 
 C_SHOW = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 30, 40, 60]
