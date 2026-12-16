@@ -1,13 +1,13 @@
 \section{Theoretical Derivations and Proofs}
 \label{app:proofs}
 
-Notation and sign conventions are those of the main text. Unless stated otherwise, derivatives are first order and evaluated at a balanced free-trade baseline.
+Notation and sign conventions are those of the main text. Unless stated otherwise, derivatives are first order and evaluated at the initial balanced-trade equilibrium.
 
 \subsection{Multilateral adjustment and symmetry}
 \label{app:mml}
 
 \begin{proof}[Proof of \cref{lem:gs}]
-By homogeneity of degree one and Euler's theorem, $\sum_{l\in\mathcal I}\widetilde J_{il}=\TB_i=0$ at the balanced baseline. Since $\chi_A$ is fixed, $J$ is $\widetilde J$ with row and column $A$ deleted. By gross substitutability, $-J$ is a Z-matrix, and for each $i\in\mathcal I_{-A}$
+By homogeneity of degree one and Euler's theorem, $\sum_{l\in\mathcal I}\widetilde J_{il}=\TB_i=0$ at the initial balanced-trade equilibrium. Since $\chi_A$ is fixed, $J$ is $\widetilde J$ with row and column $A$ deleted. By gross substitutability, $-J$ is a Z-matrix, and for each $i\in\mathcal I_{-A}$
 \begin{equation*}
 (-J)_{ii}-\sum_{l\in\mathcal I_{-A},\,l\neq i}|(-J)_{il}|=\widetilde J_{iA}\geq0,
 \end{equation*}
@@ -15,7 +15,7 @@ with strict inequality for at least one $i$. The diagonal of $-J$ is positive: f
 \end{proof}
 
 \begin{proof}[Proof of \cref{prop:decomposition}]
-No demand system, free-trade baseline, or stability condition is used. If $PMP'=M$ for every $(N-1)\times(N-1)$ permutation matrix $P$, all diagonal entries of $M$ are equal and all off-diagonal entries are equal, so $M=aI+b\bone\bone'$, with eigenvalue $a+(N-1)b$ on $\operatorname{span}\{\bone\}$ and $a$ on the zero-sum subspace. Writing $-J=a_JI+b_J\bone\bone'$, so that $j_S=a_J+(N-1)b_J$ and $j_D=a_J$, nonsingularity gives
+No demand system, free-trade equilibrium, or stability condition is used. If $PMP'=M$ for every $(N-1)\times(N-1)$ permutation matrix $P$, all diagonal entries of $M$ are equal and all off-diagonal entries are equal, so $M=aI+b\bone\bone'$, with eigenvalue $a+(N-1)b$ on $\operatorname{span}\{\bone\}$ and $a$ on the zero-sum subspace. Writing $-J=a_JI+b_J\bone\bone'$, so that $j_S=a_J+(N-1)b_J$ and $j_D=a_J$, nonsingularity gives
 \begin{equation*}
 (-J)^{-1}=\frac{1}{j_D}I+\frac{1}{N-1}\Big(\frac{1}{j_S}-\frac{1}{j_D}\Big)\bone\bone'.
 \end{equation*}
@@ -27,7 +27,7 @@ For the MML characterization, the off-diagonal entry of $J$ is $-b_J=(j_D-j_S)/(
 \subsection{Linearization of the nested-CES model}
 \label{app:linear}
 
-Write $\chi_l=\log v_l$ for the log value of currency $l$ in the common unit of account, with $v_A=1$, so that $\nu_j=\chi_j-\chi_A$ and $d\log e_{ij}=d\nu_j-d\nu_i$. The baseline is described by origin shares $b_{ij}$ within $i$'s import bundle ($b_{ii}=0$, $\sum_{j\neq i}b_{ij}=1$), domestic shares of tradable expenditure $h_i$, and incomes $y_i\equiv\tilde I_i$. The share of $i$'s income spent on $j$'s good is $s_{ij}=\alpha_{T,i}(1-h_i)b_{ij}$, and the border value of the corresponding imports is $f_{ij}=s_{ij}y_i$; the parameters $\eta_i$, $\rho_i$ and $\alpha_{T,i}$ may differ across countries. Log-differentiating the price indices, the demand system \cref{eq:prefs}, income \cref{eq:income}, and the trade balance \cref{eq:tb} at $\tau_{ij}=0$ gives
+Write $\chi_l=\log v_l$ for the log value of currency $l$ in the common unit of account, with $v_A=1$, so that $\nu_j=\chi_j-\chi_A$ and $d\log e_{ij}=d\nu_j-d\nu_i$. The free-trade equilibrium is described by origin shares $b_{ij}$ within $i$'s import bundle ($b_{ii}=0$, $\sum_{j\neq i}b_{ij}=1$), domestic shares of tradable expenditure $h_i$, and incomes $y_i\equiv\tilde I_i$. The share of $i$'s income spent on $j$'s good is $s_{ij}=\alpha_{T,i}(1-h_i)b_{ij}$, and the border value of the corresponding imports is $f_{ij}=s_{ij}y_i$; the parameters $\eta_i$, $\rho_i$ and $\alpha_{T,i}$ may differ across countries. Log-differentiating the price indices, the demand system \cref{eq:prefs}, income \cref{eq:income}, and the trade balance \cref{eq:tb} at $\tau_{ij}=0$ gives
 \begin{equation}
 \begin{aligned}
 dp_{ij}&=d\nu_j-d\nu_i+d\tau_{ij},\qquad dp_{ii}=0,\\
@@ -44,7 +44,7 @@ where $dp_{ij}$ is the log change in $i$'s consumer price of $j$'s good in $i$'s
 \subsection{Exchange-rate adjustment under symmetry}
 \label{app:symmetry}
 
-At the symmetric benchmark, $b_{ij}=1/(N-1)$, $h_i=\alpha_D$, $y_i=1$, and $f_{ij}=s_{ij}=m/(N-1)$.
+At the symmetric free-trade equilibrium, $b_{ij}=1/(N-1)$, $h_i=\alpha_D$, $y_i=1$, and $f_{ij}=s_{ij}=m/(N-1)$.
 
 \begin{proof}[Proof of \cref{thm:main}]
 \emph{Jacobian.} Set $d\tau=0$ in \cref{eq:linear}, so $dp_{ij}=d\chi_j-d\chi_i$ and $d\log\tilde I_i=d\chi_i$. With equal weights and $l\neq i$,
@@ -71,7 +71,7 @@ F_i=f_{Ai}\big(d\log s_{Ai}+d\log\tilde I_A-t_i\big)=\frac{m}{N-1}\Big[-\rho_D\,
 \end{equation}
 Equivalently, $G^{(A)}=\frac{m}{N-1}\big[-\rho I+\frac{\rho-\rho_D}{N-1}\bone\bone'\big]$, with eigenvalues $g_S=-m\rho_D/(N-1)$ and $g_D=-m\rho/(N-1)$, which completes \cref{eq:eigenvalues}.
 
-\emph{MML and coefficients.} The benchmark is invariant to relabeling $A$'s partners, so \cref{prop:decomposition} applies. Since $m>0$, $j_S>0$ if and only if $M_N>0$, in which case $j_D=Nj_S>j_S$; by \cref{prop:decomposition}, MML is therefore equivalent to $M_N>0$. If $\eta\geq1$, every term in the numerator of $M_N$ is nonnegative and the constant is positive, so $M_N>0$. Under MML, $\lambda_{\mathrm{avg}}=g_S/j_S=-\rho_D/M_N$ and $\lambda_{\mathrm{rel}}=g_D/j_D=-\rho/(NM_N)$, which is \cref{eq:lambdas}.
+\emph{MML and coefficients.} The symmetric free-trade equilibrium is invariant to relabeling $A$'s partners, so \cref{prop:decomposition} applies. Since $m>0$, $j_S>0$ if and only if $M_N>0$, in which case $j_D=Nj_S>j_S$; by \cref{prop:decomposition}, MML is therefore equivalent to $M_N>0$. If $\eta\geq1$, every term in the numerator of $M_N$ is nonnegative and the constant is positive, so $M_N>0$. Under MML, $\lambda_{\mathrm{avg}}=g_S/j_S=-\rho_D/M_N$ and $\lambda_{\mathrm{rel}}=g_D/j_D=-\rho/(NM_N)$, which is \cref{eq:lambdas}.
 
 \emph{Two countries.} For $N=2$ the cross-origin margin is inactive, $d\log s_{AB}=(1-\eta)\alpha_D(d\nu_B+d\tau)$, $d\log s_{BA}=-(1-\eta)\alpha_D\,d\nu_B$, $d\log\tilde I_A=m\,d\tau$ and $d\log\tilde I_B=d\nu_B$. Substituting into $\TB_A=f_{BA}-f_{AB}$ gives $d\TB_A=mM_2\,d\nu_B+m\rho_D\,d\tau$, with $M_2=1+2\alpha_D(\eta-1)=\varepsilon_X+\varepsilon_M-1$. Since $J=-\partial\TB_A/\partial\nu_B=-mM_2$, MML is the bilateral Marshall--Lerner condition $M_2>0$, and setting $d\TB_A=0$ gives \cref{eq:twocountry}.
 \end{proof}
@@ -92,12 +92,12 @@ For an untariffed bystander, $t_c=0$, and the condition reduces to $\rho>N\rho_D
 \subsection{Three-region representation}
 \label{app:composite}
 
-The composite bystander $C$ has income $y_C=N-2$, domestic share of tradable expenditure $h_C$ with $(N-1)h_C=N-3+2\alpha_D$, weight $\tfrac12$ on each of $A$ and $B$ in its import nest, tradable share $\alpha_T$, cross-origin elasticity $\rho$, and domestic--import elasticity $\eta_C$; $A$ and $B$ place import weight $\frac{1}{N-1}$ on each other and $\frac{N-2}{N-1}$ on $C$. The composite's tariffs are the common bystander values. The argument compares the two linearized systems at the benchmark; it does not establish that the nonlinear economies coincide at finite tariffs.
+The composite bystander $C$ has income $y_C=N-2$, domestic share of tradable expenditure $h_C$ with $(N-1)h_C=N-3+2\alpha_D$, weight $\tfrac12$ on each of $A$ and $B$ in its import nest, tradable share $\alpha_T$, cross-origin elasticity $\rho$, and domestic--import elasticity $\eta_C$; $A$ and $B$ place import weight $\frac{1}{N-1}$ on each other and $\frac{N-2}{N-1}$ on $C$. The composite's tariffs are the common bystander values. The argument compares the two linearized systems at the symmetric free-trade equilibrium; it does not establish that the nonlinear economies coincide at finite tariffs.
 
 \begin{proof}[Proof of \cref{prop:composite}]
-\emph{Step 1: common bystander response.} By \cref{eq:Jsym}, $-J$ has eigenvalues $j_S$ and $Nj_S$, both nonzero when $M_N\neq0$, so \cref{eq:JG} has a unique solution. The baseline and the shock are invariant to permutations of the bystanders, hence so is the solution: $d\nu_c=d\nu_C$ for every bystander $c$. The equilibrium is then determined by $d\TB_B=0$ and $\sum_cd\TB_c=0$ in $(d\nu_B,d\nu_C)$.
+\emph{Step 1: common bystander response.} By \cref{eq:Jsym}, $-J$ has eigenvalues $j_S$ and $Nj_S$, both nonzero when $M_N\neq0$, so \cref{eq:JG} has a unique solution. The symmetric free-trade equilibrium and the shock are invariant to permutations of the bystanders, hence so is the solution: $d\nu_c=d\nu_C$ for every bystander $c$. The equilibrium is then determined by $d\TB_B=0$ and $\sum_cd\TB_c=0$ in $(d\nu_B,d\nu_C)$.
 
-\emph{Step 2: aggregation of trade flows.} Summing \cref{eq:tb} over bystanders, intra-bloc flows cancel, so $\sum_c\TB_c$ has the form of $\TB_C=f_{AC}+f_{BC}-f_{CA}-f_{CB}$. At the baseline, $\sum_cf_{Ac}=\sum_cf_{cA}=m\frac{N-2}{N-1}$. In the composite economy, $f_{AC}=m\frac{N-2}{N-1}$ and, since $1-h_C=2(1-\alpha_D)/(N-1)$, $f_{CA}=\alpha_T(1-h_C)\tfrac12(N-2)=m\frac{N-2}{N-1}$, and likewise for $B$; $f_{AB}=f_{BA}=m/(N-1)$ in both economies, and $s_{CA}=s_{cA}=s_{CB}=s_{cB}=m/(N-1)$.
+\emph{Step 2: aggregation of trade flows.} Summing \cref{eq:tb} over bystanders, intra-bloc flows cancel, so $\sum_c\TB_c$ has the form of $\TB_C=f_{AC}+f_{BC}-f_{CA}-f_{CB}$. At the symmetric free-trade equilibrium, $\sum_cf_{Ac}=\sum_cf_{cA}=m\frac{N-2}{N-1}$. In the composite economy, $f_{AC}=m\frac{N-2}{N-1}$ and, since $1-h_C=2(1-\alpha_D)/(N-1)$, $f_{CA}=\alpha_T(1-h_C)\tfrac12(N-2)=m\frac{N-2}{N-1}$, and likewise for $B$; $f_{AB}=f_{BA}=m/(N-1)$ in both economies, and $s_{CA}=s_{cA}=s_{CB}=s_{cB}=m/(N-1)$.
 
 \emph{Step 3: linearized demand and trade balances.} All bystander goods face the common price change $d\nu_C+d\tau_{Ac}$ in $A$, so $A$'s import price index, its common share change $d\log s_{Ac}$, and its income response coincide with those for the composite, and $\sum_cdf_{Ac}=df_{AC}$; the same holds for $B$. Bystander incomes match the composite's because the shares and tariffs coincide. For the bystanders' demand for $A$'s good, measure prices in bystander currency, so other bystanders' goods have $dp=0$, and write $S\equiv dp_{cA}+dp_{cB}$ and $\Delta\equiv dp_{cA}-dp_{cB}$. A bystander's import index moves by $S/(N-1)$ and the composite's by $S/2$, so by \cref{eq:linear}
 \begin{equation*}
@@ -174,24 +174,24 @@ Substituting \cref{eq:lambdas} into \cref{eq:retaliation_coefficients,eq:retalia
 \lambda^{\mathrm{eff}}_{\mathrm{rel}}&\equiv\frac{\sum_j\widetilde t_j(d\nu_j-d\nu^E_A)}{\sum_j\widetilde t_j^{\,2}}=\lambda_{\mathrm{rel}}(0)-D\,\frac{\sum_{k\in\mathcal R}t_k\widetilde t_k}{\sum_k\widetilde t_k^{\,2}}.
 \label{eq:eff-rel}
 \end{align}
-These coefficients reduce to $\lambda_i(0)$ without retaliation and to $\lambda_i(1)$ under full matching, but under selective retaliation they depend on the tariff vector and on the retaliation configuration. They are therefore not structural transmission coefficients: they do not reproduce each bilateral response, because $\gamma_jt_j-\bar s$ is generally not proportional to $\widetilde t_j$, and \cref{eq:retaliation_relative} shows that selective retaliation moves relative exchange rates by $-D\,t(\gamma_j-|\mathcal R|/n)$ even under uniform tariffs $t_j=t$, when relative treatment is zero.
+These coefficients reduce to $\lambda_i(0)$ without retaliation and to $\lambda_i(1)$ under full retaliation, but under selective retaliation they depend on the tariff vector and on the retaliation configuration. They are therefore not structural transmission coefficients: they do not reproduce each bilateral response, because $\gamma_jt_j-\bar s$ is generally not proportional to $\widetilde t_j$, and \cref{eq:retaliation_relative} shows that selective retaliation moves relative exchange rates by $-D\,t(\gamma_j-|\mathcal R|/n)$ even under uniform tariffs $t_j=t$, when relative treatment is zero.
 
 The analytical expressions in this appendix were verified against numerical derivatives and direct solutions of the model.
 
 \subsection{Real exchange rates}
 \label{sec:real}
 
-Let $P_i=P_{Ti}^{\alpha_T}P_{Ni}^{1-\alpha_T}$ and $q_{Aj}\equiv e_{Aj}P_j/P_A$, so that a rise is a real depreciation of $A$, and let $d\log q^E_A\equiv\frac{1}{N-1}\sum_{j\neq A}d\log q_{Aj}$ at the symmetric benchmark. With $P_{Ni}$ fixed, $d\log P_i=m\,d\log P_{Mi}$, so $d\log q_{Aj}=d\nu_j+m\,(d\log P_{Mj}-d\log P_{MA})$. If $A$ imposes $t$ and its partners impose none, $d\log P_{MA}=d\nu^E_A+\bar t$ and $d\log P_{Mj}=d\nu^E_A-\frac{N}{N-1}d\nu_j$, so
+Let $P_i=P_{Ti}^{\alpha_T}P_{Ni}^{1-\alpha_T}$ and $q_{Aj}\equiv e_{Aj}P_j/P_A$, so that a rise is a real depreciation of $A$, and let $d\log q^E_A\equiv\frac{1}{N-1}\sum_{j\neq A}d\log q_{Aj}$ at the symmetric free-trade equilibrium. With $P_{Ni}$ fixed, $d\log P_i=m\,d\log P_{Mi}$, so $d\log q_{Aj}=d\nu_j+m\,(d\log P_{Mj}-d\log P_{MA})$. If $A$ imposes $t$ and its partners impose none, $d\log P_{MA}=d\nu^E_A+\bar t$ and $d\log P_{Mj}=d\nu^E_A-\frac{N}{N-1}d\nu_j$, so
 \begin{equation}
 d\log q_{Aj}=\Big(1-\frac{mN}{N-1}\Big)d\nu_j-m\bar t,
 \label{eq:realapp}
 \end{equation}
-where $-m\bar t$ is the direct effect of the tariff on $A$'s consumer price index. For a unilateral tariff, averaging with \cref{eq:unilateral} gives the real effective response
+where $-m\bar t$ is the direct effect of the tariff on $A$'s consumer price index. For a tariff imposed on a single trading partner, averaging with \cref{eq:unilateral} gives the real effective response
 \begin{equation}
 \frac{d\log q^E_A}{d\tau}=-\Big(1-\frac{mN}{N-1}\Big)\frac{\rho_D}{(N-1)M_N}-\frac{m}{N-1},
 \label{eq:reer}
 \end{equation}
-which is negative under MML whenever $m\leq(N-1)/N$; this holds under weak home bias, since then $m=\alpha_T(1-\alpha_D)\leq1-\alpha_D\leq(N-1)/N$.
+which is negative under MML whenever $m\leq(N-1)/N$; this holds under weakly positive home bias, since then $m=\alpha_T(1-\alpha_D)\leq1-\alpha_D\leq(N-1)/N$.
 
 For an untariffed bystander, substituting \cref{eq:unilateral} into \cref{eq:realapp} gives
 \begin{equation*}

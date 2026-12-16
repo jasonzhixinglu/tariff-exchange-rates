@@ -7,7 +7,7 @@ While the preceding sections consider tariffs imposed by a single country, we no
 \subsection{Tariff transmission under retaliation}
 \label{sec:retaliation}
 
-Suppose country $A$ changes its tariffs on its trading partners, some of which retaliate by matching the tariff changes they face one-for-one, while others leave their tariffs unchanged. As before, consider $N\geq 3$ symmetric countries, and let $n\equiv N-1$ denote the number of country $A$'s trading partners. Denote $A$'s tariff changes by $t=(t_j)_{j\neq A}$, where $t_j\equiv d\tau_{Aj}$, with average protection $\bar t$ and relative treatment $\tilde t_j=t_j-\bar t$. The tariff response of partner $j$ is given by $d\tau_{jA}=\gamma_jt_j$, where $\gamma_j\in\{0,1\}$ indicates whether the partner matches the tariff change. We allow for matching of both tariff increases and reductions.
+Suppose country $A$ changes its tariffs on its trading partners, some of which retaliate by matching the tariff changes they face one-for-one, while others leave their tariffs unchanged. As before, consider $N\geq 3$ symmetric countries, and let $n\equiv N-1$ denote the number of country $A$'s trading partners. Denote $A$'s tariff changes by $t_j\equiv d\tau_{Aj}$ and partner $j$'s response by $d\tau_{jA}=\gamma_jt_j$. We allow for matching of both tariff increases and reductions.
 
 Because all countries, and not only $A$'s trading partners, are symmetric, we can characterize the effects of retaliation using \cref{prop:decomposition} without imposing a particular demand specification. In particular, a retaliatory tariff is itself discriminatory, since when partner $k$ imposes a tariff on $A$, country $A$ becomes the tariff target and all other countries are bystanders. The exchange-rate response between $A$ and each bystander is therefore governed by the relative-treatment coefficient, while the response between $A$ and $k$ also depends on average protection. From the perspective of $A$, retaliation thus generates a common movement in its bilateral exchange rates, with an additional adjustment against the retaliating partner itself.
 
@@ -22,26 +22,30 @@ Here, $D$ captures the bilateral exchange-rate response of the tariffing country
 
 \begin{proposition}[Exchange-rate adjustment under retaliation]
 \label{prop:retaliation}
-Suppose all $N\geq 3$ countries are symmetric and $J$ is nonsingular. Given tariff changes $t_j$ by country $A$ and responses $\gamma_jt_j$ by its partners, the first-order exchange-rate response is
+Suppose all $N\geq 3$ countries are symmetric and the trade-balance Jacobian $J$ is nonsingular. Let $t_j$ denote the tariff change imposed by country $A$ on partner $j$, with average protection $\bar t$ and relative treatment $\widetilde t_j=t_j-\bar t$. Partner $j$ responds with a tariff change $\gamma_jt_j$, where $\gamma_j\in\{0,1\}$ indicates whether the partner matches the tariff change. The first-order exchange-rate response is
 \begin{equation}
 d\nu_j
 =
 \lambda_{\mathrm{avg}}(0)\bar t
 +\lambda_{\mathrm{rel}}(0)\tilde t_j
 -\lambda_{\mathrm{rel}}(0)\sum_{k\neq A}\gamma_kt_k
--D\gamma_jt_j.
+-D\gamma_jt_j,
 \label{eq:retaliation_bilateral}
 \end{equation}
-Let $\bar s\equiv n^{-1}\sum_{k\neq A}\gamma_kt_k$ denote average retaliation. The effective and relative exchange-rate responses are
+where $\lambda_{\mathrm{avg}}(0)$ and $\lambda_{\mathrm{rel}}(0)$ are the average-protection and relative-treatment coefficients in the absence of retaliation, and $D$ is the bilateral exchange-rate response against an untariffed bystander per unit of a tariff increase on a single trading partner, as defined in \cref{eq:retaliation_coefficients}.
+
+Let $\bar s\equiv (N-1)^{-1}\sum_{k\neq A}\gamma_kt_k$ denote average retaliation. The effective exchange-rate response and the deviation of each bilateral response from the effective response are
 \begin{align}
 d\nu_A^E
 &=\lambda_{\mathrm{avg}}(0)\bar t-\psi\bar s,
 \label{eq:retaliation_average}\\
 d\nu_j-d\nu_A^E
-&=\lambda_{\mathrm{rel}}(0)\tilde t_j-D(\gamma_jt_j-\bar s).
+&=\lambda_{\mathrm{rel}}(0)\tilde t_j-D(\gamma_jt_j-\bar s),
 \label{eq:retaliation_relative}
 \end{align}
-Under full matching ($\gamma_j=1$ for all $j\neq A$), the original decomposition holds with coefficients
+where $\psi$ governs the effective exchange-rate response to average retaliation, as defined in \cref{eq:retaliation_coefficients}.
+
+Under full retaliation ($\gamma_j=1$ for all $j\neq A$), the decomposition into average protection and relative treatment holds with transmission coefficients
 \begin{equation}
 \lambda_{\mathrm{avg}}(1)=\lambda_{\mathrm{avg}}(0)-\psi,
 \qquad
@@ -83,7 +87,7 @@ Under full matching, the transmission coefficients reduce to
 \end{equation}
 Thus, full retaliation reverses the effective appreciation while preserving the sign of the relative-treatment coefficient whenever $\rho>\rho_D$.
 
-This condition is considerably weaker than the condition for bystander depreciation under a unilateral tariff on a single partner, $\rho>N\rho_D$. In the intermediate region $\rho_D<\rho<N\rho_D$, such a tariff appreciates country $A$'s currency against every trading partner, yet full retaliation leads to effective depreciation while the currency continues to strengthen in relative terms against more heavily tariffed partners.
+This condition is considerably weaker than the condition for bystander depreciation under a tariff on a single partner without retaliation, $\rho>N\rho_D$. In the intermediate region $\rho_D<\rho<N\rho_D$, such a tariff appreciates country $A$'s currency against every trading partner, yet full retaliation leads to effective depreciation while the currency continues to strengthen in relative terms against more heavily tariffed partners.
 
 The quantitative importance of these mechanisms depends on the magnitudes of the transmission coefficients, which we estimate next.
 
@@ -120,7 +124,7 @@ We estimate the two transmission channels using local projections, allowing the 
 +\theta_h'X_{g,t-1}+\varepsilon_{g,t,h},
 \label{eq:empirical_relative}
 \end{align}
-where $\Delta_h$ denotes the change from $t-1$ to $t+h$, $R_t$ indicates announcements associated with retaliation, and $X$ contains lagged controls. For each channel $i\in\{\mathrm{avg},\mathrm{rel}\}$, the coefficients $\lambda_{i,h}$ and $\lambda_{i,h}+\delta_{i,h}$ measure tariff transmission in the absence and presence of retaliation, respectively. The latter is a reduced-form coefficient that does not correspond to a particular retaliation configuration. The first specification identifies the average-protection coefficient from variation across announcements. In the second, the date fixed effects $\mu_{t,h}$ absorb common exchange-rate movements, identifying the relative-treatment coefficient from variation in tariff exposure across blocs within each announcement.
+where $\Delta_h$ denotes the change from $t-1$ to $t+h$, $R_t$ indicates announcements associated with retaliation, and $X$ contains four own lags of the unadjusted exchange rate and, in the effective exchange-rate regression, the lagged VIX and US--euro area 10-year yield spread. For each channel $i\in\{\mathrm{avg},\mathrm{rel}\}$, the coefficients $\lambda_{i,h}$ and $\lambda_{i,h}+\delta_{i,h}$ measure tariff transmission in the absence and presence of retaliation, respectively. The latter is a reduced-form coefficient that does not correspond to a particular retaliation configuration. The first specification identifies the average-protection coefficient from variation across announcements. In the second, the date fixed effects $\mu_{t,h}$ absorb common exchange-rate movements, identifying the relative-treatment coefficient from variation in tariff exposure across blocs within each announcement.
 
 Our sample is based on the 37 US tariff announcement days in 2018--20 identified in the corrected event database of \citet{ostry2025}. While their analysis focuses on changes in average effective tariff rates and exchange-rate responses for Canada, Mexico, and China, we construct partner-specific tariff changes and extend the country coverage to distinguish between the average-protection and relative-treatment channels. The indicator $R_t$ equals one for the 15 announcements classified as involving retaliation.
 
@@ -136,7 +140,7 @@ Our baseline uses exchange rates adjusted for their normal comovement with yield
 
 \Cref{fig:transmission} shows that, in the absence of retaliation, both transmission coefficients have the signs predicted by the model, averaging 0.15 and 0.10, respectively, over days 1--5 following an announcement.\footnote{We focus on horizons up to 15 business days, since longer response windows increasingly overlap with subsequent tariff announcements and other news. \Cref{fig:transmission-long} reports estimates up to 60 business days.} Under retaliation, both coefficients are smaller, but their subsequent paths differ: the average-protection coefficient eventually turns negative, whereas the relative-treatment coefficient remains positive. Although the effects of retaliation are imprecisely estimated, these patterns are qualitatively consistent with the theoretical results in \cref{sec:retaliation}.
 
-In the symmetric four-region nested-CES model, the relative magnitudes of the estimated coefficients without retaliation imply $\rho/\rho_D\approx 2.6$. This places the point estimates in the intermediate region $\rho_D<\rho<N\rho_D$, where tariffs imposed in isolation appreciate the dollar against all partners, but full retaliation reverses the effective appreciation. More generally, \cref{prop:retaliation} implies $\psi\simeq 0.31$ and $D\simeq 0.02$ under the appreciation-positive convention, indicating that effective exchange-rate movements are considerably more sensitive to retaliation than relative movements.
+In the symmetric four-region nested-CES model, the relative magnitudes of the estimated coefficients without retaliation imply $\rho/\rho_D\approx 2.6$. This places the point estimates in the intermediate region $\rho_D<\rho<N\rho_D$, where tariff increases imposed in isolation appreciate the dollar against all partners, but full retaliation reverses the effective appreciation. More generally, \cref{prop:retaliation} implies $\psi\simeq 0.31$ and $D\simeq 0.02$ under the appreciation-positive convention, indicating that effective exchange-rate movements are considerably more sensitive to retaliation than relative movements.
 
 \subsection{Revisiting the 2025 tariff episode}
 \label{sec:episode2025}

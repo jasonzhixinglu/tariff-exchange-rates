@@ -47,8 +47,8 @@ f_{ij}=\frac{s_{ij}\tilde I_i}{1+\tau_{ij}},
 \end{equation}
 where $\tilde I_i=e_{Ai}I_i$ denotes income expressed in the common numeraire (country $A$'s currency). The $N-1$ independent trade-balance conditions $\TB_i=0$, $i\neq A$, determine the equilibrium bilateral exchange rates.
 
-We next consider a symmetric free-trade benchmark with identical preference parameters, endowments, and productivities across countries, and equal weights across foreign suppliers, $\beta_{ij}=1/(N-1)$. At the symmetric free-trade benchmark, choose units so that income in
-the common numeraire is $\tilde I_i=1$ for every country. Each country's domestic share of tradable expenditure is $h_i=\alpha_D$. At this benchmark, the import share of income is $m\equiv\alpha_T(1-\alpha_D)$.
+We next consider a symmetric free-trade equilibrium of an economy with identical preference parameters, endowments, and productivities across countries, and equal weights across foreign suppliers, $\beta_{ij}=1/(N-1)$. At this equilibrium, choose units so that income in
+the common numeraire is $\tilde I_i=1$ for every country. Each country's domestic share of tradable expenditure is $h_i=\alpha_D$.
 
 \subsection{Exchange-rate adjustment under symmetry}
 \label{sec:theorem}
@@ -57,47 +57,50 @@ We now characterize the conditions under which MML holds and derive the average-
 
 \begin{theorem}[MML and exchange-rate responses in the symmetric nested-CES model]
 \label{thm:main}
-At the symmetric free-trade benchmark, define
+At the symmetric free-trade equilibrium, let $\eta$ denote the elasticity of substitution between domestic and imported tradables, $\rho$ the elasticity of substitution across foreign suppliers, $\alpha_D$ the domestic share of tradable expenditure, and $\alpha_T$ the expenditure share of tradables. Define
 \begin{equation}
 M_N\equiv\frac{1+N\alpha_D(\eta-1)+(N-2)\rho}{N-1},\qquad
-\rho_D\equiv\alpha_D\eta+(1-\alpha_D)(1-\alpha_T).
+\rho_D\equiv\alpha_D\eta+(1-\alpha_D)(1-\alpha_T),
 \label{eq:MN}
 \end{equation}
+where $M_N$ governs the sensitivity of the aggregate trade balance to the effective exchange rate and $\rho_D$ captures the diversion of expenditure toward domestic goods.
+
 For any $N\geq 2$, the MML condition holds if and only if $M_N>0$, for which $\eta\geq 1$ is sufficient. Under MML, the exchange-rate response is characterized as follows:
 \begin{enumerate}
-\item For $N=2$, there is no relative-treatment component, and the exchange-rate response is
+\item For $N=2$, there is no relative-treatment component, and the exchange-rate response to a tariff imposed by $A$ on $B$ is
 \begin{equation}
 \frac{d\log e_{AB}}{d\tau}\bigg|_{\tau=0}=-\frac{\rho_D}{M_2}.
 \label{eq:twocountry}
 \end{equation}
-\item For $N\geq 3$, the eigenvalues of $G^{(A)}$ and $-J$ are
+\item For $N\geq 3$, the eigenvalues of the tariff Jacobian $G^{(A)}$ and the negative trade-balance Jacobian $-J$ in the common and deviation subspaces are
 \begin{equation}
-g_S=-\frac{m\rho_D}{N-1},\qquad g_D=-\frac{m\rho}{N-1},\qquad j_S=\frac{mM_N}{N-1},\qquad j_D=Nj_S.
+g_S=-\frac{m\rho_D}{N-1},\qquad g_D=-\frac{m\rho}{N-1},\qquad j_S=\frac{mM_N}{N-1},\qquad j_D=Nj_S,
 \label{eq:eigenvalues}
 \end{equation}
-The exchange-rate response to any vector of tariff changes imposed by $A$ is
+where $m\equiv\alpha_T(1-\alpha_D)$ is the import share of income. The exchange-rate response to any vector of tariff changes imposed by $A$ is
 \begin{equation}
 d\nu_j=\lambda_{\mathrm{avg}}\bar t+\lambda_{\mathrm{rel}}\widetilde t_j,\qquad
 \lambda_{\mathrm{avg}}=-\frac{\rho_D}{M_N},\qquad
-\lambda_{\mathrm{rel}}=-\frac{\rho}{NM_N}.
+\lambda_{\mathrm{rel}}=-\frac{\rho}{NM_N},
 \label{eq:lambdas}
 \end{equation}
+where $\bar t$ and $\widetilde t_j$ denote average protection and relative treatment, respectively.
 \end{enumerate}
 \end{theorem}
 
-In the two-country case ($N=2$), we have $M_2=1+2\alpha_D(\eta-1)=\varepsilon_X+\varepsilon_M-1$. Since $\rho_D>0$, we recover the familiar bilateral result that a unilateral tariff leads to currency appreciation whenever the Marshall--Lerner condition holds.
+In the two-country case ($N=2$), we have $M_2=1+2\alpha_D(\eta-1)=\varepsilon_X+\varepsilon_M-1$. Since $\rho_D>0$, we recover the familiar bilateral result that an import tariff leads to currency appreciation whenever the Marshall--Lerner condition holds.
 
-We refer to $\rho_D$ as the domestic diversion margin. It captures substitution toward domestic tradables and the spending of rebated tariff revenue on domestic goods. The coefficient $M_N$ governs the sensitivity of the aggregate trade balance to the effective exchange rate. Of particular interest, however, is the relative strength of the average-protection and relative-treatment channels:
+We refer to $\rho_D$ as the domestic diversion margin. It captures substitution toward domestic tradables and the spending of rebated tariff revenue on domestic goods. Of particular interest, however, is the relative strength of the average-protection and relative-treatment channels:
 \begin{equation*}
 \frac{\lambda_{\mathrm{rel}}}{\lambda_{\mathrm{avg}}}=\frac{\rho}{N\rho_D}.
 \end{equation*}
 This ratio reflects two mechanisms. First, average protection induces expenditure diversion toward the domestic economy, governed by $\rho_D$, whereas relative treatment induces expenditure switching across foreign suppliers, governed by $\rho$. Second, relative exchange-rate movements are $N$ times as effective as common movements in correcting trade imbalances ($j_D=Nj_S$), since they also affect trade among foreign partners.
 
-To understand how the relative strength of these two channels shapes bilateral and effective exchange-rate responses, we next consider a unilateral tariff. Since the first-order responses to individual tariffs can be combined to recover the response to a general tariff vector, it suffices to consider a tariff imposed by $A$ on a single trading partner $B$, with all other trading partners $c\notin\{A,B\}$ remaining untariffed.
+To understand how the relative strength of these two channels shapes bilateral and effective exchange-rate responses, we next consider a tariff imposed on a single trading partner, which suffices because the first-order responses to individual tariffs can be combined to recover the response to a general tariff vector.
 
-\begin{proposition}[Unilateral tariffs]
+\begin{proposition}[Tariffs on a single trading partner]
 \label{prop:unilateral}
-Consider $N\geq 3$ and a unilateral tariff imposed by $A$ on a single trading partner $B$. At the symmetric free-trade benchmark under MML, the exchange-rate responses are
+Consider $N\geq 3$ countries and a tariff imposed by country $A$ on a single trading partner $B$ in the absence of retaliation. Let $\rho$ denote the elasticity of substitution across foreign suppliers, $\rho_D$ the domestic diversion margin, and $M_N$ the coefficient governing the sensitivity of the aggregate trade balance to the effective exchange rate, as defined in \cref{thm:main}. At the symmetric free-trade equilibrium under MML, the exchange-rate responses are
 \begin{equation}
 \frac{d\nu^E_A}{d\tau}=-\frac{\rho_D}{(N-1)M_N}<0,\qquad
 \frac{d\nu_B}{d\tau}=-\frac{N\rho_D+(N-2)\rho}{N(N-1)M_N}<0,\qquad
@@ -106,9 +109,13 @@ Consider $N\geq 3$ and a unilateral tariff imposed by $A$ on a single trading pa
 \end{equation}
 where $c$ denotes any untariffed bystander. Hence:
 \begin{enumerate}[label=(\roman*)]
-\item $A$ appreciates in effective terms and against the target.
-\item $A$ depreciates against each untariffed bystander if and only if $\rho>N\rho_D$.
-\item The same threshold for bystander depreciation applies when $A$ raises tariffs on several partners, by equal or unequal amounts. More generally, for any tariff vector with $\bar t>0$, $A$ depreciates against partner $j$ if and only if $t_j/\bar t<1-N\rho_D/\rho$.
+\item $A$'s currency appreciates in effective terms and against the tariff target.
+\item $A$'s currency depreciates against each untariffed bystander if and only if $\rho>N\rho_D$.
+\item The same threshold for bystander depreciation applies when $A$ raises tariffs on several partners, by equal or unequal amounts. More generally, for any vector of tariff changes with positive average protection $\bar t>0$, $A$'s currency depreciates against partner $j$ if and only if
+\begin{equation*}
+\frac{t_j}{\bar t}<1-\frac{N\rho_D}{\rho},
+\end{equation*}
+where $t_j$ denotes the tariff change imposed by $A$ on partner $j$.
 \end{enumerate}
 \end{proposition}
 
@@ -136,16 +143,16 @@ Panels (a) and (b) use $\rho=2.2$ and $\rho=5.0$, respectively.}
 $\eta=1.5$, which give $N\rho_D=3.96$. The two panels place $\rho$
 on opposite sides of this threshold.
 
-Bystander depreciation thus occurs precisely when $\lambda_{\mathrm{rel}}/\lambda_{\mathrm{avg}}>1$, i.e., when the relative-treatment channel dominates the average-protection channel against untariffed bystanders (\cref{fig:geometry}). The condition $\rho>N\rho_D$ highlights the importance of the nested-CES structure in making this outcome possible. In particular, the following corollary establishes that, under weak home bias, bystander depreciation cannot arise in a standard CES specification with a single elasticity of substitution across tradable varieties.
+Bystander depreciation thus occurs precisely when $\lambda_{\mathrm{rel}}/\lambda_{\mathrm{avg}}>1$, i.e., when the relative-treatment channel dominates the average-protection channel against untariffed bystanders (\cref{fig:geometry}). The condition $\rho>N\rho_D$ highlights the importance of the nested-CES structure in making this outcome possible. In particular, the following corollary establishes that, under weakly positive home bias, bystander depreciation cannot arise in a standard CES specification with a single elasticity of substitution across tradable varieties.
 
 \begin{corollary}[No bystander depreciation with a single elasticity under weakly positive home bias]
 \label{cor:single}
-Weakly positive home bias means that the domestic share of tradable expenditure is at least the equal-variety share $1/N$. Suppose $\alpha_D\geq1/N$. Then
+Suppose home bias is weakly positive, meaning that the domestic share of tradable expenditure satisfies $\alpha_D\geq 1/N$. Then
 \begin{equation}
 N\rho_D-\eta=\eta(N\alpha_D-1)+N(1-\alpha_D)(1-\alpha_T)\geq0,
 \label{eq:single}
 \end{equation}
-so $\rho>\eta$ is necessary for bystander depreciation. With a single elasticity across all tradable varieties ($\rho=\eta=\sigma$), we have $\rho-N\rho_D\leq0$ and hence $d\nu_c/d\tau\leq0$ under MML. The response is strictly negative except at the knife edge $\alpha_D=1/N$ and $\alpha_T=1$, where it is zero for every $\sigma>0$.
+where $\rho_D$ is the domestic diversion margin, $\eta$ is the elasticity of substitution between domestic and imported tradables, and $\alpha_T$ is the expenditure share of tradables. Hence, $\rho>\eta$ is necessary for bystander depreciation, where $\rho$ is the elasticity of substitution across foreign suppliers. With a single elasticity across all tradable varieties ($\rho=\eta=\sigma$), we have $\rho-N\rho_D\leq0$ and hence $d\nu_c/d\tau\leq0$ under MML. The response is strictly negative except at the knife edge $\alpha_D=1/N$ and $\alpha_T=1$, where it is zero for every $\sigma>0$.
 \end{corollary}
 
 Empirical evidence in \citet{feenstra2018} and \citet{li2022} supports allowing these two elasticities to differ. For example, with $N=3$, $\alpha_D=0.8$, $\alpha_T=0.4$, and $\eta=1.5$, $A$'s currency depreciates against an untariffed bystander if and only if the cross-origin elasticity exceeds $3.96$.
@@ -154,12 +161,16 @@ Having examined the role of the substitution elasticities in the condition $\rho
 
 \begin{proposition}[Three-region representation]
 \label{prop:composite}
-At the symmetric benchmark with $N\geq3$, consider a tariff shock that treats the $N-2$ bystanders identically and leaves tariffs among them unchanged. Suppose $M_N\neq0$. To first order, the exchange-rate responses against the target and bystanders, as well as $A$'s NEER response, are exactly reproduced by a three-region economy consisting of $A$, $B$, and a composite bystander $C$ with income $N-2$, domestic share of tradable expenditure $h_C=\alpha_D+(1-\alpha_D)\frac{N-3}{N-1}$, and domestic--import substitution elasticity
+At the symmetric free-trade equilibrium with $N\geq3$, consider a tariff shock that treats the $N-2$ bystanders identically and leaves tariffs among them unchanged. Suppose the equilibrium Jacobian is nonsingular ($M_N\neq0$). To first order, the exchange-rate responses against the target and bystanders, as well as $A$'s NEER response, are exactly reproduced by a three-region economy consisting of the tariffing country $A$, the tariff target $B$, and a composite bystander $C$ with income $N-2$, domestic share of tradable expenditure
+\begin{equation*}
+h_C=\alpha_D+(1-\alpha_D)\frac{N-3}{N-1},
+\end{equation*}
+and domestic--import substitution elasticity
 \begin{equation}
-\eta_C=\frac{(N-3)\rho+2\alpha_D\eta}{N-3+2\alpha_D}.
+\eta_C=\frac{(N-3)\rho+2\alpha_D\eta}{N-3+2\alpha_D},
 \label{eq:etaC}
 \end{equation}
-The complete mapping of trade weights and tariff shocks is given in \cref{app:composite}.
+where $\alpha_D$ is the domestic share of tradable expenditure in the original economy, and $\eta$ and $\rho$ are the elasticities of substitution between domestic and imported tradables and across foreign suppliers, respectively.
 \end{proposition}
 
 As the number of bystanders increases, a larger share of the composite region's expenditure is allocated to goods produced within the bloc. Since substitution between goods produced by different bystanders is governed by $\rho$ rather than $\eta$, aggregation changes not only the size of the bloc but also its effective domestic--import substitution elasticity. The dependence of the bystander threshold on $N$ thus reflects both the size and the internal trade structure of the bystander bloc, features that can be captured in a three-region model without explicitly modeling each individual bystander.
@@ -171,7 +182,7 @@ Under partner symmetry, average protection determines the NEER response, relativ
 
 Let $b_{Aj}$ denote partner $j$'s share in $A$'s baseline import expenditure. Because producer prices are fixed in their own currencies, the change in $A$'s import-weighted aggregate terms of trade is given by $-\sum_{j\neq A}b_{Aj}\,d\nu_j$, whereas the change in the log NEER is given by $\sum_{j\neq A}\omega_{Aj}\,d\nu_j$. Under asymmetry, import weights and total-trade weights need not coincide, so an effective appreciation need not imply an improvement in the aggregate terms of trade.
 
-This distinction matters for welfare. Consider a balanced free-trade baseline of the model of \cref{sec:model} with interior shares, lump-sum rebate of tariff revenue, and exchange rates differentiable in tariffs, which holds whenever $J$ is nonsingular. At free trade, the first-order tariff-revenue gain offsets the direct welfare cost of higher import prices. Consequently, for any marginal tariff vector $d\tau$, imposed by $A$ or by other countries, the first-order change in the welfare of $A$'s representative household, in units of $A$'s income, is
+This distinction matters for welfare. Consider a free-trade equilibrium of the model of \cref{sec:model} with interior shares, lump-sum rebate of tariff revenue, and exchange rates differentiable in tariffs, which holds whenever $J$ is nonsingular. At free trade, the first-order tariff-revenue gain offsets the direct welfare cost of higher import prices. Consequently, for any marginal tariff vector $d\tau$, imposed by $A$ or by other countries, the first-order change in the welfare of $A$'s representative household, in units of $A$'s income, is
 \begin{equation}
 \frac{dU_A}{U_A'\,I_A}=-\,m_A\sum_{j\neq A}b_{Aj}\,d\nu_j,
 \label{eq:welfare}
@@ -182,12 +193,12 @@ We first show that uniform protection preserves the conventional appreciation an
 
 \begin{proposition}[Uniform protection]
 \label{prop:uniform}
-Consider a balanced free-trade baseline satisfying MML and the assumptions underlying \cref{eq:welfare}, allowing countries to differ in size, origin shares, home biases, and other model parameters. A marginal uniform tariff imposed by $A$ on all trading partners, $d\tau_{Aj}=dt>0$ for all $j\neq A$, weakly appreciates $A$'s currency against every partner, improves its aggregate terms of trade, and raises its welfare to first order. The bilateral appreciations are strict if $A$ imports from all partners or $J$ is irreducible.
+Consider a free-trade equilibrium satisfying MML in the model of \cref{sec:model}, with interior expenditure shares and lump-sum rebate of tariff revenue. Countries may differ in size, origin shares, home biases, and other model parameters. A marginal uniform tariff imposed by $A$ on all trading partners, $d\tau_{Aj}=dt>0$ for all $j\neq A$, weakly appreciates $A$'s currency against every partner, improves its aggregate terms of trade, and raises its welfare to first order. The bilateral appreciations are strict if $A$ imports from all partners or the trade-balance Jacobian $J$ is irreducible.
 \end{proposition}
 
 Uniform protection leaves relative import prices across foreign suppliers unchanged at given exchange rates, so it does not directly induce expenditure switching among them. Although bilateral exchange-rate responses can differ under asymmetry, MML ensures that none involves depreciation. Asymmetry alone therefore does not overturn the conventional effective appreciation, aggregate terms-of-trade, and welfare results.
 
-Under discriminatory protection, however, substitution across foreign suppliers can generate opposing bilateral exchange-rate responses, as established under symmetry. Consider a marginal tariff imposed by $A$ on a single target $B$, and let $R^B_j\equiv\partial\nu_j/\partial\tau_{AB}$ denote the response of $A$'s bilateral rate against $j$. The import-weighted aggregate response can be decomposed as
+Under discriminatory protection, however, substitution across foreign suppliers can generate opposing bilateral exchange-rate responses, as established under symmetry. Consider a marginal tariff imposed by $A$ on a single trading partner $B$, and let $R^B_j\equiv\partial\nu_j/\partial\tau_{AB}$ denote the response of $A$'s bilateral rate against $j$. The import-weighted aggregate response can be decomposed as
 \begin{equation}
 R_{A|B}\equiv\sum_{j\neq A}b_{Aj}R^B_j
 =\underbrace{b_{AB}R^B_B}_{\text{Target contribution}}
@@ -203,15 +214,13 @@ To characterize this possibility, let $\bar{t}_b \equiv \sum_{j\neq A} b_{Aj}t_j
 Let $K\equiv(-J)^{-1}$, and let $b\equiv(b_{Aj})_{j\neq A}$ denote the vector of $A$'s import weights. Define
 \begin{equation}
 \kappa_j\equiv b'K\mathbf e_j,\qquad \bar\kappa_A\equiv\sum_{j\neq A}b_{Aj}\kappa_j,
+\label{eq:kappa}
 \end{equation}
-where $\mathbf e_j$ is the unit vector corresponding to country $j$. The coefficient $\kappa_j$ measures the sensitivity of $A$'s import-weighted exchange rate to a trade-balance disturbance in country $j$, accounting for both direct trade exposure and indirect exchange-rate adjustment through other countries.
+where $\mathbf e_j$ is the unit vector corresponding to country $j$. The coefficient $\kappa_j$ accounts for both direct trade exposure and indirect exchange-rate adjustment through other countries.
 
 \begin{proposition}[Aggregate terms-of-trade adjustment under asymmetry]
 \label{prop:reversal}
-In the model of \cref{sec:model} with country-specific parameters, consider
-a balanced free-trade baseline satisfying MML. The import-weighted
-exchange-rate response to any vector of tariff changes $t$ imposed
-by $A$ is
+In the model of \cref{sec:model} with country-specific parameters, consider a free-trade equilibrium satisfying MML. Let $b_{Aj}$ denote partner $j$'s share of $A$'s imports, $\kappa_j$ the sensitivity of $A$'s import-weighted exchange rate to a trade-balance disturbance in country $j$, and $\bar\kappa_A$ its import-weighted average, as defined in \cref{eq:kappa}. The import-weighted exchange-rate response to any vector of tariff changes $t$ imposed by $A$ is
 \begin{equation}
 \sum_{j\neq A}b_{Aj}\,d\nu_j
 =-M_A\Bigl[\,
@@ -221,7 +230,7 @@ by $A$ is
 \,\Bigr],
 \label{eq:asymmetric_decomposition}
 \end{equation}
-where $M_A$ is the baseline value of $A$'s imports and $\operatorname{Cov}_b$ denotes the covariance computed using import weights $b_{Aj}$. In particular, for a marginal tariff on a single partner $B$ with $b_{AB}>0$, the aggregate terms of trade deteriorate and welfare falls to first order if and only if
+where $M_A$ is the initial value of $A$'s imports, $\rho_{D,A}$ is $A$'s domestic diversion margin, $\rho_A$ is its elasticity of substitution across foreign suppliers, $\bar t_b$ is import-weighted average protection, and $\operatorname{Cov}_b$ denotes the covariance computed using import weights $b_{Aj}$. In particular, for a marginal tariff on a single trading partner $B$ with $b_{AB}>0$, the aggregate terms of trade deteriorate and welfare falls to first order if and only if
 \begin{equation}
 \rho_A\left(1-\frac{\kappa_B}{\bar\kappa_A}\right)>\rho_{D,A}.
 \label{eq:aggregate_reversal}
@@ -248,4 +257,4 @@ where $M_A$ is the baseline value of $A$'s imports and $\operatorname{Cov}_b$ de
 
 Discriminatory protection can redirect expenditure away from partners whose trade-balance disturbances have relatively little influence on $A$'s import-weighted exchange rate and toward partners with greater influence. For a tariff on $B$, an aggregate reversal requires both that $\kappa_B<\bar{\kappa}_A$ and that cross-origin substitution be sufficiently strong relative to domestic diversion. Unlike the bystander-depreciation condition under symmetry, this condition involves equilibrium adjustment coefficients that themselves depend on the substitution elasticities.
 
-\Cref{fig:tot} illustrates these mechanisms using a stylized three-country economy in which we vary the cross-origin substitution elasticity while holding the baseline allocation fixed.\footnote{Both panels set $\alpha_D=0.8$, $\alpha_T=0.4$, and $\eta=1.5$. In panel (b), labor endowments are $L=(1,0.22,1)$, ordered $(A,B,C)$, with $(\beta_{AB},\beta_{AC})=(0.2,0.8)$ and equal foreign-supplier weights for $B$ and $C$. The baseline is solved at $\bar{\rho}=3\rho_D=3.96$.} In panel (a), under symmetry, the relative-treatment contribution is zero. In panel (b), where the target is smaller than the other two countries and accounts for less than 10 percent of country $A$'s imports, the adverse relative-treatment contribution outweighs the favorable average-protection contribution once $\rho$ exceeds $\rho_{\mathrm{ToT}}^*\approx 3.34$, reversing the aggregate terms-of-trade and welfare effects of the tariff. More generally, under asymmetry, bilateral exchange-rate, effective exchange-rate, and aggregate terms-of-trade responses can reverse at different values of $\rho$, and heterogeneous bystanders can experience different exchange-rate responses despite identical tariff treatment.
+\Cref{fig:tot} illustrates these mechanisms using a stylized three-country economy in which we vary the cross-origin substitution elasticity while holding the baseline allocation fixed.\footnote{Both panels set $\alpha_D=0.8$, $\alpha_T=0.4$, and $\eta=1.5$. In panel (b), labor endowments are $L=(1,0.22,1)$, ordered $(A,B,C)$, with $(\beta_{AB},\beta_{AC})=(0.2,0.8)$ and equal foreign-supplier weights for $B$ and $C$. The free-trade equilibrium is solved at $\bar{\rho}=3\rho_D=3.96$.} In panel (a), under symmetry, the relative-treatment contribution is zero. In panel (b), where the target is smaller than the other two countries and accounts for less than 10 percent of country $A$'s imports, the adverse relative-treatment contribution outweighs the favorable average-protection contribution once $\rho$ exceeds $\rho_{\mathrm{ToT}}^*\approx 3.34$, reversing the aggregate terms-of-trade and welfare effects of the tariff. More generally, under asymmetry, bilateral exchange-rate, effective exchange-rate, and aggregate terms-of-trade responses can reverse at different values of $\rho$, and heterogeneous bystanders can experience different exchange-rate responses despite identical tariff treatment.

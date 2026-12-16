@@ -10,7 +10,7 @@ Consider two countries, $A$ and $B$. Let $e_{AB}$ denote units of $A$'s currency
 
 Without loss of generality, we take country $A$'s currency as the numeraire. Let $v_l$ denote the value of one unit of currency $l$ in this numeraire, with $v_A = 1$. Each country's trade balance, $\mathrm{TB}_i$, is defined as the value of its exports less the value of its imports, both measured at border (pre-tariff) prices and expressed in the common numeraire. 
 
-Unless otherwise indicated, all derivatives are evaluated at the balanced-trade baseline. Linearizing the equilibrium condition $\TB_A(\nu,\tau)=0$ yields
+Unless otherwise indicated, all derivatives are evaluated at the initial balanced-trade equilibrium. Linearizing the equilibrium condition $\TB_A(\nu,\tau)=0$ yields
 \begin{equation}
 d\,\TB_A=\TB_{A\nu}\,d\nu+\TB_{A\tau}\,d\tau=0
 \quad\Longrightarrow\quad
@@ -19,7 +19,7 @@ d\nu^*=-\frac{\TB_{A\tau}}{\TB_{A\nu}}\,d\tau,
 \end{equation}
 where $\TB_{A\nu}\equiv\partial\TB_A/\partial\nu$ and $\TB_{A\tau}\equiv\partial\TB_A/\partial\tau$ denote the partial derivatives with respect to the log exchange rate and the tariff rate, respectively. At unchanged exchange rates, a tariff increase improves the trade balance ($\TB_{A\tau}>0$) if the induced reduction in import payments exceeds any reduction in export receipts. Conditional on this positive trade-balance disturbance, \cref{eq:bilat} implies that the currency appreciates if and only if a depreciation improves the trade balance ($\TB_{A\nu}>0$).
 
-The condition $\TB_{A\nu}>0$ corresponds to the familiar Marshall--Lerner condition. To see this, let $Q_X$ and $Q_M$ denote export and import quantities, and assume that border prices are fixed at one in the producer's currency. The trade balance is then $\TB_A=Q_X-e^\nu Q_M$. Differentiating at the balanced-trade baseline gives
+The condition $\TB_{A\nu}>0$ corresponds to the familiar Marshall--Lerner condition. To see this, let $Q_X$ and $Q_M$ denote export and import quantities, and assume that border prices are fixed at one in the producer's currency. The trade balance is then $\TB_A=Q_X-e^\nu Q_M$. Differentiating at the initial balanced-trade equilibrium gives
 \begin{equation*}
 \TB_{A\nu}=X(\varepsilon_X+\varepsilon_M-1),
 \end{equation*}
@@ -61,7 +61,7 @@ Let $\nu=(\nu_l)_{l\in\mathcal I_{-A}}$ be the vector of log exchange rates, whe
 J\,d\nu+G\,d\tau=0,
 \label{eq:JG}
 \end{equation}
-where $J$ and $G$ are the Jacobian matrices of trade balances with respect to exchange rates and tariffs, respectively, with elements
+where $J$ and $G$ are the Jacobian matrices of trade balances with respect to exchange rates and tariffs, respectively, defined elementwise by
 \begin{equation*}
 J_{il}\equiv\frac{\partial\TB_i}{\partial\nu_l},\qquad G_{i,(jk)}\equiv\frac{\partial\TB_i}{\partial\tau_{jk}}.
 \end{equation*}
@@ -77,11 +77,11 @@ As in the bilateral case, \cref{eq:response} separates the trade-balance effects
 \subsection{The multilateral Marshall--Lerner condition}
 \label{sec:mml}
 
-As in the bilateral case, we impose some structure on the trade-balance adjustment mechanism to characterize the exchange-rate response. To this end, we introduce the multilateral Marshall--Lerner (MML) condition, which generalizes the familiar Marshall--Lerner condition to a setting with multiple trading partners.
+As in the bilateral case, we impose some structure on the trade-balance adjustment mechanism to characterize the exchange-rate response. To this end, we introduce the multilateral Marshall--Lerner condition, which generalizes the familiar Marshall--Lerner condition to a setting with multiple trading partners.
 
 \begin{definition}[Multilateral Marshall--Lerner condition]
 \label{def:mml}
-The MML condition holds if $J_{il}\geq 0$ for all $i\neq l$ and $(-J)^{-1}$ exists and is componentwise nonnegative, i.e., $[(-J)^{-1}]_{il}\geq 0$ for all $i,l\in\mathcal I_{-A}$. Equivalently, $-J$ is a nonsingular M-matrix.
+Let $J$ denote the Jacobian matrix of trade balances with respect to log exchange rates, as defined in \cref{eq:JG}. The multilateral Marshall--Lerner (MML) condition holds if $J_{il}\geq 0$ for all $i\neq l$ and $(-J)^{-1}$ exists and is componentwise nonnegative, i.e., $[(-J)^{-1}]_{il}\geq 0$ for all $i,l\in\mathcal I_{-A}$. Equivalently, $-J$ is a nonsingular M-matrix.
 \end{definition}
 
 For $N=2$, the off-diagonal restriction is vacuous and $J=-\TB_{A\nu}$ by Walras' law, so the MML condition reduces to $\TB_{A\nu}>0$, the familiar bilateral Marshall--Lerner condition. More generally, under MML, let $\vartheta_{ij}\equiv[(-J)^{-1}]_{ij}\geq 0$. It follows that
@@ -95,11 +95,11 @@ To provide economic intuition for the MML condition, we establish a more primiti
 \begin{equation*}
 \widetilde J_{il}\equiv\frac{\partial\TB_i}{\partial\chi_l},\qquad i,l\in\mathcal I.
 \end{equation*}
-Since $\nu_l=\chi_l-\chi_A$ and $\chi_A=0$ under our numeraire normalization, the reduced Jacobian is given by $J=(\widetilde J_{il})_{i,l\in\mathcal I_{-A}}$. Trade balances are gross substitutes if $\widetilde J_{il}\geq 0$ for all $i\neq l$, meaning that an appreciation of any currency weakly improves the trade balances of all other countries.
+Trade balances are gross substitutes if $\widetilde J_{il}\geq 0$ for all $i\neq l$, meaning that an appreciation of any currency weakly improves the trade balances of all other countries.
 
 \begin{lemma}
 \label{lem:gs}
-Suppose each trade balance is homogeneous of degree one in currency values, trade balances are gross substitutes, the reduced Jacobian $J=(\widetilde J_{il})_{i,l\in\mathcal I_{-A}}$ is irreducible, and $\widetilde J_{iA}>0$ for at least one $i\in\mathcal I_{-A}$. Then the MML condition holds.
+Let $\widetilde J$ denote the full Jacobian of trade balances with respect to log currency values, and let $J=(\widetilde J_{il})_{i,l\in\mathcal I_{-A}}$ denote the reduced Jacobian obtained by taking country $A$'s currency as the numeraire. Suppose each trade balance is homogeneous of degree one in currency values, trade balances are gross substitutes, $J$ is irreducible, and $\widetilde J_{iA}>0$ for at least one $i\in\mathcal I_{-A}$. Then the MML condition holds.
 \end{lemma}
 
 \Cref{lem:gs} is the trade-balance analogue of the classical gross-substitutes stability results of \citet{hicks1939}, \citet{mosak1944}, \citet{metzler1945}, \citet{arrow1958}, and \citet{arrow1959}. Although MML ensures that trade-balance disturbances of a common sign generate exchange-rate responses of the same sign, it does not generally determine the direction of individual bilateral exchange-rate movements when $F$ contains both positive and negative elements.
@@ -129,24 +129,31 @@ t=\bar t\,\bone+\widetilde t,\qquad \bar t=\frac{1}{N-1}\bone't,\qquad \bone'\wi
 \end{equation}
 where $\bone$ is the $(N-1)$-vector of ones. We refer to $\bar t$ as \emph{average protection} and $\widetilde t$ as \emph{relative treatment}. The former captures the overall increase in protection against foreign suppliers, while the latter captures differences in tariff changes across trading partners.
 
-Under partner symmetry, both $G^{(A)}$ and $-J$ have the form $aI+b\bone\bone'$ and therefore share two eigenspaces: the common subspace $\operatorname{span}\{\bone\}$ and the deviation subspace $\{v:\bone'v=0\}$. Denote their respective eigenvalues by $g_S$ and $j_S$ in the common subspace, and $g_D$ and $j_D$ in the deviation subspace. Partner symmetry also implies equal bilateral trade weights, $\omega_{Aj}=1/(N-1)$, so the change in the log NEER is simply the average change in the log bilateral exchange rates.
+Under partner symmetry, both $G^{(A)}$ and $-J$ have the form $aI+b\bone\bone'$ and therefore share two eigenspaces: the common subspace $\operatorname{span}\{\bone\}$ and the deviation subspace $\{v:\bone'v=0\}$. Partner symmetry also implies equal bilateral trade weights, $\omega_{Aj}=1/(N-1)$, so the change in the log NEER is simply the average change in the log bilateral exchange rates.
 
 \begin{theorem}[Average protection and relative treatment]
 \label{prop:decomposition}
-Suppose $A$'s trading partners are symmetric, $N\geq 3$, and $J$ is nonsingular. For any vector of tariff changes $t=\bar t\,\bone+\widetilde t$, the equilibrium exchange-rate response is given by
+Suppose country $A$'s trading partners are symmetric, $N\geq 3$, and the trade-balance Jacobian $J$ is nonsingular. For any vector of tariff changes $t=\bar t\,\bone+\widetilde t$ imposed by $A$, where $\bar t$ denotes average protection and $\widetilde t$ denotes relative treatment, the equilibrium exchange-rate response is given by
 \begin{equation}
 d\nu=\lambda_{\mathrm{avg}}\,\bar t\,\bone+\lambda_{\mathrm{rel}}\,\widetilde t,\qquad
-\lambda_{\mathrm{avg}}=\frac{g_S}{j_S},\quad
-\lambda_{\mathrm{rel}}=\frac{g_D}{j_D}.
+\lambda_{\mathrm{avg}}=\frac{g_S}{j_S},\qquad
+\lambda_{\mathrm{rel}}=\frac{g_D}{j_D},
 \label{eq:decomp}
 \end{equation}
-In particular,
-\begin{align}
-d\nu_A^E&=\lambda_{\mathrm{avg}}\bar t,\\
-d\nu_j-d\nu_A^E&=\lambda_{\mathrm{rel}}\widetilde t_j,\label{eq:decompdev}\\
-d\log e_{jk}&=\lambda_{\mathrm{rel}}(t_k-t_j).
+where $g_S$ and $g_D$ are the eigenvalues of the tariff Jacobian $G^{(A)}$ in the common and deviation subspaces, respectively, and $j_S$ and $j_D$ are the corresponding eigenvalues of $-J$. In particular, the effective exchange-rate response is
+\begin{equation}
+d\nu_A^E=\lambda_{\mathrm{avg}}\bar t,
+\end{equation}
+the deviation of each bilateral exchange-rate response from the effective response is
+\begin{equation}
+d\nu_j-d\nu_A^E=\lambda_{\mathrm{rel}}\widetilde t_j,
+\label{eq:decompdev}
+\end{equation}
+and the exchange-rate response between any two trading partners $j$ and $k$ is
+\begin{equation}
+d\log e_{jk}=\lambda_{\mathrm{rel}}(t_k-t_j).
 \label{eq:decompparts}
-\end{align}
+\end{equation}
 Moreover, the MML condition holds if and only if $j_S>0$ and $j_D\geq j_S$.
 \end{theorem}
 
