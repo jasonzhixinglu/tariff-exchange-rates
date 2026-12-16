@@ -1,6 +1,6 @@
-"""Verification of the asymmetric calibration behind Figure 4 (fig:tot).
+"""Verification of the asymmetric three-country example in Section 3.3 (rho*_ToT ~ 3.34).
 
-The figure's linear system (model/linear.py) is parameterized by baseline
+The example's linear system (model/linear.py) is parameterized by baseline
 shares (incomes y, home shares h, origin shares b) solved once from primitives
 at rho_bar = 3.96, and rho is then varied with the shares held fixed.  This
 script asks whether that is a valid balanced free-trade equilibrium at each
