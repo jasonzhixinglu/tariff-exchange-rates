@@ -11,7 +11,8 @@ import numpy as np
 import style
 from style import BLUE, INK, ORANGE, plt
 
-GREEN = "#138a60"                            # darker aqua: lines and text stay legible in print
+GREEN = "#138a60"                            # darker aqua for lines
+ORANGE_T, GREEN_T, BLUE_T = "#b5461a", "#0b6644", "#1d5fae"   # darker tones for text
 LAM_AVG, LAM_REL = -0.60, -0.25             # illustrative, not calibrated
 t = np.array([0.4, 0.8, 1.6, 2.2])           # tariff changes on four partners
 tbar = t.mean()
@@ -41,27 +42,28 @@ ax.plot([tbar, tj], [nu_E, nu_E], color=GREEN, lw=0.8, ls=(0, (3, 2)), zorder=1)
 ax.plot([tj, tj], [nu_E, nj], color=GREEN, lw=0.8, ls=(0, (3, 2)), zorder=1)
 sx, sy = 0.055, 0.042
 ax.plot([tj - sx, tj - sx, tj], [nu_E, nu_E - sy, nu_E - sy], color=GREEN, lw=0.6, zorder=1)
-ax.text((tbar + tj) / 2, nu_E + 0.03, r"$t_j-\bar t$", fontsize=fs, color=GREEN, ha="center", va="bottom")
-ax.text(tj + 0.05, (nu_E + nj) / 2, r"$d\nu_j-d\nu_A^E$", fontsize=fs, color=GREEN, ha="left", va="center")
+ax.text((tbar + tj) / 2, nu_E + 0.03, r"$t_j-\bar t$", fontsize=fs, color=GREEN_T, ha="center", va="bottom")
+ax.text(tj + 0.05, (nu_E + nj) / 2, r"$d\nu_j-d\nu_A^E$", fontsize=fs, color=GREEN_T, ha="left", va="center")
 ax.text(tj, nj - 0.06, r"$j$", fontsize=fs, ha="center", va="top")
 
 ax.plot([tbar], [nu_E], "D", color=BLUE, ms=6.5, mec="white", mew=0.8, zorder=5)
+ax.text(tbar - 0.06, nu_E - 0.05, "average", fontsize=7.5, color=BLUE_T, ha="right", va="top")
 
 # slope labels
-ax.text(0.47, LAM_AVG * 0.47 + 0.03, r"$\lambda_{\mathrm{avg}}$", fontsize=9, color=ORANGE, ha="left", va="bottom")
-ax.text(1.92, nu_E + LAM_REL * (1.92 - tbar) - 0.09, r"$\lambda_{\mathrm{rel}}$", fontsize=9, color=GREEN,
+ax.text(0.47, LAM_AVG * 0.47 + 0.03, r"$\lambda_{\mathrm{avg}}$", fontsize=9, color=ORANGE_T, ha="left", va="bottom")
+ax.text(1.92, nu_E + LAM_REL * (1.92 - tbar) - 0.09, r"$\lambda_{\mathrm{rel}}$", fontsize=9, color=GREEN_T,
         ha="center", va="top")
 
 # axis marks: origin, average protection and effective response
 ax.text(-0.04, 0.0, "0", fontsize=fs, ha="right", va="center", clip_on=False)
-ax.text(tbar, 0.03, r"$\bar t$", fontsize=fs, ha="center", va="bottom", clip_on=False)
+ax.text(tbar + 0.03, -0.025, r"$\bar t$", fontsize=fs, ha="left", va="top")
 ax.text(-0.04, nu_E, r"$d\nu_A^E$", fontsize=fs, ha="right", va="center", clip_on=False)
 
 # the two slopes
-ax.text(0.08, -1.26, "Average protection", fontsize=fs, color=ORANGE, ha="left", va="center")
-ax.text(0.08, -1.41, r"$\lambda_{\mathrm{avg}}=d\nu_A^E/\bar t$", fontsize=fs, color=ORANGE, ha="left", va="center")
-ax.text(1.30, -1.26, "Relative treatment", fontsize=fs, color=GREEN, ha="left", va="center")
-ax.text(1.30, -1.41, r"$\lambda_{\mathrm{rel}}=(d\nu_j-d\nu_A^E)/(t_j-\bar t)$", fontsize=fs, color=GREEN,
+ax.text(0.08, -1.26, r"$\mathbf{Average\ protection}$", fontsize=9.5, color=ORANGE_T, ha="left", va="center")
+ax.text(0.08, -1.41, r"$\lambda_{\mathrm{avg}}=d\nu_A^E/\bar t$", fontsize=fs, color=ORANGE_T, ha="left", va="center")
+ax.text(1.30, -1.26, r"$\mathbf{Relative\ treatment}$", fontsize=9.5, color=GREEN_T, ha="left", va="center")
+ax.text(1.30, -1.41, r"$\lambda_{\mathrm{rel}}=(d\nu_j-d\nu_A^E)/(t_j-\bar t)$", fontsize=fs, color=GREEN_T,
         ha="left", va="center")
 
 # axes: origin at the top-left corner; x axis along d nu = 0
@@ -69,6 +71,6 @@ ax.spines["bottom"].set_visible(False)
 ax.spines["top"].set_visible(True)
 ax.set_xticks([])
 ax.set_yticks([])
-ax.text(2.65, 0.03, r"Tariff change, $t_j$", fontsize=9, ha="right", va="bottom", clip_on=False)
-ax.set_ylabel(r"Exchange-rate response, $d\nu_j$", labelpad=26)
+ax.text(2.65, 0.03, r"Tariff change against partner $j$, $t_j$", fontsize=9, ha="right", va="bottom", clip_on=False)
+ax.set_ylabel(r"Bilateral exchange-rate response, $d\nu_j$", labelpad=26)
 style.save(fig, "fig1b_decomposition.pdf")
